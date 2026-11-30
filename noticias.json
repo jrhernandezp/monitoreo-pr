@@ -1,103 +1,731 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T08:42:39.333398-04:00",
+  "generated_at": "2026-11-29T22:43:27.602489-04:00",
   "interval_minutes": 5,
   "source_status": {
     "El Nuevo Día": "✅ OK",
     "NotiCel": "✅ OK",
     "Radio Isla": "✅ OK",
-    "Es Noticia": "❌ rate-limited/error: curl error: exit 22",
+    "Es Noticia": "✅ OK",
     "Telemundo PR": "✅ OK",
     "Walo Radio": "✅ OK",
     "El Oriental": "❌ rate-limited/error: XML RSS/Atom malformado",
-    "PR es La Isa": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "PR es La Isa": "❌ rate-limited/error: XML RSS/Atom malformado",
     "NELPR": "✅ OK",
-    "San Juan": "✅ OK",
-    "Carolina": "✅ OK",
-    "Caguas": "✅ OK",
-    "Fajardo": "✅ OK",
-    "Humacao": "✅ OK",
-    "Trujillo Alto": "✅ OK",
-    "Canóvanas": "✅ OK",
-    "Loíza": "✅ OK",
-    "Río Grande": "✅ OK",
-    "Luquillo": "✅ OK",
-    "Ceiba": "✅ OK",
-    "Naguabo": "✅ OK",
-    "Cataño": "✅ OK",
-    "Vieques": "✅ OK",
-    "Culebra": "✅ OK",
-    "FB - San Juan": "✅ OK",
-    "FB - Carolina": "✅ OK",
-    "FB - Trujillo Alto": "✅ OK",
-    "FB - Canóvanas": "✅ OK",
-    "FB - Loíza": "✅ OK",
-    "FB - Río Grande": "✅ OK",
-    "FB - Luquillo": "✅ OK",
-    "FB - Fajardo": "✅ OK",
-    "FB - Ceiba": "✅ OK",
-    "FB - Naguabo": "✅ OK",
-    "FB - Humacao": "✅ OK",
-    "FB - Caguas": "✅ OK",
-    "FB - Cataño": "✅ OK",
-    "FB - Vieques": "✅ OK",
-    "FB - Culebra": "✅ OK",
-    "Gobierno PR": "✅ OK",
-    "Senado PR": "✅ OK",
-    "Cámara PR": "✅ OK",
-    "Junta Gobierno": "✅ OK",
-    "William Miranda": "✅ OK",
-    "Limarys Román": "✅ OK",
-    "Primera Hora": "✅ OK",
-    "El Nuevo Día (GN)": "✅ OK",
-    "El Vocero (GN)": "✅ OK",
-    "WAPA TV": "✅ OK",
+    "San Juan": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Carolina": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Caguas": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Fajardo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Humacao": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Trujillo Alto": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Canóvanas": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Loíza": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Río Grande": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Luquillo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Ceiba": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Naguabo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Cataño": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Vieques": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Culebra": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - San Juan": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Carolina": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Trujillo Alto": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Canóvanas": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Loíza": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Río Grande": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Luquillo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Fajardo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Ceiba": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Naguabo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Humacao": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Caguas": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Cataño": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Vieques": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "FB - Culebra": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Gobierno PR": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Senado PR": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Cámara PR": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "Junta Gobierno": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "William Miranda": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Limarys Román": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Primera Hora": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "El Nuevo Día (GN)": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "El Vocero (GN)": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "WAPA TV": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
     "NotiUno": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
-    "WKAQ 580": "✅ OK",
-    "TeleOnce": "✅ OK",
-    "Xposed Magazine": "✅ OK",
-    "NotiCentro WAPA": "✅ OK",
-    "Telenoticias": "✅ OK",
-    "Telemundo FB": "✅ OK",
-    "Las Noticias T11": "✅ OK",
-    "Moluscotv": "✅ OK",
-    "Jay Fonseca": "✅ OK",
-    "Última Hora PR": "✅ OK",
-    "Noticias En Línea": "✅ OK",
-    "En Contacto 787": "✅ OK"
+    "WKAQ 580": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "TeleOnce": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Xposed Magazine": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "NotiCentro WAPA": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Telenoticias": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Telemundo FB": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Las Noticias T11": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Moluscotv": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Jay Fonseca": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Última Hora PR": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "Noticias En Línea": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "En Contacto 787": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable"
   },
   "articles": [
     {
-      "titular": "El consorcio informó que sus brigadas atienden “varios eventos” que afectaron el servicio desde la madrugada en el área de San Juan.",
-      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaEhGdUlDemx3a2FOcmFEbGowazFGWXlNeGh6UlJXR1N6SUhJdUpVaHJVQmVKdzBFbnQybnNQMUVaRmdvRGFRVTZ6eHZFZnRhU1RaLU5JRFpPRzBpV1lpc05DMUVrRS1PaVBPVnNtNGxrT2RmSHZKTWNpVl9XNXNMcTBaSER2TkFZR2ZlWVlfUV9yaDB5TzQ4SnVFTTNSWXZRRVVvRDFyZXl1OWhZcnZyNVk2RXZoeXl4TVdpSkRRQXdtR2hVa0pwbmlvZ01zM0lVRGpwaUdDbFg3VVNTZjJSME9fTQ?oc=5",
-      "fuente": "FB - Trujillo Alto",
-      "fecha": "2026-11-29 08:29",
+      "titular": "Asaltan dos restaurantes Burger King",
+      "enlace": "https://nelpr.com/2026/11/29/asaltan-dos-restaurantes-burger-king/",
+      "fuente": "NELPR",
+      "fecha": "2026-11-29 20:07",
       "municipios": [
         "San Juan"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "FB - Trujillo Alto"
+        "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
       "es_nueva": true
     },
     {
-      "titular": "🚨 Accidente reportado en el kilómetro 29.3 de la carretera PR-1, en Caguas. Más información en el siguiente enlace: https://esnoticiapr.com/muere-peaton-tras-ser-atropellado-por-conductor-que-abandono-la-escena-en-caguas/ #policialespr Policía de Puert",
-      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeHVNRDh3N2E5RWRWQnlPT001QjE3Zy1mZDFqaUdKcUQwNV9ZaXpFd2N4bHQxc3JfQnZtVmgzWGV4Sl9lcEV6Z3lvTnRPUTJGR1BpaUpCN1RBbTNkRDJJaUJCa1Jxa0FORnBKb3Njc1MyV1N5NGpzcXltYWZGSkJncWFPZkF6ZFJGaUkwRE5mbXZKRWZHcDJkOHFoU0lmdGYxaC1Ud2lCeVVpSXI0eVVxaE9aMS1hd2F5YzQyMDhBQi1EdGJPQW9ScDM4OTc3OXgzU0tDU2JQcTZoX0VRRlk2TFloaG13Zw?oc=5",
-      "fuente": "FB - Caguas",
-      "fecha": "2026-11-29 08:17",
+      "titular": "‼️ASÍ OCURREN LAS DESGRACIAS‼️ ▪️CONDUCTORES TENGAN CUIDADO EN EL ÁREA DE SAN JUAN. A raíz del video publicado hoy por el Dr. Regner Ramos, les compartimos otro incidente ocurrido durante la mañana de hoy, aproximadamente a l",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbEk3RE43Q3E5ejhzMDRnQ1RoekVWaElTRXh2eElXNmZ0X1hhZ1ZNeWdSbG1hem5wYUk4dURKMV9RRGVvVGtoOXBlUmpsR21ram0wb2hSTkk4QVZYVGk5VDN2dGZvMEM2OFRqam4wVk5wZC1TTU90a2tIdnUweHRhUzdwSEFvRXQwUjI5UWpYTGMyZ0VTbURGNmNiN2VNZWYwZmtzaURkX2lfdFh0TUJmQklzcEtuUkVpblNpU2oxTVQxejNoR0ZJNXRmamxKRGtmV0stdUF0RFRscWQ1NTl6NmRHYXVkWVFnT3IyLQ?oc=5",
+      "fuente": "En Contacto 787",
+      "fecha": "2026-11-29 16:22",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "En Contacto 787"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "“We are in the final stage”: Josué Colón says natural gas deliveries to San Juan could resume soon",
+      "enlace": "https://www.elnuevodia.com/english/news/story/we-are-in-the-final-stage-josue-colon-says-natural-gas-deliveries-to-san-juan-could-resume-soon/",
+      "fuente": "El Nuevo Día",
+      "fecha": "2026-11-29 15:57",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Nuevo Día"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "💥 ¡Invierte en tu seguridad y en tu preparación! 💥 🎯 En Bull's Eye Gun Shop, en #Fajardo, estamos comprometidos con la educación y el manejo responsable de las armas de fuego. Hoy destacamos a nuestro Comandante en Jefe, Miguel \"Mike\" Encarnación",
+      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWEhGNXViOGIwQUpKUUJ6SURQOG5zNkYtclpyNzFoLTZiMGtDQk54YTg3RFBPd29LUVMtcGkxYWVRS280UnR6bVpTX3c4Y0k5Rmt5TlhQYUs1bVZxM3dIOVBzTXVqbEQwVFhvbG96UkpjOXltb3c1LXQ0bU9zQnFrVURTQUcwN2VaYWJtb255TXZJcnNJZkc0cXhvSF9YMU53M0V4UGFZSzk1NzdFZlBTUzZBNVEta1VwenN0TFRKQVFVeFJKd0FVR0lyM0JsamlsMHJ2ek1YSHJtZVhIUlM4c2QzQjY?oc=5",
+      "fuente": "En Contacto 787",
+      "fecha": "2026-11-29 15:39",
+      "municipios": [
+        "Fajardo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "En Contacto 787"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Hombre muere atropellado en “hit and run” en carretera de Caguas",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdzNvM3NZQXM3OG15RHJueV9xdzdwVGc4U0QwTjB1ZkZQYTdHaFotd0w2RVdTdk5nUzhSZmYxNmdnYWhYeWoyNDZQM0pqeUdaOHdnYWFLR19HM1lxRng2Y1JOcEY3OTAzOEFXMXdMaHViTC1XcU1uVHkxS2Zrb0hua2c2YjZHSTZoRWpJZmxiUF9ISEFnYnYxd0pSa0M5aEhHT1J1eVJrWkV4R1JKdGoydkNKaWtuYmpSWno2c3JIbkNmQ2l1X05uMnRlRnBpZlg1aHlLYkYzZXVNLXluSEE?oc=5",
+      "fuente": "WAPA TV",
+      "fecha": "2026-11-29 14:53",
       "municipios": [
         "Caguas"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "FB - Caguas"
+        "WAPA TV"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "🔥💔 EL FUEGO LES ARREBATÓ TODO: UNA FAMILIA DE RÍO GRANDE NECESITA DE NUESTRA SOLIDARIDAD Una familia riograndense atraviesa una verdadera pesadilla luego de que un incendio destruyera su vivienda ubicada en calle Mazarello al 60",
+      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZU9hRU16MTZiUDlpdHZoLWFuTWc3bTJiR3JXRTJMNWM5NGg5RUlPVks2NkU5bF9mLXhnZjVRbm5BSjl6V2lBTVBtWE0tM1VFRGFieWY0OWNFTnVKZVlBdGxjNEJZUUx3cFA2MFFVeVFnSHB5NTRLY2t0czNKOHZLYWZkWnFVeEp6SG1MMzZWb0RvaWp5MnFHQ21wcEpuc08zTWlyUjBvbDJucWg2X0tmT3lHdWpBcnM2RUR0azhqSW40ejZKSVc2a3dXSW5la2diWWZkTFBDOWYybWJhbkJDTjlFczQ?oc=5",
+      "fuente": "FB - Río Grande",
+      "fecha": "2026-11-29 14:48",
+      "municipios": [
+        "Río Grande"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Río Grande"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "El tiempo en Puerto Rico hoy, domingo 29 de noviembre: domingo cálido y ventoso con riesgo moderado de corrientes marinas en casi todas las playas. Es el último día del receso de Acción de Gracias y el Servicio Nacional de Meteorología de San Juan pid",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNmVaVUtkTmlVNG9ibmdXNnFmU0VwSkt5VENLUTcwZnRSZnJYYVlkLXMwUkxMOGdqdUZwREdmQUFkczBYeGdidVFCbFVNamVhUkZuX0wyMzUtNUFUNkFKNWludy1VYVB3U1JfMktjYWY5bE9CSkRIdmNHTTdRWDNGc042Y01XbDFaRERVU2Z0ZmQ1NmExVEZWeEkya0dGUGFnWHVIM0I2eE1HSkx1elZfZVNEUWtiOTU1dlFLM3pJR1M4ajE0eHBzTmY1aWJtS2hNTjloY05kYmNCQQ?oc=5",
+      "fuente": "FB - Culebra",
+      "fecha": "2026-11-29 14:35",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Culebra"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "“Estamos en la etapa final”: Josué Colón anticipa pronta reanudación de entregas de gas natural en San Juan",
+      "enlace": "https://www.elnuevodia.com/noticias/locales/notas/estamos-en-la-etapa-final-josue-colon-anticipa-pronta-reanudacion-de-entregas-de-gas-natural-en-san-juan/",
+      "fuente": "El Nuevo Día",
+      "fecha": "2026-11-29 14:00",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Conductor atropella fatalmente a peatón y abandona la escena",
+      "enlace": "https://nelpr.com/2026/11/29/conductor-atropella-fatalmente-a-peaton-y-abandona-la-escena/",
+      "fuente": "NELPR",
+      "fecha": "2026-11-29 13:58",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NELPR"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Fallece un motociclista tras ser pillado debajo de una guagua en accidente vehicular en Carolina",
+      "enlace": "https://www.elnuevodia.com/noticias/seguridad/notas/fallece-un-motociclista-tras-ser-pillado-debajo-de-una-guagua-en-accidente-vehicular-en-carolina/",
+      "fuente": "El Nuevo Día",
+      "fecha": "2026-11-29 13:27",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Nuevo Día"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Llega a Viejo San Juan una nueva marca de lujo",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU3dmV015dV8xTU5yNlQ4c1JOOW50dEtfMWRRMlBJMlFITHFncWIwS2kyam9KZjdYTWNWWDBjWWhkTURPY0tqeC1RVl9rQTh5bDBoaG1IMkMtNjd5ODRRRUpuVWpRSUJWMXhhUHZNYXhJdWRpdmM3S2dIT1llajdhV2hUcUptQUhlRFZ2ZmNxc0ZfREhjc3IxV20wdnozbEQyMHNFOW5kRnFranJS?oc=5",
+      "fuente": "Fajardo",
+      "fecha": "2026-11-29 13:13",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Fajardo",
+        "El Nuevo Día (GN)"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "A new luxury brand arrives in Old San Juan",
+      "enlace": "https://www.elnuevodia.com/english/business/story/a-new-luxury-brand-arrives-in-old-san-juan/",
+      "fuente": "El Nuevo Día",
+      "fecha": "2026-11-29 12:56",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Nuevo Día",
+        "Fajardo"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Arrestan a hombre por presuntos daños a la propiedad del Tribunal Supremo",
+      "enlace": "https://noticel.com/noticias/20261129/arrestan-a-hombre-por-presuntos-danos-a-la-propiedad-del-tribunal-supremo/",
+      "fuente": "NotiCel",
+      "fecha": "2026-11-29 12:54",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NotiCel"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "ELECCIONES 29N Voto de los alcaldes de la Comarca Norte La Carolina",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZWxjVWxNQ2dCakpMZXQ3aG94dHRlMldiMjdISjhwbmJ1RTBNWGV1SVhPNHRucGdaeWpINGh5SktBbVNic3lZZXpadTdIc0JYYlUxNm51dWM5VnllclZXMFVrZEh3MkVOeXhWbDlBWmROSXFlbzVUMEdDQlNldjdQdllRNjl3X0oxdkh0cnZ4RnlYOF9fLVlRWW5tWWV4eG4wLUlKcnZ1M2s0TlB0dENtYmoxUHRqcEotSzh4eXBWWmRpVTRpVVZGT1Fn?oc=5",
+      "fuente": "FB - Canóvanas",
+      "fecha": "2026-11-29 12:20",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Canóvanas"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "🚨De acuerdo con la investigación inicial, ambos vehículos impactaron de frente. Más información en el siguiente enlace: https://esnoticiapr.com/motociclista-muere-en-colision-frontal-con-un-automovil-en-carolina/ #policialespr Policía de Puerto Rico",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU1NIamlWVVpHX3dJV09KcXN6YWVQY2c2MVA3LXgzLVVGa1BvS2hOaG1wdWtDVzZiaVFtdjQ4OVVYYWdoY1lIb1hBYzBnRTJiOFd1SWdFZlVCU2JmXzZ4ZHJmX01MVDFSeUUzTnNRRDkzUzZ6ZERKR292YmZwLVRyZHBMblg3MGhOZzA2UFVKMDllcW15Mi1XT2FfUHhqMkRFVmJ0aGN4dVZ6c2xVcEhwM1BRUFlwQW41VjRCb3pZUFkzSl9OaXdZWjdLM3VGOTlzQldRN1NBN2hVc1QzSWV0OFlYT2FSRWREWC1rWg?oc=5",
+      "fuente": "FB - Canóvanas",
+      "fecha": "2026-11-29 12:14",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Canóvanas"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Motociclista muere en colisión frontal con un automóvil en Carolina",
+      "enlace": "https://esnoticiapr.com/motociclista-muere-en-colision-frontal-con-un-automovil-en-carolina/",
+      "fuente": "Es Noticia",
+      "fecha": "2026-11-29 12:11",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Es Noticia"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "De 26 comensales a 800 platos: conoce la labor del Comedor de Bien en Naguabo",
+      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT0g3M1k5MFVlVVVZRDB2MEUzT2xidmg0RUpKcnNRMXF0YkhXeER6ak8xSXNrMlpLUHJHZmxQVG1oeWUxVkxfcWliNTJoQjlLSDRYdVdIUUh3cjl5cVowOW1GT3RzZW5lbzk4M2NVeEtlaWVWQXEtWGg3X1J2b0xNREtsOEd2a0p2b3E0N0lTQXp1UWRKaFBlRWpvWmVBbnFmM0VKWWliZ2lqVGZ3Z0V6LWV0NXlLRzduZXhPSFVxNnMzdDBBS3ZPcHRwNml2a3VFRFE4UjlEbEhXMkZzc1JNZlhxWWExNk5xWmh1bFdBVnU?oc=5",
+      "fuente": "Naguabo",
+      "fecha": "2026-11-29 11:47",
+      "municipios": [
+        "Naguabo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Naguabo"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "[CAROLINA] Muere motociclista en accidente de tránsito en el barrio Carruzo Un motociclista murió durante un accidente de tránsito ocurrido a eso de las 2:46 de la madrugada de hoy, domingo, en el kilómetro 8.7 de la carretera PR-857, en el barrio Carruzo",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVVBJNy1ES3RMQjlOempKZlZOMXZRQjNweXFuNEtWOV83SDgtY3l3eXdiTk1YQkZub2ZVQlJCcjFkZEsyRW9laUYtdjlJWDF3Rmc5cnlWTXFCalJ3WkVZbTZsWm5TTVRXZ2xucUowbDI3ejJkNFV3a3lKYTlMd2N3S05vZnhmSGNHZmM5SktIeGJ4V0Nia1ZtQjA1dzZuSUtPYmdSSUtLTVp6RlZPdUx2c2JxMlhBSDhqbXNHNmVYNTJYWmk1Mlg3SDk3VmVKYXV1bUkzUHhHVl9leGxqb3c?oc=5",
+      "fuente": "FB - Canóvanas",
+      "fecha": "2026-11-29 11:46",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Canóvanas"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "La Policía investiga este domingo una muerte violenta reportada en la carretera PR-187, cerca del negocio El Marullo Azul, en el sector Piñones de Loíza. Al llegar a la escena, los agentes encontraron a un hombre con múltiples heridas de bala. Yarimar Marr",
+      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd3pxdTdZTV9wa19hNmJab2d6bW9pdjJ2NVF2MEdFTS1uNFVCV3QxaFl3OEV1X3psRkZwXzA2WVVlcmVHanpvNjhSTG5ub19tNTVmM2hEWGcyQUt0WV94QlV2TEMxTmFTZTdmRkx5S2FNSEp3Y0QyNlFhaldSLXpqMlhSUkMyMHFiYUJFRk94djNtbFpsT1dvNXU3MHVld0psSGF1d3Z3elpfX1c2OEpjSXdJd1dIX0ZPWVY2TkE0U0FPWTdQMHdfSGd3TFdlZjF5OTBzakgwNXJRVWQzMUREWmxn?oc=5",
+      "fuente": "Telenoticias",
+      "fecha": "2026-11-29 11:36",
+      "municipios": [
+        "Loíza"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Telenoticias"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Hurtan más de $28,000 en prendas y artículos de residencia en Río Grande",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUTE4Ni1kOWRZWEY0dFg5Q29Od1hZRGtiOUlTczg4SkxKLWtfaVR6c1JZRXYzQXpyd2xDUkstUDNBalotZkVnMlRpODdDX3R6UmliTHYzTnUtZk04LTdJQmJ1Y0doRUl4WlY1d3R4MENXdHVfTTVsYVpPRHJWWnhKOThVa2JBYnNrZ3Jjc213MHc4bURDSk9zU19uNUk4d1hEdzNyWDd5V2NfaTJEV0U1bzZ3?oc=5",
+      "fuente": "Río Grande",
+      "fecha": "2026-11-29 11:29",
+      "municipios": [
+        "Río Grande"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Río Grande"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Modesta Irizarry Ortiz: la líder comunitaria de Loíza que da, incluso cuando tiene poco",
+      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY2lIcHRFNUN0M3NhWGxyMzUwWXlYeDVTZGxCSEtaNzlWSDU5M0wyaWQ5Njg0VVpUVW55ZE9oYlVYMHdiM1FJdE45eTJLNE82eXN4Ql91NUp5WVRraXVjZmhOWTZPU2d4b1hlNzRKNEkyeThFelpLLXZBWHRLWUo5WUNIUWhJMWJXaXZJS013UnJyaGJIWnFIVXZURDlnVlEwbDBYOGEwRGZwTG1ZWEg5TElVNUk3ZS1zaWRuS2MwYzUzbGpIenM3TzdKYmg4MGNXSjYwUmNhSHdlMWhtX25DUzExZw?oc=5",
+      "fuente": "El Nuevo Día (GN)",
+      "fecha": "2026-11-29 11:18",
+      "municipios": [
+        "Loíza"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Nuevo Día (GN)"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "¡Falta poco para volver a encontrarnos como pueblo! Del 4 al 6 de diciembre, nuestros 13 barrios se unen en un solo corazón para celebrar las Fiestas de Pueblo de Humacao. Música, alegría, tradición y mucho orgullo por nuestra Capital del Este. ¡Los esper",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSXFiLUZwT19vSE5tenU0RWl4dFNIRDZXZUl1ZzhJNkxrR2F3aERES1NONzI2bmg3d0oyWnA3M1NZcTNjSTc5YS1JcTdUb05ibWtZSFpCS016blBfQndSMHRQSmRiV0gwVExrZjd4Y25zZE51YnVKSW8zYzZfejZmYWxvZnZjeGtKa2l2eEZIQWZjQmVBeVlnLV9ZOXZRZjlnVkl6WE9HSUlLd21KZXJaQjMyUFRONTFHT3cteWtZMGNCVnFVeGVONVVmSG9lMFBfR3dVd09yc0tmM2cwaXZNZEYyZU1rZw?oc=5",
+      "fuente": "FB - Humacao",
+      "fecha": "2026-11-29 11:00",
+      "municipios": [
+        "Humacao"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Humacao"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "El domingo 13 de diciembre, los esperamos en el Paseo de las Artes para disfrutar de \"Navidad en Caguas 2026\", con música, alegría y un ambiente para compartir en familia. ⏰ Desde las 5:00 p. m. 🎟️ ¡Entrada GRATIS! ¡Separen la fecha, inviten a sus famil",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZXZCY3ZRaTlLSkFxR3VDYldNTDlIWmlhT3RieUFrWHN5VEtQVkVtVTBWckJHV0dhYVVqaFptblVkeUQ1eEhiTndVX2NjRUdwdFRtNHZUM09Id05WWGd2ZWMwWk5ERVlwem5JWG9QUG9SSk1OTFN2TEZKT3BuczRmZjNHY011M211c0tWRnlSN0FWaHdCMU5tU2g0S1FlbEdFQmFnVHpuSFFXYTQzOWlNWGd2c2hZbEZidGRuRDlEbTZJZDFaQk1Ca19DLUFNVnFOQUtTSHQ1U1NjOGR0c1pBN1ZCWDR1Rlp4OW5rTTNZaw?oc=5",
+      "fuente": "William Miranda",
+      "fecha": "2026-11-29 11:00",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "William Miranda"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Terremoto leve mag. 3.1 - Océano Atlántico, 82 km al noreste de San Juan, San Juan, Puerto Rico, Sunday 29 Nov 2026 a las 10:15 (GMT -4)",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjAtSkNqd3Q0S2Q5VUpULWpzMWVZREtKQW1jZ214SWplV29lWkRhNm9OUDF6Y3BiVXlPSHZlbWFfc2xSZHBpeWhXNUNxWjZxUkNKczA2cEdGMl9BaDZKcElWN1pvTTA0REZTTnNGTG1NRTJSR3gySmRkb2RQNW5qZm9SLXJuejN2ek5aUWhvT2tnWndIbXhDVE9kaVMtX2h4WmVYVmlQdWRlVUdFZHpVYmNzblpIeXJ0LV95eFpDaWxDZw?oc=5",
+      "fuente": "Fajardo",
+      "fecha": "2026-11-29 10:47",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Fajardo"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Hombre golpea con objeto a su vecino de 79 años en Caguas",
+      "enlace": "https://noticel.com/noticias/20261129/hombre-golpea-con-objeto-a-su-vecino-de-79-anos-en-caguas/",
+      "fuente": "NotiCel",
+      "fecha": "2026-11-29 10:33",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NotiCel"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "ACCIDENTE FATAL CON MOTOCICLISTA EN #CAROLINA CAROLINA: La División de Patrullas de Carreteras de Carolina investigó un accidente fatal ocurrido a las 2:51 de la madrugada en el kilómetro 8.7 de la carretera PR-857, en el barrio Carruzos de C",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZWFEUUhHTm9nUUNQc0Q0bmFmTWhIblVmYWVoTm5ibVNhYUV4dE53SUFhU0pHWXRlcDhEaWxsYkpLUUFqcFh0Q0JYWGxlWVlMX3FHNmtVaElvdUExOE5PYmlLeEN5dV9BV2R2YkNQOVFiY3BhVWF2VDVXbDNVNkg0Mjk3RVpIYTRvSW9HcGY3d01KVjFBcG1WQWhQOTIxeWh6VVQwOHA5S0d0clpZaHFnUEhmR2dITmpIU1B3aDRhWW9hMy10VGpVVl9lZ2xHR0xWQ0xYSmFPVGpJNjhXQ0xGMkE1dGRyQ1VtVGpzTg?oc=5",
+      "fuente": "FB - Luquillo",
+      "fecha": "2026-11-29 10:32",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Luquillo"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "SE LLEVAN MÁS DE $28 MIL EN PRENDAS Y MONEDAS DURANTE ESCALAMIENTO EN #RÍO_GRANDE RÍO GRANDE: Un escalamiento fue reportado esta madrugada en una residencia localizada en el kilómetro 1.6 de la carretera 967, en sector Las Tr",
+      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNGVKMHhmanVtOG81eWJSeHExOXNkMVNPeThGOEJPNFBUWjJZNUt5RVk3TThocWUtR05PZ3JWNi1zMm12SzFFbllRUk52WEdUM2pBaWgxelB1ek5SV3hSanZhdnVNdWg3Uk5iaUswOFNlcVlJdUFRMkRFSUFVcjRDOUg2VGN4RG9pNXFiU0xVRWdad2Qxb3hMbHB5OU0yYlE2Z3BneDlmLUp3N1kxbUZXaXRjcFk5RFEzZDlmQTh4NjJqbXNHalpFa1JUQVFveENFNDIyN3FUZ3dpN1VId2wxRTBHekJaOXZnVWhNYzRzTXNPUQ?oc=5",
+      "fuente": "FB - Río Grande",
+      "fecha": "2026-11-29 10:23",
+      "municipios": [
+        "Río Grande"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Río Grande",
+        "FB - Luquillo"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Destinan cerca de $28 millones para rehabilitar tramo de la PR-3 en Luquillo",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOEU2ZVV0SmJUMlVjaTNWU3loUmhYWE1UdWFtZUFIRFc5S3VRdndqOEhCa25yRy1DUXFGZmQwRTlqMDBVbHM2bTNIOVd2aDJydDZQSG9kRS10b0g4MkJ2cmZZR2hmUEQxbHVubDhaMTB0ejdYVklBNnN0MGNzYjlhRWFEWG9TQVRmWmVSZko0a0pNZElmd1BwSndLWjQ3anB5VHIzTGNKM0NVWjItVzZkOFIxMjdrejEw?oc=5",
+      "fuente": "Luquillo",
+      "fecha": "2026-11-29 10:19",
+      "municipios": [
+        "Luquillo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Luquillo"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "DRNA no halla rastro de caimán tras avistamiento en una playa de Loíza",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2NFV1pqckNrelZ6Z0VDb2NJcFlXejExSm1MOG92eDJuRGZvOFU5Wkt5OXVFUG9mTWlWS0ZqY3NGVlFLZTVsenJMczFfdGl6WWZFdE1PMC1oUUJySW51eE1EOGFTai1zVUROMmlfTzZOWm8wS2pqaVFfUFRMdS1CeVRDRWplWmhDaHlqZlBySGFVRE03eWszSlZfYVB3VGVVQlJYS3E3REZJakFUYjdIVzdB?oc=5",
+      "fuente": "Loíza",
+      "fecha": "2026-11-29 10:15",
+      "municipios": [
+        "Loíza"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Loíza"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Sectores con 60% de potencial de lluvia para hoy",
+      "enlace": "https://nelpr.com/2026/11/29/sectores-con-60-de-potencial-de-lluvia-para-hoy-18/",
+      "fuente": "NELPR",
+      "fecha": "2026-11-29 10:12",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NELPR"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Ponce extiende su racha ganadora a cuatro partidos y se mantiene líder",
+      "enlace": "https://noticel.com/deportes/20261129/ponce-extiende-su-racha-ganadora-a-cuatro-partidos-y-se-mantiene-lider/",
+      "fuente": "NotiCel",
+      "fecha": "2026-11-29 10:03",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NotiCel"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "LUMA reporta sobre 14,800 clientes sin servicio en la región de San Juan",
+      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZmpIX0Z5SGdBZk5VU0xhcXAya20zOWY0Q2dNSjVxdzFLbHZIY016VnJ5SnB4dU8xUTFGUDUtaUZFVTZ3ZVhxM3FYREdSbGRGc1Bic1hBS3B4dlRaNlpjalFvOFE1UXRhMXFjanhuU1NKU0hxUkpuOGhBd2dJWW1fMWQtblZOWDZKY0xXVUpTczctQ0p5eGxZejNhekxDcTdyQmR2T0QwT2NVbmFLdDhUVncyNFZfYnd5djVuRFVaaXUxQm1HU0N5ZGJQMFJWd2VxZGdlNWVUbng1cUQ1eUUwcEVTZTJsYzZVMFZv?oc=5",
+      "fuente": "WAPA TV",
+      "fecha": "2026-11-29 09:59",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "WAPA TV"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Identifican sexagenario que falleció tras ser víctima de \"hit and run\" en Caguas",
+      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeGV3WWZjUjhlb0xlZnZRM0xlbEluUHdwdHVZT2NySkkzbXNDQUFjNDd0Q28wbWNia2pfZWpCc2VYU2hGZV9fRnp6Z3pFbmFfbjl0b3N0Zzh3WU9pWXdXMUZyY3p6SS16dzJiamdpZmE0bnowNVpiTEdXaVkwYmNTSnhQaFdUdGRHXzlqdzcyazNKajBoOWs5N2h3RGloeFJIbzZFNlhQLUcxVTVpTHlQMkk3c0pFWE5ZVTk5dTZibWdJdFBYWTlUekdDZWFuUUdvVGJ2OGluRy0wRHJacF90T1h2UmJsSks4Yk9VQzJOQldSQQ?oc=5",
+      "fuente": "WAPA TV",
+      "fecha": "2026-11-29 09:59",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "WAPA TV"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "[LOÍZA] Hallan cadáver baleado de un hombre en Piñones El cadáver baleado de un hombre fue encontrado a eso de las 8:30 de la mañana de hoy, domingo, en la carretera PR-187, en el barrio Piñones, en Loíza. Según la información preliminar de la Polic",
+      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNW4xOFJydHpCZWgxNFAxRE9fa2dXTklpdFlfU3Y1OEp2N1lxNTI1d3RabjlZZHJ1Zll2Z0NVcFp4c19KdDNKVDZVZGVSZzBLY2trWS1UcEJ4SElpUFd5eHgxeVJDRGtVUkVUdGx3S0N4QWJPRXZOQ09VNnNTYW5NR2Joc3dqSXNfZmFzNTdpWGJlanFFbE9SNzRWSXB5c3Z1UzctS1dIR3FndWRTRnVjUEY3SEJVN1pBb1I1VDlnU2puVUc2SEpPZnRtRGpaLWNUUFFiRU5WalY1VWtKMThZWHBWQTktcXN5M3ljMjJ1bnoyUQ?oc=5",
+      "fuente": "En Contacto 787",
+      "fecha": "2026-11-29 09:52",
+      "municipios": [
+        "Loíza"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "En Contacto 787"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Las crecidas del Río Grande y del Yapacaní mantienen en alerta a municipios. En Okinawa urgen reforzar diques para proteger comunidades y campos, mientras en Yapacaní la erosión avanza hacia una planta de tratamiento de aguas residuales ⬇️",
+      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVHVPS0dGUExveHhsVXhJRTlyaVNJTGtCaDZaaGY1MEN2eG1VNHBEcTZYRGZ5UUI4cGRrT19MRE5Zc2VlVDVqaVBNSGVXeHhETU0wMHRCLVFxS0l1V2M2QWhrWDVXVXJ6REZIekRaR0hJdkJya0xhMnlfekJhWl9Tb3pUcFZhcWxUd2VvZTlLUG1kMF83YlpGTVU0M0wtQkRTSDZISmFfY2V1VW5BVnFEdGVHaTl6MFlmX2lmaWZSRENPNEJVV1Q0SlV1VzR0NHhTaWgtcGo5eGtRZ195RkhEczZlQ2RQcms?oc=5",
+      "fuente": "FB - Río Grande",
+      "fecha": "2026-11-29 09:27",
+      "municipios": [
+        "Río Grande"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Río Grande"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Hombre de 79 años resulta herido tras ser agredido por un vecino en Caguas",
+      "enlace": "https://esnoticiapr.com/hombre-de-79-anos-resulta-herido-tras-ser-agredido-por-un-vecino-en-caguas/",
+      "fuente": "Es Noticia",
+      "fecha": "2026-11-29 09:22",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Es Noticia"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "🎄🇵🇷 ¡Esta Navidad, vámonos a Vieques y Culebra! ⛴️ ¿Vienes a Puerto Rico para compartir con los tuyos? ❤️ Añádele una escapadita a Vieques o Culebra y creen nuevos recuerdos juntos. 🏝️✨ En Boleto Seguro te confirmamos tus boletos del ferry. ¡Tú r",
+      "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lV296WHh0OWZ1ZWFfQjVxaktJMXROVGF6SWRZN0drWVpLTTh2dlNPNnFUNlotRUNtMGhqTXNuSFB2cUNyUTNTdmxtbEIyNFVTX1lNODVkNW93WGlLaTNfQWFDUW1nUjhKcl9icjVkcE5kdw?oc=5",
+      "fuente": "FB - Culebra",
+      "fecha": "2026-11-29 09:20",
+      "municipios": [
+        "Vieques",
+        "Culebra"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Culebra"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Destinan $27.9 millones para rehabilitar tres kilómetros de la PR-3 en Luquillo",
+      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZHpodHQtdVByeEJCR1lXSTNRYVZ1NmxaV01rbnFoZk5kaW5uMUZCZF95Z0FTc1B0dHpzZWZ6TzNkYWI3UnQyODBvVEY4c2dFakQ0ZU95SFVBZ3VUTDBDcHNPTDdfYlAxcU9RdlprandZcjdaOGFzLWdnS3hIS2lwRE9yTXZtZlpaTFIyV2xOY3l4cHlqX3AtMTRYcEd5TXVKS2ZtV2ZKM2cxUWFnN1RfNjc0ejhlVk5EMXhoLV92bzlUNWpMbFlqUlgtQmJTMVFiNFVWQ210bG84TVVSbXJLbW9qbTNucGh2MFRSby01dzN5WlNHX2xF0gH8AUFVX3lxTE9sZ25BN0pHakFJX09qNTZvWVRmNzlfS2stbV9ZdEFTT0llMmRvbzBfYXcwVTJQU0xSTUxBZ1ZpQnpKQ3Rjd2xKNDVJdF9uX29RZWJXbXJzUG45RmYwY2wwWVRZdW1kRFhkbkh2UlM0N2VUOE5QZk5NY2NhWUZ3NnhvdW1LRl83NFJITE9qMnVCQW05YnVGRnBjQl80S05oN1NWSU12WUljZ0h0bFJmcmVlN1IxNE5yV2p2OG9kS3hiRUFQcldOa3pWb184cm1qUkg1UzdtRjdab2hERTVzR3MyRFlxNE5TaEk2VmpjLVpieDhEMFpuTHRJX3J6TA?oc=5",
+      "fuente": "Luquillo",
+      "fecha": "2026-11-29 09:06",
+      "municipios": [
+        "Luquillo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Luquillo"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Condiciones marinas peligrosas para las costas del Caribe",
+      "enlace": "https://esnoticiapr.com/condiciones-marinas-peligrosas-para-las-costas-del-caribe/",
+      "fuente": "Es Noticia",
+      "fecha": "2026-11-29 08:44",
+      "municipios": [
+        "Culebra"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Es Noticia"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Muere motociclista en accidente de tránsito en Carolina",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa19aWWtGb1ZsbC1nZGR1dHA1QjVsNm5KT2VnSGFvbTRqUk82dGd1NktadW50RXFRVm5SeFktUGo1NHpIaFdGWkZ4MXlpVUFUVlA2YzdfN0tJX2ctb3hlRG5vNF9yWGxqU1NSY0ZQS3Q0MFhzcjllUktSNTNVSmtxQzdiRExaVkRfejRkbmxLUno2ZkUxOU5qNVZZRzVOaFZvZllMbUdnQ3d6MVYzMGxFR1VYZ2xrdmpNR0E?oc=5",
+      "fuente": "Primera Hora",
+      "fecha": "2026-11-29 08:29",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Primera Hora"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Inversión de sobre $27 millones para rehabilitar PR-3 en tramo de Luquillo - Foro Noticioso Puerto Rico",
+      "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE82cjNGRk9LMUk3SHVSdXh4cnBKX0U0a2ROWW5XaHRHemI5X1c5czk0T3pWNUVUT0prZnp3?oc=5",
+      "fuente": "Luquillo",
+      "fecha": "2026-11-29 08:26",
+      "municipios": [
+        "Luquillo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Luquillo"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Conductor arrolla mortalmente a sexagenario y huye de la escena en Caguas",
@@ -111,59 +739,105 @@
       "fuentes_origen": [
         "TeleOnce"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
     },
     {
-      "titular": "Identifican sexagenario que falleció tras ser víctima de \"hit and run\" en Caguas",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeGV3WWZjUjhlb0xlZnZRM0xlbEluUHdwdHVZT2NySkkzbXNDQUFjNDd0Q28wbWNia2pfZWpCc2VYU2hGZV9fRnp6Z3pFbmFfbjl0b3N0Zzh3WU9pWXdXMUZyY3p6SS16dzJiamdpZmE0bnowNVpiTEdXaVkwYmNTSnhQaFdUdGRHXzlqdzcyazNKajBoOWs5N2h3RGloeFJIbzZFNlhQLUcxVTVpTHlQMkk3c0pFWE5ZVTk5dTZibWdJdFBYWTlUekdDZWFuUUdvVGJ2OGluRy0wRHJacF90T1h2UmJsSks4Yk9VQzJOQldSQQ?oc=5",
-      "fuente": "WAPA TV",
+      "titular": "Muere peatón tras ser atropellado por conductor que abandonó la escena en Caguas",
+      "enlace": "https://esnoticiapr.com/muere-peaton-tras-ser-atropellado-por-conductor-que-abandono-la-escena-en-caguas/",
+      "fuente": "Es Noticia",
       "fecha": "2026-11-29 08:14",
       "municipios": [
         "Caguas"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "WAPA TV"
+        "Es Noticia"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Humacao, Capital del Este",
+      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xTkJRTldvM1ZoT3pCZVVDS2labGpkZnhGMGhnZHg0eTRvODJLRDBpNjRteGlhcFVwZXUtamJjRllOTVNsbC0tTDNBR3pIbkxkMDc2S3JEbUx4SjN5Qy1Xd3pmcjVLSzNZbkRIcnVkYTNWaFM1STctMENB?oc=5",
+      "fuente": "Telenoticias",
+      "fecha": "2026-11-29 08:04",
+      "municipios": [
+        "Humacao"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Telenoticias"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "¿Un caimán en una playa de Loíza? Esto dice Recursos Naturales",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOODJuX3R2ZmpXTHA5eFgtYlRsd3c1a0lwUWpaSDRUUGRrUVYtanBPVjNpQl8tRW5jVWN6d1hESVdGN1FKa0k5aFpXXzZaa0Y1M0xWTGJ3ckVvU2pMWW91TTBOTWxhczliQmJUaTJUTTJhTGZlYmNTcDA0R1lqaWdSOUdRcFB5UHVXUGtiNEZ3aDFKNzNvMG1PSnlUTGZTRTNzdWdUWThFUFdrRGl0RWdLY0M2VVNvbGh1Z2FBQ3NZTQ?oc=5",
+      "fuente": "Primera Hora",
+      "fecha": "2026-11-29 07:49",
+      "municipios": [
+        "Loíza"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Primera Hora"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Muere peatón de 60 años en incidente de “hit and run” en la PR-1 en Caguas",
-      "enlace": "https://www.elnuevodia.com/noticias/seguridad/notas/muere-peaton-de-60-anos-en-incidente-de-hit-and-run-en-caguas/",
-      "fuente": "El Nuevo Día",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYVZNLVNpSGxvbGtVTlBMZ05pSDJmR3FjaFJsQndZY0p4Z0I3YUVkSmNpaVNGbmo5bW1SMndUdkFLWFFQd3hrY21HTXpncDB4cXE3NlJ0OVd0MF80QjBYaXByZE16eTk3OWsxdzBpaTF5VEc1dm9sMW5La3JFdmZVRm9DTnZHRmxSMWEtUm5lRmZudXpaa3AtU091SFVGZnN4bEJmZThMX25DbzNjZmxPbGhBbUU?oc=5",
+      "fuente": "El Nuevo Día (GN)",
       "fecha": "2026-11-29 06:30",
       "municipios": [
         "Caguas"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "El Nuevo Día"
+        "El Nuevo Día (GN)"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Se incendia embarcación en marina Puerto del Rey en #Fajardo Un incendio en una embarcación fue reportado a las 11:54 de la noche del sábado, 28 de noviembre, en las instalaciones de la marina Safe Harbor Puerto del Rey, en Fajardo, informó la Oficin",
       "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWEExUTZZakhiUXF3UG1Od2U3U3VGU1J4VVdXZl9YelN2S1h6SlVjWVd5NHhOSnhGT3dyN2htTF9BdlF0eWZac2dxY05aNXFWa1VyUW5HbGlRX0tCZ0pkVFJqZ1IxNktrU0V0SGZuOVB4OHVVVkJSTXRKN0R2ZmZTZTZXa0k1b3NDNWVlSXhtT183YzhObGRmanMzYmo5bGJ2OENwMm1uLWkyRUFWUVlncWhGOEp6dHVRdGhYN2tXZnpLRXlrSWRHdGdPelZCcXF3emZNcHpvNl84VXly?oc=5",
-      "fuente": "FB - Fajardo",
+      "fuente": "Gobierno PR",
       "fecha": "2026-11-29 06:27",
       "municipios": [
         "Fajardo"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "FB - Fajardo",
-        "FB - Vieques",
         "Gobierno PR"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "🚩🌊 DOMINGO VENTOSO: PRECAUCIÓN EN EL MAR Y LA COSTA✍🏼 El Servicio Nacional de Meteorología en San Juan advierte que hoy, domingo 29 de noviembre, existe riesgo de corrientes marinas peligrosas en varias playas de Puerto Rico. El riesgo",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT2NMTDJ6eFBsdlhucGtSVTZINnlmdGdzYzNYbkVUbVdhLUViYTQ0cm51Q3pFMUZxLUdBVXd2SWdaS0VMUG56NF9sT2NJczRlQWVQQlNyTVdyZ0JkbkRvV0ROREhvTHhDNEFpbERWT1ZjeVRxRTM1VEF1bU95ZU1uS1JIUFpCaXB4akpjQ2tJcEo5SUdtaERpMmRiaWx2ZkZKQVh1Y0Rqb1dULWx6NXg5QUZ4WUFrdVV5dEt5SUwtN1BITm4zVkxmWjBDVGJDSUMtTFVXY0F0X1hKY0J5TnRPQk5ZUE1JcHFW?oc=5",
+      "fuente": "FB - Culebra",
+      "fecha": "2026-11-29 06:09",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Culebra"
+      ],
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Asesinan a Héctor a tiros en Caguas Héctor Manuel Ribot Puchales, de 32 años, resultó herido de bala frente a un establecimiento de la avenida Luis Muñoz Marín. Una llamada al 9-1-1 alertó sobre el ataque alrededor de las 2:05 de la madrugada del sába",
@@ -177,60 +851,8 @@
       "fuentes_origen": [
         "En Contacto 787"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "CAPTAN EN VIDEO UN CAIMÁN JUVENIL EN LA PLAYA VACÍA TALEGA EN LOÍZA Redacción Islanewspr/ — Una ciudadana captó en video lo que aparenta ser un caimán juvenil mientras se desplazaba cerca de la orilla de la playa Vacía Talega, en el mu",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa0FhYXNoRm5yNUNlWG9VR1ZpTEw2QzY2eHdMUWtXS0RTMVNlUGlHa21wekpsMXpvek4xTVpvZUpYSXRsdFA0MzFocU5CS3Q3S0ZDMWVXbnlVQmlja3UtU3VWSXBfVGh3NUY1YW9tUFhVRE9vLVRLaDdRSzVqV2NTeUIzOWVfTUNvbWFKWHplWERySGtRU1dfOXBSYmxCM3lqYXc0T08zczY0SDhuTjNjaDItQmcwSVpTWFZnTm9fU2FqOTU2OEI1bEVneE1FN0NDYTJVRnNGUHQwRHJPWVRpZkZGSmNOcXZ4VWN6bU1fdmtVdw?oc=5",
-      "fuente": "FB - Loíza",
-      "fecha": "2026-11-28 23:36",
-      "municipios": [
-        "Loíza"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Loíza",
-        "FB - Vieques"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Modesta Irizarry Ortiz: la líder comunitaria de Loíza que da, incluso cuando tiene poco",
-      "enlace": "https://www.elnuevodia.com/magacin/inspiracion-liderazgo/notas/modesta-irizarry-ortiz-la-lider-comunitaria-de-loiza-que-da-incluso-cuando-tiene-poco/",
-      "fuente": "El Nuevo Día",
-      "fecha": "2026-11-28 23:10",
-      "municipios": [
-        "Loíza"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "El Nuevo Día",
-        "El Nuevo Día (GN)"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Llega a Viejo San Juan una nueva marca de lujo",
-      "enlace": "https://www.elnuevodia.com/negocios/empresas-comercios/notas/llega-a-viejo-san-juan-una-nueva-marca-de-lujo/",
-      "fuente": "El Nuevo Día",
-      "fecha": "2026-11-28 23:10",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "El Nuevo Día",
-        "Fajardo",
-        "El Nuevo Día (GN)"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
       "es_nueva": false
     },
     {
@@ -245,9 +867,9 @@
       "fuentes_origen": [
         "En Contacto 787"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
+      "es_nueva": false
     },
     {
       "titular": "¡Peligroso y armado! Se busca a Gaby por dos tentativas de asesinato en Humacao",
@@ -261,109 +883,40 @@
       "fuentes_origen": [
         "Primera Hora"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
       "es_nueva": false
     },
     {
-      "titular": "𝐌𝐮𝐞𝐫𝐞 𝐮𝐧 𝐡𝐨𝐦𝐛𝐫𝐞 𝐞𝐧 𝐮𝐧 𝐚𝐜𝐜𝐢𝐝𝐞𝐧𝐭𝐞 𝐪𝐮𝐞 𝐥𝐚 𝐏𝐨𝐥𝐢𝐜𝐢́𝐚 𝐢𝐧𝐯𝐞𝐬𝐭𝐢𝐠𝐚 𝐜𝐨𝐦𝐨 𝐮𝐧 𝐩𝐨𝐬𝐢𝐛𝐥𝐞 𝐜𝐚𝐬𝐨 𝐝𝐞 𝐟𝐮𝐠𝐚 𝐞𝐧 𝐥𝐚 𝐏𝐑-𝟏 Caguas, 28 de noviembre de 2026- Un hombre murió la noche de este sábado en un accidente en la carretera PR-1. L",
-      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdWpGek9JWmQ0cGtqOURPY080MFFSeWRNRTZoak05aTNGbzVxWERDOEtNbklXbGdGYzFKa3BuS3ZzUm5YY2ZMUm43SGtuVUZTel92TF9pX05iZE03S3NaM0FxZWRzbHFtUkJpRmF2UTZhOHRwQ0x3T0E5a2t5dTZTY0l1RXpXb3JSNkc5M05XYUdLcXpWMEdZS0h4ZXJuVllsZHRwQTdUMnRuNUxiZHNFbW9PUk1SSDBERGY5SmFOOVhPby1aMDZGc3NuemZwTjkydS1QUlQ0aHhUVTNYU3pLSEo4d1d6S1Z1NXpoSXV3?oc=5",
-      "fuente": "FB - Caguas",
-      "fecha": "2026-11-28 21:04",
+      "titular": "La Pistolera News & Radio. . Riverside Building Materials 🟣 ¡REGÍSTRATE GRATIS Y GÁNATE $25 EN RIVERSIDE!🟣 Acompáñanos hasta las 10:00 PM, en Riverside Building Materials, en Rio Grande City. ¡Ven a disfrutar del mercado, conocer nuestra tiend",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbGRQUXY3SzJjemlzM3dNWndnVVJBSGhNRkpWNk9QZXFuaEZiUUFKTkNIV3NyZGVWSXAzU0dQcmhaMm95b2RyNkNRTUVOOGt6YlFrb1lUNWQ4U3hlczFNN2F2eTJZTG9WcFVFOTFNcVhHRkdGendtX0RZeG5KZGNMcW05ejZDbEFIR3pyTUpBcnFTckVoMEljcmNoV0xfbDVPcTFaRGs4VDRsb0ZIai12d0lEWGhHZkhKT0pFRV9xVzZiMnI2MGJRcDBjaU9FVHZTXzhuOFk3dGRSOXMtdU9lU1ZIMmxvREFBMi1KRnVoZUpqNjNHNHpJcE5BOA?oc=5",
+      "fuente": "FB - Río Grande",
+      "fecha": "2026-11-28 20:07",
       "municipios": [
-        "Caguas"
+        "Río Grande"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "FB - Caguas"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Compañeros del Turno D de la Estación de Caguas atendieron esta noche un incendio de auto reportado en el barrio San Salvador, en ese Municipio. Los bomberos Luis D. Medina y Jesús E. Ramos trabajaron en la extinción del fuego, logrando controlar la",
-      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM0swSEFWelVvaUEtWlBjcDRId0lFYjJQVGpJV1V6ZDhHamtvVU1XaThlVGJST3ByNUVaYTRPWVlmWG5TQXZhekxZZGZJQTRaakFJdHo1bnY5aTh3VjViOUtIUEEyQTFSUzBybi1JaFdUX0tfX1JKSnR3RWRIRi1lc0R4RlVUZHM0LThOQjhSeUxzaTNnSUhjM3dVVFM2eVc5cXUwT1EyVkVHMFFNcV9BUWliLS1xYW9tTmZnNzJZMjhKeFc4N0tnLXJoaDR0anIxVVV0UHBUMDg4RFZJbURqYVFyNmd3WlE?oc=5",
-      "fuente": "FB - Loíza",
-      "fecha": "2026-11-28 20:14",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Loíza",
-        "FB - Caguas",
-        "FB - Cataño",
-        "Gobierno PR"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "#JUDICIAL Tras varias horas de luchar por su vida, murió Erick Cerchar Cataño, de 34 años, en la Unidad de Cuidados Intensivos de la Clínica Cehoca, donde permanecía internado desde hace unos días, tras sufrir un aparatoso accidente de tránsito en mot",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQb0pqRU0wWDhXTjA2cEliclBFVG9JOGpqRndVOEp5QmhvX1VRc3lWLWVLNmtHM01YVFlGOEJ2UHFMcU5EWGViNFQzOUJXSThNem0wd0VEalYwS3BBdEkyT3h2c3pzUzBscVM4M1hxamx0T1dpVGR1d1NvV3BZbjJnUm5RV1Y0cVk0dTh5QzgtTWNIR0RNeEdjVlA4bHZ0V0JYSHZ1QU8zQjhPUjZxMHhXX2ktYzJEcnR0UEJzZ3V0R2VUVEFhcFJhVy1nZG9jLThWNEVITzNEeFM4T1hGQVpwX0FiZzZQZmZabXlpOFEzeTdnRHc?oc=5",
-      "fuente": "FB - Cataño",
-      "fecha": "2026-11-28 20:13",
-      "municipios": [
-        "Cataño"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Cataño"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Jonathan Morales: “Me sentí como un nene chiquito” Así dijo sentirse el veterano receptor luego de reaparecer con los Criollos de Caguas tras diez meses de inactividad en el béisbol tras sufrir una peligrosa lesión. 🔗 Detalles: https://criollosdecaguaspr.com/",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdGJHS1I3LTN5QlpYV2I2aUp3Q0l2bDJxbUxnZzhuUEd0Q2RBRmEyaGVvb3lhdmdublVscGpQSUs5MlJGZ2lfWkdvandCQ3AzMzI1TGRmYXJNNWZYWTFUNDlzOWJ1U3hsWDk0eV9jdEJra1lGOEZ3S0MtNkdUSzNTMDloSTlxQ2ZxX3J1SmhfZGFjVGFja0NTUkxUUFBlVUhpdFVmajNVNk5aNGhQTTViY2FnY3VOMW5TNmVtWk16Yll6YjZCNHhSS1UtaWRaUWRzb0VkUGRLRHRsNmltcVhwYjlvN214dVVXYVE?oc=5",
-      "fuente": "FB - Caguas",
-      "fecha": "2026-11-28 19:45",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Caguas"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "¡Mañana defendemos la casa! Nuestros Guerrilleros de la Liga Puertorriqueña de Baloncesto se enfrentan a los Criollos de Caguas y necesitan de su gente en las gradas. ¡Ven a apoyarlos! Tu presencia y respaldo son importantes para nuestros jugadores.",
-      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdXNGRVRpT0ZPVHlVYjdRSVBHQnN4OFVBd3ZUd0NiV2U4dTcwZ0ZKOU1YbUVHQ2tqTmRMTXhjWVRBNDFxN0FoalFHNzZqanp5aUoyNmlwcjlKd2xDRWxlSHF4QVM0UXYwX2xMNG1SbzFfMFdiRnoyaURna1Voc293NDBkSnA0NERvUTdpMzlMM0xiLVRiZUxOcVRMQ2ZVNHdLSlJkRmxsdTF2Umw3WndjbmdSMTJWOER4aG5fWVNsYU5nRlZPY1o5eVhzb3E0LUsyTjVDZmZITzlZelZwdjRhU0NNVDhtUU0?oc=5",
-      "fuente": "FB - Trujillo Alto",
-      "fecha": "2026-11-28 18:28",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Trujillo Alto",
-        "FB - Loíza",
         "FB - Río Grande"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
       "es_nueva": false
     },
     {
-      "titular": "¡Nació en Humacao! Conoce cómo se fundó el pueblo de Juncos",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ0lfMGVQQ1JNajJVZk8yMk1sUWtfZjNwQ29QU28yTnlfYmZnUW90MWFBZWFER3lOLTg0dzVMYkxnOFZSdEJTWkRHaTRjVW10ajN6M3gtd2t2SHIxWmozdFJlX19sV2Q4TGYycmNuRk9oRnBmZ2pPRUV5bk9uQVFjY2hVQlRXcnR4bTJYZkxlS2VPaGI4a0lSTk1aZDRtMF82NEQ4YmRrMFJlTU5qSkxEeFRrX2oxcGRRcVdQeEVkd9IBxwFBVV95cUxQRTBGZ0tobVJvRWp0Mlc1OEJEZlBBa2toWGNvMlQ5c01DRVpPeVdmSlBKb0Qza091a01QSmhNNHVlLV96bGJSblVRZTlnMUNOSlpranZLVGE5YTg5bjhQbTlQaW1qWm5QcEg5TjBPcVFNNEY5VkdNWG12b253V0p2MFdRWWNxTW5xLVMzajlkUUd1YjlJb3B6ZnZ3bFBONHhVQVc1OW16NmRZTW1UU2R2YVpYQS1YdmJMdVNRakVudTBwcXJWTFRN?oc=5",
-      "fuente": "Humacao",
-      "fecha": "2026-11-28 17:53",
+      "titular": "IDENTIFICADO ------Un hombre identificado como Héctor Manuel Ribot Puchales, de 32 años, perdió la vida tras resultar herido en un hecho ocurrido durante la madrugada de este sábado en Caguas, Puerto Rico. El incidente fue reportado aproximadament",
+      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRnJITzNYNkIwVzRBNTU4VXNZRlJsTnM4MFJPcTdJSkNZa3BETENOcy1jYjhBTlFOclM1bndXS2k5YW1WYi1RbzF1dTV0UGlnaUphYzFyV1d2VWN0UVM2VmZrQ0VXeExseHRvSHRKOTNMR0ZEUnAzWjVFU0lZdjRvenBHYjhCZVc0Z09aSU01eDVlQkFrc3hvTk44NFFVSUVyS1pTa1BxeGVpdi05ODI5TVlyd2JiQUFVZ25qWGlmaW5QT2h3VU1yTVpFSVNtYmJfN1dxdHQ2TGphVEo5eHVwYlItdm1jYmN0OWVj?oc=5",
+      "fuente": "En Contacto 787",
+      "fecha": "2026-11-28 19:04",
       "municipios": [
-        "Humacao"
+        "Caguas"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "Humacao"
+        "En Contacto 787"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
       "es_nueva": false
     },
     {
@@ -378,8 +931,8 @@
       "fuentes_origen": [
         "WAPA TV"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
       "es_nueva": false
     },
     {
@@ -394,214 +947,8 @@
       "fuentes_origen": [
         "WAPA TV"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "¡Captado en video! 🐊 Una ciudadana se encontró con un caimán bebé caminando cerca de la orilla de la playa Vacía Talega, en Loíza. NotiCentro solicitó una reacción del Departamento de Recursos Naturales y Ambientales (DRNA) sobre el avistamiento. (",
-      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWDhOQnlVU3hGY0FCaFlIRjFFcWY2UTNWYmI3dUtVVmY1dFRhcW5RVEdVYURiVGtVMjZ2TzFlVkN0aWRPWXpIMmEyV3c2ZjkzdnJpYklONWI0aEdoNXpmNVB0MC1zemdvLUJtb2lGZGU3UXhESllCLTZGZVgxbXlKVlNkWG5VeXBqSFloS2IyQlMxUWQyYURuSV9DYlg1Qkktd1ptbjlhZ0V2OF9YbjBxMWpVbl9aR1RTTGVtamNtUGZHSHR6dGRXTDdCVGM1OFZDNzd4N21tSTJjUVJQaUM1S1oxLU9uNFpHd181dC1RWWE?oc=5",
-      "fuente": "FB - Loíza",
-      "fecha": "2026-11-28 16:31",
-      "municipios": [
-        "Loíza"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Loíza",
-        "Gobierno PR"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Deseamos notificar la partida a las moradas celestiales de Herminio Cruz Rodríguez.  Natural de Fajardo y también residente del mencionado municipio.\n\nHerminio Cruz Rodríguez tendrá un servicio en su honor en nuestras facilidades el lunes 30 de noviembre de 2026 de 12:00 pm a 6:00 pm. \n\nLa comitiva fúnebre estará partiendo el martes 1 de diciembre de 2026 a las 11:00 am desde nuestras facilidades hacia el Cementerio Nuevo, ubicado en el Barrio Sabana de Luquillo. \n\nA nombre de la familia, agradecemos toda muestra de amor y solidaridad en este momento tan difícil. \n\nAdemás, también deseamos agradecer que puedan dar like a esta publicación, como muestra de que esta información fue recibida. Igualmente, solicitamos que pueda compartir esta publicación para que la información pueda ser difundida entre amigos y familiares. \n\nQue descanse en los brazos del Señor…",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcWpqcW9Na2YzWE9oVEV5TWdTZ1NUNm1YdlA2eXVxSXNFTTI0MzlpV2dLeTdGcEFBaVpIYzR4SjIzVGNONENMamxneTlaSjNkYS0zMUdqNGRtZTVkV1pEbVlfcHd0YXdTS2VPOHJhNGtOaHFtNmJRU2NiTW1OU1ota3U0Mi1IT3p2bkt6eW9OUnU3RXF5UWFoVFl1MmUxdW03V3M1ZnNiUmxLTGU5amFWUmdkcE8yUDZTcVBsczFvZzRDb2Y3RVQ3X1FnWVZlVHN0VnRCWDZKZ0ZjT1k5d3NLeTMzaGUyNGM5b2c?oc=5",
-      "fuente": "FB - Naguabo",
-      "fecha": "2026-11-28 16:19",
-      "municipios": [
-        "Luquillo",
-        "Fajardo"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Naguabo"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Investigan circunstancias en las que un hombre de 32 años fue ultimado a tiros frente a un negocio en Caguas. Los detalles a las 5pm en Telenoticias FDS.",
-      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORUZidFRNakZjNDNYZHRWbEVMYW9qVkNqU29PSUVfeVJDRS0wRmx3TFM1amJ2RnBtVUk1MGpLbG54ZUk5azRVX3dCMzJudGhJOHROWi1xSmJfeHdwdTVTbl9uSW1LcW5tZjNnVU9QeGxFV3FqbndpeENiOWtTZlU5QnlOQ2hIMHM4cHBrdlVhT2FPb21NSzlhVUY1dmQ2OXByRGVHMUVOWGZhZ2hPMnhobDE0OWxCYU5CQ0xQbEtiaXhjOV9IV2lLYUxWVmJJMFp6ZndzdEc0Z1dDRjRreU1GbQ?oc=5",
-      "fuente": "FB - Caguas",
-      "fecha": "2026-11-28 14:43",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Caguas",
-        "Telemundo FB"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Sumando esfuerzos por la... - Humacao, Capital del Este",
-      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjZrSmVsOXRRZ0oyZnlZVDg5YmI3NTdGMGJ0RGgxeGxoQW15TzFweWhOQ3l1bUQxUjlGbnktM1NwSmhnb2xJb1RvNVowb2U1SS1QY2s3eWlMRFVJTnhDcjZnei1oMG1zUG1MdDNPaEdzUFFmU1hFZVZiUVE5d0NfMjhldkpJY1RmN1pEcExR?oc=5",
-      "fuente": "FB - Naguabo",
-      "fecha": "2026-11-28 14:42",
-      "municipios": [
-        "Humacao"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Naguabo",
-        "FB - Cataño"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Sumando esfuerzos por la seguridad de Humacao y de toda nuestra región…Nuestro comisionado de la Policía Municipal, coronel José Juan García, fue anfitrión de la reunión regional sobre fondos de seguridad pública, junto a representantes de Fajardo, Ceiba, Vieques, Las Piedras, Naguabo y Yabucoa.\n\nEntre los avances para Humacao, ya logramos encaminarnos hacia la adquisición de un Tower Cam, mientras continúan evaluándose y votándose nuevos proyectos de seguridad. Más herramientas, más colaboración y un mismo propósito: proteger a nuestras comunidades. 💛❤️💚",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOS2xnUEw4R1VndTZfMHpLWHFvbXlzNHdjN0M3T1VKbF82ajhPTzNGTzEtOUdzRy1ha3FyMkdKNFFnTEI2VU0tT2I0MWk0ZlNES096Q1loem5oOWdUcVlVQ1NpSFkteW4zLWZaVVFsRXlfbk91VVQ1TnpzSmZoRUh2TmF3MHhEYjJZSEx2MmV1MlY0d3JjYS1MM1NhM19aeGdIU0JKR2VYcjdxZkdzQnBVTEgwSC1kVW9haTZHXzRuM295ZGJtcVRRa3doZk9qNi1YSFFXcXo5Uk50RlEzQ2QtVXk5OVUtN3dmcDJ4UQ?oc=5",
-      "fuente": "FB - Naguabo",
-      "fecha": "2026-11-28 14:42",
-      "municipios": [
-        "Fajardo",
-        "Ceiba",
-        "Naguabo",
-        "Humacao",
-        "Vieques"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Naguabo",
-        "FB - Humacao",
-        "FB - Vieques"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Humacao, Capital del Este",
-      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLTZNSm9CbjFaZGZpTXNSTnc0VzA2M2Y3M2JJTW5MajJ2QTl2SktRQnNxbWtIZmxGZnhES0VlczIyS3ZmdVlmMWpuV2hIZjZnQXVxeFJCQ3ZvV0QxTFJ0UzlzZ2hCUlB6UlVXaFRSdTQwYkxIakwzVm1ubDZ2bHkxeWdVTHdZRm9RR2xBUDVB?oc=5",
-      "fuente": "FB - Naguabo",
-      "fecha": "2026-11-28 14:42",
-      "municipios": [
-        "Humacao"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Naguabo",
-        "FB - Cataño",
-        "FB - Vieques"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Dos gatitos en adopción en Río Grande",
-      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUVid2FaTGFSS3J0U2VXR2FZZHBmU2tXX2hoSjlyY0gwLVc5V09KY3JMVzNyX2V4Z3dxQ18yZmlORTJHNVFDZWFFUV9mRk1hRnI0NWZNYzBXN2x0Y1REd05lTGp6VWw1Tlo5N19FLXd0b0d3MkRGTE4tRnh2NEpKWFVTRWhaVXYybG1weXB4a0Q?oc=5",
-      "fuente": "FB - Río Grande",
-      "fecha": "2026-11-28 14:24",
-      "municipios": [
-        "Río Grande"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Río Grande"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "‼️APROVECHA‼️CD Realty en #Fajardo.",
-      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMzBsOWtoT25URHE1RFBLTXEtVDBKcXROV1hNRTZma29GRGtja3dOUEQ3cmFXZk1FR2dzNTh0SHZQSDgxRHUwOW9tRWdJWEhzR011RXZ2czdpOW9fTnNlYURjUmZPcHQzRFAxOWZTUkVhN0plaXhiSldnQmRETklFdXdGOHdkX1k3YjFjVmViUVlMRlpvNVJIdG5n?oc=5",
-      "fuente": "En Contacto 787",
-      "fecha": "2026-11-28 13:49",
-      "municipios": [
-        "Fajardo"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "En Contacto 787"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Acueductos reparará avería en Santurce el próximo martes",
-      "enlace": "https://noticel.com/noticias/20261128/acueductos-reparara-averia-en-santurce-el-proximo-martes/",
-      "fuente": "NotiCel",
-      "fecha": "2026-11-28 12:34",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "NotiCel"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Pescado fresco en Villa Pesquera Herrera de Loíza, Puerto Rico",
-      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT01sbFNDUGlyallHRFM2VlJMZVV3RjBGRC1mXy1LR09ya0x0SXUxUlUxR0FMcFMxX3JDQ1R4VmtvMnRfa3lmeUhXU195Y2h1RmpLRTBwNWZZR2R6YlZBMGszRlZ5ZHRHMnBOXzdjWE8xazJ5emxkd1NtbFNiZHFGa2ZwNlpVWGhZR3VvYlBNa3I?oc=5",
-      "fuente": "FB - Loíza",
-      "fecha": "2026-11-28 12:11",
-      "municipios": [
-        "Loíza"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Loíza",
-        "FB - Río Grande",
-        "FB - Vieques"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Aibonito y Barranquitas completan barridas y avanzan a la semifinal de la Coliceba",
-      "enlace": "https://noticel.com/deportes/20261128/aibonito-y-barranquitas-completan-barridas-y-avanzan-a-la-semifinal-de-la-coliceba/",
-      "fuente": "NotiCel",
-      "fecha": "2026-11-28 11:10",
-      "municipios": [
-        "Ceiba"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "NotiCel"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Reportan asesinato en un «sport bar» de Caguas",
-      "enlace": "https://noticel.com/noticias/20261128/reportan-asesinato-en-un-sport-bar-de-caguas/",
-      "fuente": "NotiCel",
-      "fecha": "2026-11-28 10:49",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "NotiCel"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
       "es_nueva": false
     },
     {
@@ -617,71 +964,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Asesinan hombre de 32 años; fue identificado",
-      "enlace": "https://nelpr.com/2026/11/28/asesinan-hombre-de-32-anos-fue-identificado-6/",
-      "fuente": "NELPR",
-      "fecha": "2026-11-28 10:00",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "NELPR"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Balean hombre frente a establecimiento",
-      "enlace": "https://nelpr.com/2026/11/28/balean-hombre-frente-a-establecimiento/",
-      "fuente": "NELPR",
-      "fecha": "2026-11-28 09:56",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "NELPR"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Hombre roba mercancía en Walgreens bajo intimidación",
-      "enlace": "https://nelpr.com/2026/11/28/hombre-roba-mercancia-en-walgreens-bajo-intimidacion/",
-      "fuente": "NELPR",
-      "fecha": "2026-11-28 09:53",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "NELPR"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Espectacular Encendido Navideño 2026 desde Caguas, Puerto Rico 🇵🇷 ♥️ VÍVELO #reelsviral #puertorico #fyp #DiscoverPuertoRico #paisajes #PR #navidad #caguaspr #turismo #lifestyle #viral #isla #Caguas",
-      "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE40QloydW1OOWlDSWpaNWd5SXBKbThqYkg4cjN2UmhSeF9VUUxCT05wUXZtajFrbVFnT1RMendsWm5iVmJPTEUzcnIxUVJuMmJsT3VSVk90Z0ROSmpyakJBWVVuZTBwLTl2VW4wMzBtb2dudw?oc=5",
-      "fuente": "FB - Caguas",
-      "fecha": "2026-11-28 09:48",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Caguas"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
+      "ultima_verificacion": "2026-11-29T22:43:27.602886-04:00",
       "es_nueva": false
     },
     {
@@ -696,8 +979,8 @@
       "fuentes_origen": [
         "El Vocero (GN)"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
       "es_nueva": false
     },
     {
@@ -712,8 +995,8 @@
       "fuentes_origen": [
         "TeleOnce"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
       "es_nueva": false
     },
     {
@@ -728,40 +1011,24 @@
       "fuentes_origen": [
         "Primera Hora"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
       "es_nueva": false
     },
     {
-      "titular": "Asaltan farmacia en Caguas y roban $200 en cigarrillos",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbXlrelQ0Y25NcjlmbkpYUFRrZ3d6a09GSDV3bFp1WmhkVVdvb2NqWXE4WFMxZWVkTEczaU80aUVFUWZsV29BQjVnWHJ2VlJUekdPX3hINERPVDloZXNlRUNacU9hbHdSN3BqTm8yR0YtVG44MmEwQU95TUtHdEwzcGZFalNFQ25jWU5QZkZVX2NySFEyWWd3VFZlR29ENTVaTkNCWGo5cjAtWnBDMkc2LWlhNW1fU05CbWNtWkJKSHVaQ25xY2ZjUFlvQXhWWDlkT0c5Vjlmb9IB3AFBVV95cUxQanN5eUVURVh1SW03UkhRT3dVR3gxTlZHTGRma0I3X1FtU0dudkpPZXdid2tSUV82MzdmRHc5Y1BRRW1OM1FFLXd3Y0tZa3BGbEFYbzNuVVZ5RC1WZV9MdkQ4dHpDeWhhY3FoSGY0SENQbWhpT3ZTaUg0Qi1wVkRVUUJ6TnJlQlppREtGZzRRbk9CRVo1Vl80R0RlNmZIS0xPUldtSERCUktQb3BVYTRiRW9VQmNmWlVwejZLbzgxYlc2VHVQLVljR3RoUGtqa2JIcXNBXzVyT0xQMlR2?oc=5",
-      "fuente": "El Vocero (GN)",
-      "fecha": "2026-11-28 08:02",
+      "titular": "🎅🏻🎄 ¡HOY Santa llega a Cataño! Ven con tu familia a escribirle una cartita a Santa, tomarte una foto con él y disfrutar de juegos interactivos, pintacaritas, popcorn, algodón de azúcar y más. 📅 Sábado 28 y domingo 29 de noviembre 🕕 De 6:00 a 9:00 p. m. 📍 Á",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV251bnNCc3A1SWVQb293M0xoTnhGdEZ5VDFEeE5QYnNveXR0MkNvNlVDS1NTYzFtTTRubmgybDNBSnNhZkl2ZHlZMW9DUTdTM2dtcjkwSkZjQWMzdVVMNlBSM19BZHp6Z2cyVXV0OTNpSjl5cncxWTk5bmNvd2tvT0lOZWtoVFNheEhRWnc3ZTFiMUJrdVg0QU9kdElnRE9IWDhyQVZoaFJtelRaUEFLUWM1UnJKLWptOVVvRlJ6aFh2X0hpeGFxUUpfQVVyQmNsQzdNMVBCbw?oc=5",
+      "fuente": "FB - Cataño",
+      "fecha": "2026-11-28 07:34",
       "municipios": [
-        "Caguas"
+        "Cataño"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "El Vocero (GN)"
+        "FB - Cataño"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "¡Este Viernes Negro se disfruta con sabor a costa en Villa Pesquera Herrera en Loíza! 🖤🍤🌊 Llévate nuestra Oferta para Dos por solo $35.00 USD e incluye: * Plato principal: Mamposteado de Mariscos * Aperitivo: Arepas de Coco * Bebidas: Agua o Refresco",
-      "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GMUNteFYzUlplUXc4d1o3X3pSMXdnb3c3ckZ6ZmpFenJkSGVCRmpyM05OOFVTUXdkUmlJd2locXFZWnJ0ekMwVFNZd3lBZElFZTF2UTRlTzJrM1ZVVnJxYzVQSHRBbUZzczNfUGx3QVU0Zw?oc=5",
-      "fuente": "FB - Loíza",
-      "fecha": "2026-11-28 07:31",
-      "municipios": [
-        "Loíza"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Loíza"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
       "es_nueva": false
     },
     {
@@ -776,8 +1043,8 @@
       "fuentes_origen": [
         "El Vocero (GN)"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-29T08:42:39.337886-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-11-29T16:59:40.597568-04:00",
       "es_nueva": false
     }
   ]
