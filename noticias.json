@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T23:08:02.947083-04:00",
+  "generated_at": "2026-12-01T07:35:14.749164-04:00",
   "interval_minutes": 5,
   "source_status": {
     "El Nuevo Día": "✅ OK",
     "NotiCel": "✅ OK",
     "Radio Isla": "✅ OK",
-    "Es Noticia": "✅ OK",
+    "Es Noticia": "❌ rate-limited/error: curl error: exit 22",
     "Telemundo PR": "✅ OK",
     "Walo Radio": "✅ OK",
     "El Oriental": "❌ rate-limited/error: XML RSS/Atom malformado",
@@ -14,7 +14,7 @@
     "NELPR": "✅ OK",
     "San Juan": "✅ OK",
     "Carolina": "✅ OK",
-    "Caguas": "✅ OK",
+    "Caguas": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "Fajardo": "✅ OK",
     "Humacao": "✅ OK",
     "Trujillo Alto": "✅ OK",
@@ -52,7 +52,7 @@
     "El Nuevo Día (GN)": "✅ OK",
     "El Vocero (GN)": "✅ OK",
     "WAPA TV": "✅ OK",
-    "NotiUno": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "NotiUno": "✅ OK",
     "WKAQ 580": "✅ OK",
     "TeleOnce": "✅ OK",
     "Xposed Magazine": "✅ OK",
@@ -68,6 +68,150 @@
   },
   "articles": [
     {
+      "titular": "San Juan activa plan de distribución de agua",
+      "enlace": "https://www.notiuno.com/noticias/gobierno-y-politica/san-juan-activa-plan-de-distribuci-n-de-agua/article_b6634a40-2095-42e2-8e60-06734b43899e.html",
+      "fuente": "NotiUno",
+      "fecha": "2026-12-01 06:50",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NotiUno"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "AAA cerrará la llave para 41 mil abonados de San Juan por trabajos programados",
+      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOclhhbURTN29rcEZpdjhXaUVEbEFDMXJrZVQ0WEhnRWowNk9kTXhIamR6enpoYUVub0pFcHM5Wm9Yd0ZpbVJyN3p3NUFNN0x1bWhTeGtLUFdObG83Mk1FeDJyNmk2WUx5SUJSaV90aUZEa1dsLVJWUl9uVms3cnFPelBTaGlVRmJ5a0tHZTBSdmJuZmx4dDI4X1lHNmpNZW43cm9qSzVER3JLQXlXaExkdGU1dk5YY3ltV0NHSWtEdm04bEh5M3ZjOTJvX0NGYmxqV3Aza19CdlhRVTVFclZMU1lFcHFtUkxHT3NpeWhPclhBQQ?oc=5",
+      "fuente": "WAPA TV",
+      "fecha": "2026-12-01 06:08",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "WAPA TV"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "AVISO DE TRABAJOS PROGRAMADOS PARA HOY POR LUMA ENERGY La Administración Municipal de Río Grande informa, según comunicación oficial de LUMA Energy, que hoy, martes, 1 de diciembre de 2026, se realizarán trabajos de mantenimiento",
+      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZXZqU2drck5Lb3FXQUQ5ZjRTTjBUY0ZoaWJ0RWo2cFVpd0RKaWRfd3RSQm5DZndyazJhTWdIZk5uM0g2ajAtZndfRm54S0tiTEktaTMzZmxqTHFNMkowVVFNbUs2ZU50VnBRbjFuODlnOUdKNzZVYnAxYjI4OWwzWmUxbW9oOWNxTEhEYzlmVThZQkUwUTdpaEt4RWxJYkFGa0JneHRjZXZKTFhEek1kWWRGeWo4aXV5c2pFTEdpby01angzQlY1UVFTelJuamhZZHlzTEhwYUNuVmtTcmR3MQ?oc=5",
+      "fuente": "FB - Luquillo",
+      "fecha": "2026-12-01 05:00",
+      "municipios": [
+        "Río Grande"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Luquillo"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "🔴#VIDEO La canción \"Amada mía\" de Cheo Feliciano fue escrita por el compositor puertorriqueño José Nogueras, quien se inspiró en una joven de Vieques en 1978. La canción se lanzó en 1980 en el álbum \"Sentimiento, Tú\", que Cheo Feliciano produjo ju",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOFRoZ1BtcHdySlN3X2tiNmxBaFZRR3JZRjl1TU1KNUxNbkZmbnF3UklKcFNLa0p4cEU5Sm5CNnBES0M3NTYycEl6ZzdIWmpSMU5OMGFOc0ZPZ25UcThwTWZjbWVQbTFKNVpqSEFCamFvVWZzYzhTMndjUTF0bVc1X0NyUjQ0dTdUMlVERnZFUUR4aWgtN09Sa1pBalVxZXNqcmNzZnV0SGZOeW5VYndMS0Z4cGx1ZDVnRjIycFdMZGR0QU5ZM1dzMWFjbjVCZHFZQXdTZTZvWUFEX0NyVlp2NGt0MHNUanVpdWp2am9BTQ?oc=5",
+      "fuente": "FB - Vieques",
+      "fecha": "2026-12-01 01:12",
+      "municipios": [
+        "Vieques"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Vieques"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "HOY se irá la luz en 23 municipios; hasta por 12 horas",
+      "enlace": "https://nelpr.com/2026/12/01/hoy-se-ira-la-luz-en-23-municipios-hasta-por-12-horas/",
+      "fuente": "NELPR",
+      "fecha": "2026-12-01 00:23",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NELPR"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "[FOTO] IDENTIFICAN A JOVEN DE 19 AÑOS QUE FALLECIÓ EN ACCIDENTE DE MOTORA EN #CAROLINA PPR - Un joven de 19 años falleció durante la madrugada del pasado domingo tras verse involucrado en una colisión frontal contra un vehículo de",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOFFubW1JeEVRMXl3U0xVNERZLVJHSkdOdW95YW5TU2JjNGNzMlo3a09ldWhDRWE1ZlUyRGhwdUc1RHV3RlNZNGZ4TG5QUlNJT3AxRHVjckNzYlMwblhicXRMSUVudFhYS19iVzBWc19aNXdOTDFGVTF4ckE4QlEzczB4RlcyTXo0blhFZzViTGM4NHhhczdYdS1ZNXRlYkNTWDBocUxYWm5adWdBR1JVcThFWkFIWEFJR3hxTHl6b1RMcS1pRVV5OHhRVy1KNnY5UlhhbWhTM1dlUlhGRkNvMDJ1QVI1S2M1V3dRRWNFVQ?oc=5",
+      "fuente": "En Contacto 787",
+      "fecha": "2026-12-01 00:05",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "En Contacto 787"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Proyecto TIES del Municipio de San Juan",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1BVaUpIT01wQVY3SE1qVWlTM0NYMnhVZjJ2WGZuZG1RblZCMVRqcmhOXzI0R0JqNmVaUHlWS0x2ZVMtalVzQkViMmVHa2ZVdWRvaVE5UTFPOGFsaEh2T1JZdEhub2Z6cXFwT2dERy1jc1ZNYVBzcHkzTVBURU11aVlKYkhTNEVUUmJUNHNGdmk3amJJT1lERzZPSmwxdw?oc=5",
+      "fuente": "El Nuevo Día (GN)",
+      "fecha": "2026-12-01 00:03",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Nuevo Día (GN)"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Pollitas y Criollas frente a frente con la historia en juego",
+      "enlace": "https://www.elnuevodia.com/deportes/baloncesto/notas/pollitas-y-criollas-frente-a-frente-con-la-historia-en-juego/",
+      "fuente": "El Nuevo Día",
+      "fecha": "2026-11-30 23:59",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Nuevo Día"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "⚾ ¡La Tribu vuelve a .500! Los Indios de Mayagüez vencieron 5-2 a los Criollos de Caguas y se desquitaron de la derrota del domingo. Con el triunfo, la Tribu igualó su marca en 10-10, mientras que los Criollos quedaron en 12-9. #LaPro #IndiosDeMayagüez",
+      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSG90R2M3QkJGNFdTYWVMZFozS1BXQUg1d2lBU1BCSi1RWGJLYkhWdG5GTWJuMTFzZGUtMDBvWk9CckJDRjBSNTRnaUprRi01SVZQSnR0UzZZVWdLSHl0eW1KWXV1S2l2NUFjWkFDaUNvMVhHbWw1bmU4Z1YtZjVWTlhLRHhxbGM3c19LdTcwZXBxVjBIY2JCdGZJYzEtQ2oyYVVWdnJjZlhremRoQXQ3ck9FaS0yM0c0ZFpMd1BMZFcxR3lHRnI0ZE1WZ3RfN1c1Y08xek1GZklRU2M4SjdRdTM5ZERZdEU?oc=5",
+      "fuente": "FB - Caguas",
+      "fecha": "2026-11-30 22:53",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Caguas"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
+    },
+    {
       "titular": "Queen Elizabeth de Cunard repara bote salvavidas en el puerto de San Juan",
       "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY1NqOWZCbFE5dmNHZ0ZUZzRSUm9HZEt6b0JFS0ZWTlhNay1pZ1Rlb1pfVzlycnhQbFdxWEotM3RpTDZ4OWJjSnhZTk5Vb2NiOGZjSUFhR2tRSzFTeU1xaG5MeVNOalkzUm90RWljQmpnR1ZFeVJXRExfS1ZxT051VFdSemNMRm1PaWVqUDJ3?oc=5",
       "fuente": "FB - Vieques",
@@ -77,12 +221,11 @@
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "FB - Vieques",
-        "FB - Culebra"
+        "FB - Vieques"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "ALCALDE DE #FAJARDO REALIZA ENTREGA DE UNIFORMES A LA POLICÍA MUNICIPAL El alcalde del Municipio Autónomo de Fajardo, Hon. José Aníbal “Joey” Meléndez Méndez, realizó en la mañana de hoy la entrega de uniformes a los integrantes de",
@@ -97,24 +240,8 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Alumnas de la primaria Revolución de 1910 conquistaron el campeonato municipal de voleibol de los Juegos Deportivos Escolares en San Juan del Río al vencer por 26-24 y 25-23 al Instituto Renacimiento",
-      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTnNzbHRuRGhCWFlCNXJjNy1pN1Z1ZE9kMzdIaXI0eWFDYXJXOWJlQ1RUaFVIR0xTSzlKWEM0YVlLU3RXSFdEanpBbWZINzdybm1EVG83cmdjanc0Q3piRjhjVDhZM1JqZWJ6TlpqQmNxZkd5ZXdJazRnUk15Ui1XaW1vTl9BS0FNQUZaVUI3T0ZiTFBuazRmbWhSSy1SRHNaNnNPQWxXMlZCUHB4anpqRHROT3V6WTUtUjVPekgzVzJrMG50T3dxOTV0QTROUkVIQTJjQUxTS0pXZ0RUUlhsUDBtaw?oc=5",
-      "fuente": "FB - Trujillo Alto",
-      "fecha": "2026-11-30 21:30",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Trujillo Alto"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "💥 ¡Invierte en tu seguridad y en tu preparación! 💥 🎯 En Bull's Eye Gun Shop, en #Fajardo, estamos comprometidos con la educación y el manejo responsable de las armas de fuego. Hoy destacamos a nuestro Comandante en Jefe, Miguel \"Mike\" Encarnación",
@@ -129,7 +256,7 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
       "es_nueva": false
     },
     {
@@ -145,8 +272,8 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "DRNA inicia en Luquillo un programa de orientación para concesionarios de playas",
@@ -161,24 +288,8 @@
         "Luquillo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "“Nuestros funcionarios fallaron”: Secretario del DE atribuye a funcionarios fallas en caso de Loíza",
-      "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNNW1Hc05zd1hTVUhsZl9scVIxX0Vla0xQNTUzQ2lEZkJmdG54ay0wUWFMdUNtV1FpZnZvbVpWVmMxcnhqMkFnSzVzOENUa3NoUjRaX3NYa0w4ZUp2R04zT28wSUxCQVN6WE5ocnVVd1hBcHdocU9oNkZsNjBNWmo2Z09xcEJVempQWHFWSDFNSHhVQUNHal9kcDJhVXZLbEpvVVVRZWh3dVhkcFd6SloyRTdTS2E5Q3VacnFPUnRERUc4RGJ2SUZEUEdDOHZILWp3ekRfSGNaSzlIaWkwREZCd3g0M3Q5azJEbHZhNHBtOEtXMS1JbGFJQ2xXa3ZoR0lqUTRUdWI0VzRtNzdoNzFtZVNiLTdEVjkw0gGeAkFVX3lxTE1iV2c4LWt2cGxBbHhIQ2ZXLUFlNXdUcWZxbzBzWjdXS0RpNC01ZEF1ZFAwa1I3Vmp1bWxzYVdhUk1iRjJ1U1FPeWhxaXRRZ3Q2TkpyVjhuSzg0VWRDcTNRTHVsQzBUdlRuNFlMbHpiR1JZdExFX2JIVk9BUlhKaF9oUzA2ZExyWDRrcXEzTnFBaDdoejF1Y3pLMGZDYXczMThfb3VndHhINEp5UW9UUE05LUg0NTlyTG5ZOFFseUxGZ01mS2RDc0g0Vzgyb1l1bkNvT2UxcmFTZ3EtMUVhVkFjbmJwT3ZmYUh0b0F3Sml4aWVXTHJyYVg2ZXIta1VHeXg1ZGpUS1VVdHlsSF8tbDB3NzlybDcySmFtOU9xVEE?oc=5",
-      "fuente": "El Vocero (GN)",
-      "fecha": "2026-11-30 20:47",
-      "municipios": [
-        "Loíza"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "El Vocero (GN)"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Superintendente anuncia varios nombramientos",
@@ -193,8 +304,8 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Guayama y Juana Díaz disputarán el campeonato del Sur en un quinto juego",
@@ -209,8 +320,8 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Fundación de Bad Bunny llevará regalos y talleres a 57 centros durante la Navidad",
@@ -225,8 +336,8 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Pobreza infantil baja a 48 por ciento, pero más de 216,000 menores siguen bajo ese nivel",
@@ -241,8 +352,8 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Gigantes, Leones y Criollos con victorias en la LBPRC",
@@ -259,8 +370,8 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Múltiples barreras de acceso para personas con impedimentos durante inspección en Toa Alta",
@@ -275,8 +386,8 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "IDENTIFICAN A JOVEN DE 19 AÑOS QUE PERDIÓ LA VIDA EN ACCIDENTE DE MOTORA EN CAROLINA. Un joven de apenas 19 años falleció durante la madrugada del domingo, 29 de noviembre, tras verse involucrado en una colisión frontal mientras co",
@@ -291,120 +402,122 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
-      "titular": "South Texas Eats & Treats. . Salchi Burger a la Leña preparada al momento en MR POLLO Rio Grande City, Texas! Lo mejor de lo mejor #apoyolocal #burger #HamburguesasAlCarbón #alcarbon #supportlocal #eatlocal #buylocal #viral #trending #salchiburg",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYTB0cGljUjhSak1YR3ltWElERWhmWjFtTEFuVlpIMzRJVmp2N0ZveFU2YU5kQzc3UWU0RHViaHZuZ29OY1MxTFUwSThUUVkxcFQ0Y3dtNE9YMWNWNlZ5d0RZMzM5TG5IanJQVFNWaFkycUtfMjJyemdnZnI5VVctcTFLQXpGblpPSGRsTUJtSXZvTU9wTjAyRW91ZXF1dzQyTEFvdDVnSmZxLUZ6ajB4R25LaU5NT2o5V2JWOFcxVFhfUzRmSE9XT0x6Q3lmX0FnWUp6X0htRFRqVy1UeG5yR1FSMl9JRjN3b1ZVeg?oc=5",
-      "fuente": "FB - Río Grande",
-      "fecha": "2026-11-30 20:24",
-      "municipios": [
-        "Río Grande"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Río Grande"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "🎄✨ ¡LA MAGIA DE LA NAVIDAD LLEGA A RIO GRANDE CITY! ✨🎄 La Ciudad de Rio Grande City se prepara para celebrar una tradición llena de alegría, música y espíritu navideño con el desfile “A Classic Christmas Parade 2026”. 🎅 Fecha: Viernes 4 de dici",
-      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdmIyM3B5NUUwOVdkdV9CVWJsUlh3ajNNX1psX1VDeGJyRUV5Q18zVWpoaktkemNqcGNQZk4xUkdBOEdlbmVFbjVVOGthdHduQV9GQTNKSXk2YzhEQjRjT3NXWTFJYVdnZHFLbjk1NDNycEV3TGhMNTMxZWdQcDdOcG4tNWp4dHhXYmhKb3EzazRUcmpOS1Zhd0dYR1QzM1RZQ2p3TlZrWXV4aUZ1QkNWM1RKeFdyaGwwdzdUeGlXZDRVMEhVSENLc3lvVWJJeHF6YTUyTTBqQlJ1SXE1aUE0?oc=5",
-      "fuente": "FB - Río Grande",
-      "fecha": "2026-11-30 19:53",
-      "municipios": [
-        "Río Grande"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Río Grande"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "¿Cuándo es el desfile A Classic Christmas Parade 2026 en Rio Grande City?",
-      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM19MaG9nZ2x3Z1ozR3BMSVhNeGVKNEh2UVZjY2g5ZEMzV3h1QkRJaFhSN2pzX1h1enVPTlRmdWNQbVRjRnBPdU5uYkJ1Sktvd2phZzBGMk1lQjY2QTRjLWE4UFp2MDJ5Zm1lcEsyZ0hyNlFRbVkzcnF2OHVfMDFzTHlwSlJhRnBFa2tVTVh3?oc=5",
-      "fuente": "FB - Río Grande",
-      "fecha": "2026-11-30 19:53",
-      "municipios": [
-        "Río Grande"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Río Grande"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Los Leones de Ponce LBPRC visitan a los Senadores de San Juan.",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWUQyRGZLWG8ySUZsZWhENUc5MGZUd3ZVOVoxTUlHanRvbUZLUzctNGNKRXJkUnMyQkJRRVFnQURMa2tEY3h3WXBIZGVpcy11VWp5dXpoemVNbHBnVUtMLVh2RjJ1d01lUGxPd2hNTzAyLVliWHBEcTVzWTlrbVN5QXFIN2VzcFVfbVNZY3RCQUl1MVhVczh2WjhUT3pYLTZPUV8yX2U3cHEtaTVfay1yeGkzWE5BN1U?oc=5",
-      "fuente": "Senado PR",
-      "fecha": "2026-11-30 18:56",
+      "titular": "☀️ ¡SAN JUAN, NOS VOLVEMOS A ENCONTRAR! ❤️🎶 Se viene EL ÚLTIMO BAILE DEL AÑO en San Juan y queremos despedirlo de la mejor manera: cantando y bailando todos los clásicos de Cachumba. 🔥 📅 Lunes 7 de diciembre 📍 Sala del Sol – San J",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbXVzbmR2SDd3R1lBVVcweFBadGo4OHdSamN1UWh0QXhNclRKZ0RqRGVpcUtRYmMyMGYxaFB2c1NMT0ZWSFpHSUVXaFQzeVlKRHFfUFpoM2hwWURXbDJmMDFDaHM2OTNVcGlPcm5FcU95SlZtYVVfOXdfRGJPRmpGbk85Z0dqZ1RIVFAzU1hiQWRnUU45clpJTVhuS1BmQWRsWWNtb08tNDZ5TktiQjRtU21TbENwZTFHS3EwRGRMQ2RfcjNHS1J0Wk9LczFFTE10clk5aDRfSWpYNVB3OEVwYzdraGxaZw?oc=5",
+      "fuente": "FB - Loíza",
+      "fecha": "2026-11-30 20:13",
       "municipios": [
         "San Juan"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "Senado PR"
+        "FB - Loíza"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
-      "titular": "‼️ Un turismo se choca contra una farola en Saavedra y Fajardo https://f.mtr.cool/y75ful7ii3",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEhIU2NEZjNCX2VILVliVllmalBHQ1ItLXNkRlB1TUVvYlY2Sl9ocVppeER6MnVEd21ITzg3dThXVFlad19OZ1BTal9tVWtkTTZoRkJwUm5JTngzaUVHOTVfSUNXSUx5dnhHbTdTS29ucDQyQUVPNDdya2xpYXRKamJkTGQxYlliZ1VncmFTeGxFYksza2NDQ2dIZWdRMkRnM3ZhZXFZcXI0OGdmeHE2dXJ4NGM5eXFzazhzaThBRDJoalB4SmdIUDBlOA?oc=5",
-      "fuente": "FB - Canóvanas",
-      "fecha": "2026-11-30 18:15",
+      "titular": "Identifican a Christian D. Colón Aponte, el motociclista de 19 años que murió pillado bajo una guagua en Carolina https://mundoxnews.com/noticias/identifican-motociclista-carolina-christian-colon-aponte La Policía identificó como Christian D. Colón Aponte,",
+      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZzlMZ2xqaFhlTlZIcXRIS0RTbEJQbDBUdGhKeF90WjZON3l5NGt4SkN1R1E1MjZPRWhwUENpX09OZjBZUEs3TkFfaF9uMlpWd0JnaE80YzJDZXJacWpSc3NHcDBHd0t4cEZZdDBpUk1kSk1ZdlR4Vm16RUZxamlNTVlORzhNQ2ZLZ1ZxQ19iZXJnbmxhbnZyaTY3VF9IYWx4cVd3TGxxUnNLbk9VTTRxU1BZMDlfcURpZGx6Y0ZtQ1c5WndDR2ZkcE96TXdTNXVwVE9qNUp5bkpQTDU0U3YzekxKZDhXa0k?oc=5",
+      "fuente": "En Contacto 787",
+      "fecha": "2026-11-30 19:59",
       "municipios": [
-        "Fajardo"
+        "Carolina"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "FB - Canóvanas"
+        "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
-      "titular": "Humacao, Capital del Este",
-      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sT3NkUE1ySUllOXdHZ1lsMFFlWUZuRWU3SWFXdnBIbm5zdU5qU0VveHNpM18tT2ZQQ292MUhPU1pnaWc5QkxiVjB1QlVPcjdjZUdJRDVRSmY3VGdITThuclpla3E1Z0tmLUNKYjdiZFZiRXVuYk5ncHl3?oc=5",
-      "fuente": "FB - Humacao",
-      "fecha": "2026-11-30 18:02",
+      "titular": "Los Criollos de Caguas visitan a los Indios de Mayaguez LBPRC.",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVGdDbVR5UF9Yb1FROWpJTUxmNm9YTlFKZV9fUXVfQXMtWXAySHJOc0JScGp1XzlXOE1OUjgzcHl6NEMwZ0FOd2R4dEhnWXV2eFFUc3dFUkM5XzJJYkpvMmt3dkVpckFpcjg1aDY0anZIMHo5WjFoUEJaTEdsTWpJcE5GN3pzd2VRMW9UWFVsejRsQzNwb2tkbGVHZHk5akY5MnZ5ZGJBWF90d3A0dlBiSm9mcE8zYmM?oc=5",
+      "fuente": "FB - Caguas",
+      "fecha": "2026-11-30 18:55",
       "municipios": [
-        "Humacao"
+        "Caguas"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "FB - Humacao"
+        "FB - Caguas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
-      "titular": "Leones incorporan a Sidney Duprey, Conner Floyd y Romeo Sanabria",
-      "enlace": "https://esnoticiapr.com/leones-incorporan-a-sidney-duprey-conner-floyd-y-romeo-sanabria/",
-      "fuente": "Es Noticia",
-      "fecha": "2026-11-30 17:37",
+      "titular": "“Nuestros funcionarios fallaron”: Secretario del DE atribuye a funcionarios fallas en caso de Loíza",
+      "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNNW1Hc05zd1hTVUhsZl9scVIxX0Vla0xQNTUzQ2lEZkJmdG54ay0wUWFMdUNtV1FpZnZvbVpWVmMxcnhqMkFnSzVzOENUa3NoUjRaX3NYa0w4ZUp2R04zT28wSUxCQVN6WE5ocnVVd1hBcHdocU9oNkZsNjBNWmo2Z09xcEJVempQWHFWSDFNSHhVQUNHal9kcDJhVXZLbEpvVVVRZWh3dVhkcFd6SloyRTdTS2E5Q3VacnFPUnRERUc4RGJ2SUZEUEdDOHZILWp3ekRfSGNaSzlIaWkwREZCd3g0M3Q5azJEbHZhNHBtOEtXMS1JbGFJQ2xXa3ZoR0lqUTRUdWI0VzRtNzdoNzFtZVNiLTdEVjkw0gGeAkFVX3lxTE1iV2c4LWt2cGxBbHhIQ2ZXLUFlNXdUcWZxbzBzWjdXS0RpNC01ZEF1ZFAwa1I3Vmp1bWxzYVdhUk1iRjJ1U1FPeWhxaXRRZ3Q2TkpyVjhuSzg0VWRDcTNRTHVsQzBUdlRuNFlMbHpiR1JZdExFX2JIVk9BUlhKaF9oUzA2ZExyWDRrcXEzTnFBaDdoejF1Y3pLMGZDYXczMThfb3VndHhINEp5UW9UUE05LUg0NTlyTG5ZOFFseUxGZ01mS2RDc0g0Vzgyb1l1bkNvT2UxcmFTZ3EtMUVhVkFjbmJwT3ZmYUh0b0F3Sml4aWVXTHJyYVg2ZXIta1VHeXg1ZGpUS1VVdHlsSF8tbDB3NzlybDcySmFtOU9xVEE?oc=5",
+      "fuente": "El Vocero (GN)",
+      "fecha": "2026-11-30 18:49",
       "municipios": [
-        "San Juan"
+        "Loíza"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "Es Noticia"
+        "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "¡A LA VENTA! MULTIFAMILIAR EN RÍO GRANDE, PUERTO RICO \n\n$282,000\n\n¡Vive en una unidad y genera ingresos con la otra, o adquiere ambas como propiedad de inversión!\n\nExcelente oportunidad de adquirir una propiedad multifamiliar de dos niveles, ubicada en Río Grande, uno de los municipios de mayor atractivo turístico de la región este de Puerto Rico, donde se combina la belleza de la naturaleza con la cercanía a playas, hoteles, comercios y áreas recreativas.\n\nPrimera planta:\n\n3 habitaciones\n\n1 baño\n\nRenta mensual: $1,400\n\nSegunda planta:\n\n2 habitaciones\n\n1 baño\n\nRenta mensual: $1,300\n\nLa propiedad cuenta con un solo contador.\n\nExcelente ubicación y atractivos turísticos en sus alrededores:\n\nBosque Nacional El Yunque, con sus hermosas cascadas, ríos y senderos.\n\nBalneario La Monserrate y los famosos Kioscos de Luquillo.\n\nPlaya Las Picúas.\n\nHacienda Carabalí, con paseos a caballo y aventuras en vehículos todoterreno.\n\nReserva Natural del Río Espíritu Santo.\n\nWyndham Grand Río Mar Golf & Be",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWl8zbUxmR0FRZDJNZWZfNVBmYlB2MUx4RVg3SVJhRE1RUjlWa3VpZDJSa0FpVXlxZXBPWGk1bzBnS1FpVnRmTWt1WV91Z3duZmtlbWRia1VHRWJjQV9UTE9sVEpyWDNVMFlHaTFFN1hrUFBrM1FJRi1PcVIzaS1PeFZyM2RLX3M4eUthTTM0ZW8?oc=5",
+      "fuente": "FB - Río Grande",
+      "fecha": "2026-11-30 18:20",
+      "municipios": [
+        "Luquillo",
+        "Río Grande"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Río Grande"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "¡A LA VENTA! MULTIFAMILIAR EN RÍO GRANDE, PUERTO RICO \n\n¡Vive en una unidad y genera ingresos con la otra, o adquiere ambas como propiedad de inversión!\n\nExcelente oportunidad de adquirir una propiedad multifamiliar de dos niveles, ubicada en Río Grande, uno de los municipios de mayor atractivo turístico de la región este de Puerto Rico, donde se combina la belleza de la naturaleza con la cercanía a playas, hoteles, comercios y áreas recreativas.\n\nPrimera planta:\n\n3 habitaciones\n\n1 baño\n\nRenta mensual: $1,400\n\nSegunda planta:\n\n2 habitaciones\n\n1 baño\n\nRenta mensual: $1,300\n\nLa propiedad cuenta con un solo contador.\n\nExcelente ubicación y atractivos turísticos en sus alrededores:\n\nBosque Nacional El Yunque, con sus hermosas cascadas, ríos y senderos.\n\nBalneario La Monserrate y los famosos Kioscos de Luquillo.\n\nPlaya Las Picúas.\n\nHacienda Carabalí, con paseos a caballo y aventuras en vehículos todoterreno.\n\nReserva Natural del Río Espíritu Santo.\n\nWyndham Grand Río Mar Golf & Beach Resort",
+      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVTFuSXU4SFVnN21ZaDFaOUl5VDJCN0FVQTJPcDE3a1A1UEo4enBfeW9VWi1JRk14NENUR3NlaDNPSzgwdy1NMlpGYm40eWxwNUdjZnB1ajQtamhGSHcxblcxeTZXY3RKRDhGam12WC1WcFVNSEZwLXFUWVZtVVNJdTRSWE40Z2RWTnI3SFlPbWdBYWs?oc=5",
+      "fuente": "FB - Río Grande",
+      "fecha": "2026-11-30 17:49",
+      "municipios": [
+        "Luquillo",
+        "Río Grande"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Río Grande"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "HERIDO DE BALA ESTA TARDE EN #LOÍZA LOÍZA: Un hombre resultó herido de bala en un incidente reportado a las 3:54 de la tarde del lunes en Loíza, sin que se detallara el lugar específico donde ocurrió. Según las autoridades, el perjudicado, no identifi",
+      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRFJjcFNZUWxldWJoaU1DNU4tWnlaeU95SDNtWE9zblBCSVhZNHowNlhieXRUQ3l3YUxvN25ZYk5xT0lWYWREM0llM09NekZ0MGN2clJweE9ZOGlHSlMwM2NiYnVyNk9zUVJZZEtXZTUwZ0JxU2l3Ry1HT29GM0lNb2VVSE85Nmk1V2d4bUY5NG1TWEJIN2FxRmZDdG1MSnI5ZVB2QWtxRS1GV2FCZXZvaEVERmhhMV85SVhHcjh3ekplbjQ1SHdacU5vNFp2am5CVkZmU1VvYjZQdVgwWlE5bmRoNTgwaGc5YnNMc2tHRWkxREpSVHI0Rg?oc=5",
+      "fuente": "FB - Loíza",
+      "fecha": "2026-11-30 17:46",
+      "municipios": [
+        "Loíza"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Loíza"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Municipio de Loíza",
@@ -419,8 +532,8 @@
         "FB - Loíza"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Hombre resulta herido de bala en Loíza",
@@ -435,24 +548,8 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "🏡✨ ¡MULTIFAMILIAR EN VENTA EN RÍO GRANDE! 📍 Urb. Alturas de Río Grande, Puerto Rico 🛏️ 5 habitaciones | 🛁 2 baños 💰 Precio de venta: $282,000 ¡Vive en una unidad y genera ingresos con la otra o adquiere ambas como propiedad de inversión! Di",
-      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaDYtYmhrTnhVWGVUUlNkT1pqYllJMElLOVkzVjFNbEZYWEpnbElNRFpGSmVXb1BTcjhZb0ZlM29mWUF0a3FYc3JIS2xyMDRjX2pEUkFIVlZkc0FDN0xpbm85UWdfNklveVhHMDdNWXhMZURJYWJKVFZ0TlRaVzFQZ2kyZVZiSDRTcXRycEJHeExxcGhUeXRmdnNsWGZFa1VVeDJRWFF5eUdxdTR5ajRsTzZxMXRfczlZQUs4MElaU2RHVUxpSWdPS1k3d1RzWERiUGJGSG9nT2ZzNzFSRU1nUDFNRDRvbUVs?oc=5",
-      "fuente": "FB - Río Grande",
-      "fecha": "2026-11-30 17:02",
-      "municipios": [
-        "Río Grande"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Río Grande"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "San Juan ofrecerá asistencia por los cortes de agua que se esperan desde mañana",
@@ -467,40 +564,8 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "«Se acabó el veranito de San Juan»: Esposa de diputado Sulantay amenaza con destapar escándalos del Gobierno",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPY1NDdS1lcFFLcjBFcDZFUnJEZmMycjZVUTFFNG00NDV6OVFKX0toSW1qeVJzOG1XWVBnUjN6YV9GUk5QenV1cnZBVTFnbDZCamRBNXRueE5WQ2pBaUNJenZUTzMxTzJoalRoUWRYZEhZMDhpQ3BmM2t5RzM4ZUpiMU1Ba2VnTEZNVUo5eTlhMnJpZ01BeUtVdlpTZGxsVHFWM3F0dmtTNFJWSE1NX2lyMm9OOTMwNUdSLTczbkZ0LVR2NFBCRWttVlJJVFlaT2IzMGc5SlppTkNVNkxu?oc=5",
-      "fuente": "Senado PR",
-      "fecha": "2026-11-30 16:28",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Senado PR"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "¿Estás entre los afectados? Más de 40,000 abonados tendrán interrupciones de agua este martes",
-      "enlace": "https://www.elnuevodia.com/noticias/locales/notas/estas-entre-los-afectados-mas-de-40000-abonados-tendran-interrupciones-de-agua-este-martes/",
-      "fuente": "El Nuevo Día",
-      "fecha": "2026-11-30 16:26",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "El Nuevo Día"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Lucha libre, boxeo y videojuegos llegan este sábado a Punta Santiago en Humacao",
@@ -515,8 +580,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "UPR Humacao es pionera en consorcio educativo de la Biblioteca del Congreso",
@@ -531,24 +596,24 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
-      "titular": "USA MUESTRA SU PODER AÉREO EN EL CARIBE. ¿TIENE QUE VER CON CUBA?\n\nDesde Puerto Rico, los marines, la Armada y la Fuerza Aérea de Estados Unidos operan juntos en el Caribe. El Comando Sur destacó el 28 de noviembre el papel del Ala Expedicionaria Aérea 346, la unidad que ayuda a las tres fuerzas a coordinar sus misiones. \n\nEn imágenes oficiales tomadas en Ceiba se ve a personal de la Armada junto a un avión de patrulla marítima P-8 Poseidon. \n\nEl objetivo que Washington declara para ese despliegue es combatir el narcotráfico y proteger el territorio estadounidense. \n\nEl Comando Sur no menciona a Cuba en su mensaje. \n\nCuba vuelve hoy a los titulares por otro motivo. El diario español ABC informa que Trump mantiene sobre la mesa la opción de un asalto aéreo con miles de soldados en la isla. \n\nCBS ya había revelado en julio que el Pentágono estudiaba ese escenario. Hasta este 30 de noviembre, no se conoce una orden presidencial para ejecutarlo.",
-      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXSUVDdkNuTkl4MThKdllsWURQVzRWWEdJaTFOVGw1U1pIWHBudHZTYmNWeGw2VUVSdXk2MjhkSHV0VDRjMGlJMHpMT1pVS3l3TlRjM1o4TEJKeV90N2RhQVo0SDJnWTRJT2tUcnFra1I3My15ZzAtM1NUaw?oc=5",
-      "fuente": "FB - Ceiba",
-      "fecha": "2026-11-30 15:46",
+      "titular": "¡Ya comenzaron Las Noticias Ahora! ¿NEGLIGENCIA? Familia investiga las circunstancias en que una niña cayó de un tercer piso en Caguas | Conéctate aquí:",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcjgyN3g1ZnpzNVRYOGxaa1NzUlpkN2l0MXpqSE5WM3BZR05UNTl4WnJQZjRfOFJvYWJHRmNVMTFBRjVnNUdteUc3VFhRUTVDNTVQX0ZmTW9fcXdHMW1pbWNuXzR4M0VGRDV2ZkFReFBLanY5YWNES29iVzVaNTA4Y0dEMTNQRGhhcDBQTDRMdEFrckR0djJrMWl0RWtyN2JVOWp4QnpxTGNabmdtNkF6cUROTlVieXdXYzNxRU9ZcFlrcGZUUVF6ekJuQnQ2M29fcEZOUW0zYw?oc=5",
+      "fuente": "FB - Caguas",
+      "fecha": "2026-11-30 15:51",
       "municipios": [
-        "Ceiba"
+        "Caguas"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "FB - Ceiba"
+        "FB - Caguas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Recibirán a Miss Universe Jennifer Barreto con caravana y celebración en San Juan",
@@ -560,50 +625,32 @@
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "NotiCel"
+        "NotiCel",
+        "NotiUno"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
-      "titular": "Durante la semana, las labores estarán programadas en Aguada, Aguadilla, Aibonito, Arecibo, Arroyo, Bayamón, Cabo Rojo, Caguas, Camuy, Canóvanas, Carolina, Cidra, Coamo, Guayama, Guaynabo, Gurabo, Humacao, Isabela, Juncos, Lajas, Loíza, Manatí, Mayagüez, Naranjito, Orocovis, Patillas, Ponce, Río Grande, Sabana Grande, Salinas, San Juan, Trujillo Alto, Utuado, Vega Baja, Villalba y Yauco.",
+      "titular": "Durante la semana, las labores estarán programadas en Aguada, Aguadilla, Aibonito, Arecibo, Arroyo, Bayamón, Cabo Rojo, Caguas, Camuy, Canóvanas, Carolina, Cidra, Coamo, Guayama, Guaynabo, Gurabo, Humacao, Isabela, Juncos, Lajas, Loíza, Man",
       "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOVJvNDhUNEFCcmNRak1ZWFZHVk1Ldk9MT0g5OFR6NG5vVHgxVjNxNFo4Qm02SmRwUS0zei1TTVA3aWgtcFM3S0c2MktaSjdoX3Rjc3hSNVZCRHM2RF9iLUt4Nmc3VmxKWmdLUWZmVjRDRXZrN3laYkRaTTZjenlqbTNldjFtYldJNFlONUJvS2d2RVR4bXZjeG1JMHJDRXA4ODYwc3lIcFlaVFdvamt3cktacjZxaDF0U3pSSW1YS1RhNERwT0cwM3I0X1JYc1FwTy1lQUZyMGRneDBMcjJXM2NsbzU?oc=5",
-      "fuente": "FB - Ceiba",
+      "fuente": "FB - Vieques",
       "fecha": "2026-11-30 15:42",
       "municipios": [
-        "San Juan",
         "Carolina",
-        "Trujillo Alto",
         "Caguas",
         "Canóvanas",
         "Loíza",
-        "Río Grande",
         "Humacao"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "FB - Ceiba"
+        "FB - Vieques"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Ricardo Rivera brillando en su última temporada con Caguas Private School - CPS. kelloggsfrostedflakespr",
-      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc1NUVUNrOF93WDVSQW5zUnMzVHprdjhNZXZMUlFnd0hWMUpyMWFSVkdXamZUWXZGWDBoQkZjei12a05JRjV1TThOZGpBMjZpck5yakpvbTdCQzlqbFJqWmVlaUd0TkxFUThORnZVYnQ3SHcxYmlWaEFRU0pnX28zSHg1NFBQMDVRM1Bib0JYaW8tMGVqcTV2MHVVTE9YY1RLZU1nRXJ5dWg2LWVIbjRwb2hoV3JQalBPUnJla045dFJzeFdOVkxfZXViaWhnbk9DUnVRMDF3am02MmIyYWoxV0p3UQ?oc=5",
-      "fuente": "FB - Naguabo",
-      "fecha": "2026-11-30 15:18",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Naguabo"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Convocan a humacaeños para la actualización del Plan de Mitigación de Humacao",
@@ -618,8 +665,24 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "🇰🇷❤️ ¡Gracias, Won-Bin Cho! Tras culminar su participación con los Criollos de Caguas, agradecemos a Won-Bin Cho por su entrega, compromiso y entusiasmo al defender nuestros colores. Te deseamos el mayor de los éxitos. ¡Gracias por todo, Won-Bin",
+      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUkN5TzEtT3NFYzFWX2RXNXJJNDJlWXlZbFNwVjlhc2dPQktIUHVXUTJrUWc3SFphcEIzbnRMQXZ6Uk5zR1RwU2RlN1RvTE9CQXJ6X29LRWY4WmFsV3B2TXE0T3lGRnpTNGx5ZnJEcENQNm9Rd1VnWG5JbWFHTWlvdjlkeTRaVkVhQUhKRVRSMkdPcFZmNUh3TzNNRzdfQTlJdXZyM3Z0M29XMnBnRTE0Nm81cVhvMW5mU1MtUFVEX3JRUFpSTjRJUURlODJVTzZuU2pjYWFZNlZRT0tFeWZPVEJIQkk?oc=5",
+      "fuente": "FB - Caguas",
+      "fecha": "2026-11-30 14:53",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Caguas"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Unidad de Violencia Doméstica de Humacao realiza campaña de orientación en centro comercial de la zona",
@@ -634,8 +697,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Criollos de Caguas refuerzan su ofensiva con el cubano Yanquiel Fernández",
@@ -650,7 +713,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
       "es_nueva": true
     },
     {
@@ -666,8 +729,8 @@
         "Humacao"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Radican cargos en ausencia por asesinato de hombre en Caguas",
@@ -682,8 +745,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Policía lo busca por un asesinato en un bar de Caguas",
@@ -698,8 +761,8 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Trabajos programados de la AAA afectarán el servicio de agua potable en Caguas, Gurabo y Juncos",
@@ -714,56 +777,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Humacao despide a doña Sara Alicea Santana. A sus 101 años, falleció doña Sara, conocida por su vínculo con los tradicionales Mantecados Romero, que forman parte de los recuerdos de generaciones de humacaeños. Sus restos están expuestos desde h",
-      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRFRzeVBkWUF5NE51TE5rSmQ3NkVJMmRNSmctQkc1cWpGWHdPSnVZcVlGZUhiMnpmVHg4cVRyN0FKRmZNcDhHSEVLT3hHVDNSWmVqb0ZLVFVENTVFOEJqNmg4OE5icGswNDhrSFRCUmxUN3ZzQ0VoWFV4Zk5iZm14V2JXQzhPYXVlYjJkUHlVelYtdzU0amNJcGRhSGNkQ2owWnJMWG9hN0JzUkE4ZmRBcE43bnhxZlNJaDJlZlRtclB1MmhqcWhSMzlLOENsT1ZvT3htdmptZU9meUlKa3hRblVFVW9JX1MtRGlwenA2d0w?oc=5",
-      "fuente": "FB - Humacao",
-      "fecha": "2026-11-30 14:11",
-      "municipios": [
-        "Humacao"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Humacao"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Lucha libre, boxeo y videojuegos se apoderarán de Punta Santiago en Humacao La Attitude Wrestling Academy presentará la primera cartelera de lucha libre profesional en la cancha Alexis \"Samu\" López desde su remodelación, con una innovadora propue",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWm5MTWpSQjJhYnJYYjZvbVhJMjU1QXhxbkxuTUFNSzdRSmNiVVJjdkdzWndJcFcxR2pGd2NEcmFBSWJWQlNmak54NGhFdXJwY2lpSFRiRmZ3WV81NENwZkpkWFhqV1RYR3dPNXNOa1oyT3d3X3pKU0x2Z0FEZ09XX2ltaFdBY3kyUmQ5U3hxN2laRE5qOVVxRFVWTUtudVRIcHRmSmtFR0pKZklqSTJUWFNZNFEwanFCckJMdzdaQTRrN2NqdEYwVXpXamxlMk9ZOHIwNjdkb0lfaE5JbXc?oc=5",
-      "fuente": "FB - Humacao",
-      "fecha": "2026-11-30 14:06",
-      "municipios": [
-        "Humacao"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Humacao"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "SAN JUAN ACTIVA PLAN DE APOYO ANTE INTERRUPCIONES PROGRAMADAS DE LA AAA ESTE MARTES\n\nDesde el martes, equipos municipales y camiones cisterna estarán disponibles para asistir a las comunidades afectadas)\n\nEl alcalde de la ciudad capital, Miguel A. Romero Lugo, exhortó a los residentes de las comunidades que podrían verse afectadas por los trabajos programados por la Autoridad de Acueductos y Alcantarillados (AAA) para mañana, martes 1 de diciembre, a prepararse con anticipación y almacenar de manera responsable el agua necesaria para sus necesidades esenciales. \n\nAnte las interrupciones previstas en distintas zonas de San Juan, el Municipio activará un plan de apoyo para atender solicitudes de agua y asistir a las comunidades durante los trabajos y el proceso de restablecimiento del servicio.\n\n“Queremos que nuestra gente tenga la información con suficiente tiempo para prepararse. Sabemos el impacto que una interrupción prolongada del servicio de agua puede tener en un hogar, particular",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOUtkenI4OXBNNHFWd2c3RFBicml1bmJzSDRpSUNxUXducldCSjV1YVpZbUVBWXROWU9EVm9VUXhZdmxsVnk0X0V3QnQ0MVBXeVVweUVLb2hZNkhQOFA3Tk9INXowaGx3UWg5MDRkZ0pWTTJLUDlzR2ZrYnowWkNPNnhfLXVtemszX0pRdUpkS3c3d1BaUEIwSnFXcU0xTGNjcUlGTjRGNUF0YVlwU2tOeWRjTHIwZ0VGTVpSOHVHLVc0N1Z6QVpVVnNoN3lEVEt1ZHRZckM4VQ?oc=5",
-      "fuente": "FB - Trujillo Alto",
-      "fecha": "2026-11-30 13:58",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Trujillo Alto"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Municipio de San Juan activa plan de apoyo ante interrupciones programadas de la AAA este martes",
@@ -778,73 +793,24 @@
         "San Juan"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
-      "titular": "Leones de Ponce incorporan a Sidney Duprey, Conner Floyd y Romeo Sanabria",
-      "enlace": "https://noticel.com/deportes/20261130/leones-de-ponce-incorporan-a-sidney-duprey-conner-floyd-y-romeo-sanabria/",
-      "fuente": "NotiCel",
-      "fecha": "2026-11-30 13:51",
+      "titular": "Isabela y Caguas se citan en la final tras 30 y 21 años de espera Las Pollitas reciben a las Criollas este martes, 1 de diciembre, en el primer juego por el campeonato del BSNF. Todos los partidos serán televisados. Por Hiram Vega Pérez - APDPUR | HVP Sp",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdjMtTFBtbExzbm95ZkpqN1RrWldUUUpmX0ZGT1BkS0FOclpQa0xraGdxNkt2V2lxVlZrVzVRODg1WmZ1TEdrb0xoaDVfbWkzX01CUTFrb2VEckkxMTZES2FCZXZhOWtuc3NyRmtpbTdabWRJVzVMbF9pa1FEMUZCQkxqSTJ6blFsemlmaWFaSGFQS3RnRDNWa0JkU3NKTUp2bHdkd2NMNUtCR2RrWUV4UUZza3ZzZjJPQmk2WnZnYnFVQ2Y0MW9WTlZMb0VMQ0Riem5ScWVrSXpxVEpRWlE?oc=5",
+      "fuente": "FB - Caguas",
+      "fecha": "2026-11-30 13:54",
       "municipios": [
-        "San Juan"
+        "Caguas"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "NotiCel"
+        "FB - Caguas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "San Juan activa plan ante interrupciones mañana del servicio de agua potable",
-      "enlace": "https://noticel.com/ultima-hora/20261130/san-juan-activa-plan-ante-interrupciones-manana-del-servicio-de-agua-potable/",
-      "fuente": "NotiCel",
-      "fecha": "2026-11-30 13:48",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "NotiCel"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Policía de Puerto Rico fortalece la prevención y orientación comunitaria en Humacao 30 NOV 2026- Como parte de las iniciativas de prevención y acercamiento comunitario, el pasado viernes, 27 de noviembre de 2026, personal de la Policía de Puerto Rico",
-      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOHNNSjlNNEhvZ0cwdHdjeW1mZGFaR3NERW5yRlFrQmduY05DV2lST2Z1M0tUT2FVdEYyLWdrNWpxQjFVM0JUWEgxcDVrRDJIYVZuLURGN3gwYUdkXzhDQkIxNUZseUdSMjE2S2hTRzg1dEsxaFhNUU5SenNPOVl4X2x1SlBHSU5WNGRyYWdFa2JIQVlDLU1fbGl3VF9wOVBnMFJoZTBvMmdRNHdvNEhZdGhoT3c4ZjFnSEFOVTFNNlBQc19XT01wU1BnSlBKbUlubDJLUTJvSEhmU0o0c1dHb1o3aTFXZkQzOHlZOEoxWmZKazFCbHFraFdjUQ?oc=5",
-      "fuente": "FB - Canóvanas",
-      "fecha": "2026-11-30 13:37",
-      "municipios": [
-        "Humacao"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Canóvanas",
-        "FB - Naguabo"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Municipio de Luquillo: Info (787) 485-3511 baseball beisbol",
-      "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FY2lqX2hnWWJyMzhyY25LOWNRMXBkcG5xczBUZjlDVV9VakR0NmdrSGpPdkZjMXpMc3VscldHY0V3ZHdYemFpY1VhTzd2ZVlscFB4OFlBOVFROVJVQ3VsTjB4QnRYdWVRcXdR?oc=5",
-      "fuente": "FB - Luquillo",
-      "fecha": "2026-11-30 13:27",
-      "municipios": [
-        "Luquillo"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Luquillo"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Un sabroso establecimiento llega a The Mall of San Juan",
@@ -859,57 +825,24 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
-      "titular": "Aprovecha en #Ceiba.\nCD Realty",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnVUV3VJZzVTN1hTZmNvYzhkbWlJS05JVVUtbDI4OHdyclo1Nk56M0dQbURPVjdZNGVSYW4wb1Vnd0NyS2hkcjQxbHRyenpXanVxRm1pUy1OREQ1c21yZnZrSGFQbE1EM2xrSDlfNWZ5S0JBRlhhRW8zOEM1cklrUXU5YUxDTjBQb2R0MEFLRjROUVRKZ3NOcA?oc=5",
-      "fuente": "FB - Ceiba",
-      "fecha": "2026-11-30 12:44",
+      "titular": "En Canóvanas honramos la solidaridad, la sensibilidad humana y el compromiso con quienes más lo necesitan. Nuestra alcaldesa, Lornna J. Soto Villanueva, y el Municipio de Canóvanas les invitan a la ceremonia de develación del nombre del Albergue Te",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPczNJNUtOVDFhNWJnYk5Kb1JIV3NLTVI4UTVHYVR4TWNyeDc1X01wTTl6a1pGZXdHaEEzV0wyT0FRclNrNWx0Slhlb0RvVUx5aVhmek95em0zNVRjVjVfU1BVZU1qOWdJSHlBS2RoR2Q3RVA5RHZScVB2NjAybXJySGp3enVWQU8tcVlKZDA0anlCZEQ4S0RKNXUxUjBiQjlfanJsQlZEc3RQUUctWGMzOXM0czRXbGcwN1VIblNWSHdaVFQwcWZCU1JhNXp4Z3ROLXJZTUlSMF81SThvNTQ4U0RfR2VZaUV4?oc=5",
+      "fuente": "FB - Canóvanas",
+      "fecha": "2026-11-30 12:54",
       "municipios": [
-        "Ceiba"
+        "Canóvanas"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "FB - Ceiba",
-        "En Contacto 787"
+        "FB - Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Según la investigación, Christian D. Colón Aponte, residente de Trujillo Alto, quedó pillado debajo del vehículo Ford y falleció en el lugar.",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdG50bkZFekdtdldsNVZPZkdCSkhIOEd0bmFfQmNyLVJDNDBhX2tBaXRURDYwdkszX0o5ZW9sa19ObHZYajdyclA0NVRFdTlwYW1hMlNRdGZZeHI2YnRmS1gyTkNNVTJXNm5PMmZvcTBrd3hEZVhubFJTdzgtN3R1LW9ncW5IdHJXbUpCUnNkcnIwS3ZyQkpzdUNjSDk5UlhKWi10aDVDcUh4SDN0bUJHcE1FOU5GZ28xSnN0Qk04V2kyVlpSVkNtc0tpX3dJS3VaZnlhdVlwLXVhNEgxTkkwWVV4WTF0blBvSVo5aUQ5SXZkaXJYZ0hN?oc=5",
-      "fuente": "Telemundo FB",
-      "fecha": "2026-11-30 12:25",
-      "municipios": [
-        "Trujillo Alto"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Telemundo FB"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Nuestras brigadas de Conservación y Ornato continúan labores en el barrio Antón Ruiz y en la avenida Boulevard Nicanor Vázquez. Humacao se transforma también desde cada rincón que atendemos. 💛❤️💚",
-      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOR0twa3JQU0VOX215aG1mdy1RTVlVM0swRExLaXhfT0xEejFTOWhyVUtMWUMtTFNENmlRbFNhU3c0bW5ZTG9fR01vcmZvLVZlNDFDT0VYOEh0c2ZfdTZxbGREdEhTd05uRFd5QlZSdGU1a2hGY1pNdk9KU0tlLVdGS29HVFU2MkktLXBVSUdKbmI2OVptUVFRQ2ZWV0pYbXNaYmZ6amYyaXM0Snc0c3BfYkU5VUR5dmRRUlBlU01oeWhLNjJ2SDJ2alBoc0lqMnpZTjZpZUVGQ0lYMVZ0TUlkQXRFd3BWLWFqVXNnQ1dwQlppcElEWTBqVQ?oc=5",
-      "fuente": "FB - Humacao",
-      "fecha": "2026-11-30 12:24",
-      "municipios": [
-        "Humacao"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Humacao"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "“El médico dijo que no tenía nada”: niña de 3 años sobrevive caída desde un segundo piso en Caguas",
@@ -924,55 +857,7 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "TENGO ESTÁS DOS CASAS, SEGUNDA Y PRIMERA PLANTAS DISPONIBLE PARA RENTA | Si deseas vivir tranquilo y cómodo te recomiendo esta casa, están ubicada en los Pinos ceiba de madera, para más información por favor de comunicar al WhatsApp +1 (857) 251-6054",
-      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaDAtMUVyNTRPZHJ2b215azhwQ0s4Y3ppTnIwdU5OZUt2Mk5EYmF1enFvR2VabDBxaGc5V0xYTVhuVXpnazJGaXRRTlVsLU5KenRVbWpzRmZETTZCQkh3aXBVUjJCcU1OUEFGdzY5ZTRSMlRNaV9QdXdMR3QycGQyVkxaQzY1Q2h0eFd1VnVFcmJaYzhLT0NyREtwMzNEd2VhazN3QWI0SXU2YVkxRFF5M0RSNnBEbFJ3Ni03NVRxeEdSSy12U1dNMFg1UDhNRTk1ajFYd1hYck9wUzdHdW5tVVRtUmlBWmp0WWk4?oc=5",
-      "fuente": "FB - Ceiba",
-      "fecha": "2026-11-30 12:07",
-      "municipios": [
-        "Ceiba"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Ceiba"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "La Pistolera News & Radio. . ¿Buscas atención médica confiable y profesional en Río Grande City? En Family Health Center, PA contamos con un equipo comprometido con tu salud y la de tu familia. Atienden: 🩺 Dr. Mario Vasquez Aguilar – Sábados y Domin",
-      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQVhxSmFyTVRWYnFrMDVLZmFoZTk0c1J0OGZJbUN0N1J2bnl0RlZkTGpvQUhEblljT0FxYjRsUkJRRnJqX05pd2dqZW1kQUZZX29VWWpGeXVFV2lueW1weHhWa2NaclJscWNtbXN5Z2pVbGx3MUFadkRlRzZUY3dFRlQ3RXlrN2dvbms4eTZkQ244amMzdjZ2Rl9HeVZZN1psNjFWNGl6bWM0Y0VBcVRlTm5YZGpoMERteGpOVWpaSUFPU1plb0tCZEQ0NzFJdGdIQjFwYU1Ra2tkdHoxVTFzMUtWTUI0MGxGS3psVTU4N3JFQ3lC?oc=5",
-      "fuente": "FB - Río Grande",
-      "fecha": "2026-11-30 12:03",
-      "municipios": [
-        "Río Grande"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Río Grande"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "🚨 Una niña de 3 años cayó anoche desde el balcón de un apartamento en un segundo piso en Villa Blanca Apartments, en la avenida Luis Muñoz Marín de Caguas. 🏥 La menor fue llevada al Hospital Menonita de Caguas y, hasta el momento, se informó qu",
-      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONjJIQlBoaWRiTlZwOUpHTmpUZW1xUDJteHM4a2FMN1RoVG9hbWRKZjRHOHlTWUlsdGF1aTQzcmNPY3VqeFUwbkxNWXFkMTV0NmdzcHBWb2ZCVWQ0aGRudUM1TU5yQWw5dWk3bWVleFBBcl9wMTJzWVdhUW5SdGFlNVB0aWsybFV2WnFCck9SZ2NmaDJqNWNkRG9aZUhvSWVMcklyc0t0d1lRNnJDQ2c0VUtxcXphdlRFSlJpSjJiUndCR0IwY3ZLcjNmaDlON19UeWcxcXBHOHdaa0M0NFRXZzhQbnBhTEtyYWNaRGh3Y2FxZlpo?oc=5",
-      "fuente": "Jay Fonseca",
-      "fecha": "2026-11-30 11:52",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Jay Fonseca"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
       "es_nueva": false
     },
     {
@@ -988,25 +873,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
       "es_nueva": false
-    },
-    {
-      "titular": "El “Red Flu” ha provocado cierres de estaciones en Arecibo, Humacao y San Juan, mientras algunas operan con apenas uno o dos bomberos por turno.",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWF9xcFAteDBMS1p5QVctbHlXbzliXzV3TE5ZenozWnVzNGp6OGNZU0t3ZEV1ZE4tWHpUN3RCM19TSE1DQy1QeHU0M1RINXBqOFdDdXgxUHRmbkFxUkI3VjFqanpaLS1YRnpqRVV4U09BYkJMVU01Y2x6ZDZ2R3NFLXJQMEczNmxKSWhvME10RkFSWDdWS0xYdTlDekpQcTVveWtwWDFLaEM3Y1NyTGJZWUhzVXB0clhxUS1aNWhZTnNTSjVkN0hpTjVHcERKZkdlQmhpWE1mTQ?oc=5",
-      "fuente": "FB - Humacao",
-      "fecha": "2026-11-30 11:35",
-      "municipios": [
-        "San Juan",
-        "Humacao"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Humacao"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
     },
     {
       "titular": "\"Nos toca honrar su memoria\": hija recuerda a matrimonio fallecido en Luquillo",
@@ -1022,88 +890,39 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
-      "titular": "Investigan circunstancias en que niña de 3 años cayó desde un segundo piso en Caguas",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZEJYY2Ytd1pJZU5BSWVhQl94QkJBZmdpMXNUX0RxZFZyWGVXcXA2cDhiaDZfVE92cHhZN3lweXhHZXY0YkQ3S3oxZ1RMR0c5TWRzM3JPWHJvc0VHVUY1c1h5N0lqSHBQNEFjSmg0X0U2cHEzMUJDcGpIN2hoM0RObUlkd3FhT1RpVXlpT1R6Q0ZlakVZZEVNYXFzVlRQTHpDZVR5THB5dFNBM3lTaVRjLWZPcFJFWVRrcFFfN3lIN1Z2YlBXMVRpZEIyMkZNLVJzaEpHWkwtV3lQWjJsT0dpVDFmTFNYNVZaZnQxNA?oc=5",
-      "fuente": "WAPA TV",
-      "fecha": "2026-11-30 11:16",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "WAPA TV",
-        "WKAQ 580"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Radicarán ocho denuncias contra padrastro por presuntos actos lascivos contra una menor",
-      "enlace": "https://noticel.com/noticias/20261130/radicaran-ocho-denuncias-contra-padrastro-por-presuntos-actos-lascivos-contra-una-menor/",
-      "fuente": "NotiCel",
-      "fecha": "2026-11-30 11:09",
-      "municipios": [
-        "Carolina"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "NotiCel"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "‼️VISITANOS HOY, COME BUENO, BONITO Y BARATO‼️ 🎉 Restaurante de comida China, Sushi y boba tea 'El Wok' en #Fajardo🎉 Ven a disfrutar de una deliciosa variedad de platos de comida china en un ambiente acogedor y familiar. Contamos con un",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQjRMV1VMOVVaWTIxMk1GT28tLUNZUTRhSGZfaU54dHhqME1XVkNOY3U1OHRuVUczYXNMT2NLZGdwWm05YVFxSTlQNHhOUzRRN2NmZzRtc1p1YkRnRHlmYWlnREE2TEVnVjBBM1dVaG1lam1icXdrV3FLMWtJNTlxc3JmZmlVcWVTNmhudUMtVWJYZnM5U0pNQ2d4aURkYW1YQmc5OTJGNnptN2x2MUN1U2c4bmRwbDBkSWFFZ1RqanRHeTRfVTNzZUYzTklPdWs2dFNWWGl4SHRsOGVpTVE?oc=5",
-      "fuente": "En Contacto 787",
-      "fecha": "2026-11-30 11:08",
+      "titular": "Municipio Autónomo de Fajardo",
+      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRmYtTm9PUHY2d253Z25tN0FOemw3Q3BMbmY2bUZaNjdTZHlkWTUwR0R3eGtDZVozdm5Ka1ExZTFEZDljYW1rdHZVN3JrREZyby1UcGRsOVk0dlJvYjRqeUJwU0RFS1dxMkdGTl9Fc0ktSEFRdk1vUGRldEFFeVpaRWExQUU3RUhqZnBKV2Zn?oc=5",
+      "fuente": "FB - Fajardo",
+      "fecha": "2026-11-30 11:00",
       "municipios": [
         "Fajardo"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "En Contacto 787"
+        "FB - Fajardo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
-      "titular": "🔴#VIDEO La canción \"Amada mía\" de Cheo Feliciano fue escrita por el compositor puertorriqueño José Nogueras, quien se inspiró en una joven de Vieques en 1978. La canción se lanzó en 1980 en el álbum \"Sentimiento, Tú\", que Cheo Feliciano produjo ju",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOFRoZ1BtcHdySlN3X2tiNmxBaFZRR3JZRjl1TU1KNUxNbkZmbnF3UklKcFNLa0p4cEU5Sm5CNnBES0M3NTYycEl6ZzdIWmpSMU5OMGFOc0ZPZ25UcThwTWZjbWVQbTFKNVpqSEFCamFvVWZzYzhTMndjUTF0bVc1X0NyUjQ0dTdUMlVERnZFUUR4aWgtN09Sa1pBalVxZXNqcmNzZnV0SGZOeW5VYndMS0Z4cGx1ZDVnRjIycFdMZGR0QU5ZM1dzMWFjbjVCZHFZQXdTZTZvWUFEX0NyVlp2NGt0MHNUanVpdWp2am9BTQ?oc=5",
-      "fuente": "FB - Vieques",
-      "fecha": "2026-11-30 11:00",
+      "titular": "“La gente buena no se entierra, se siembra”: Hija despide a pareja fallecida en Luquillo",
+      "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQbE9EbDhtZEZCVm1KYnhmRGxJelA4LU1NVG5hbTI2LVhLZ09SS3hVbjhfZi0zSUFIT1BFSTFkbGJQYzAyTGdRWjhWMGRIQzBMcU51b3BaV21xWVZ4LXdheVlPWmd1YkJHaEdDVDNmdmRYQ01lcVVpbHdRek9jdzkzOU5ZRVNpZWZwOFE2eW9KYXdVRVNlYm8zODhJVGxjb0pKa2l3LW5zUzVoOHQ1VGV6S1dCTUtEOEJiMHRvWkFUMDNfVC12dkZHSmV6cXB3VGxqRnRTQlVrVkc4NW4tLU1ING5mcFFOT2RLUk1jcURnXzFBWEtpYk80bUl4dGxQRVQ5MnlFOVNNVG14ZzVHbGww0gGUAkFVX3lxTFBaa2RwUi01RTFzbUd0eWsxT3RlVlZFQ21Kcld2ZEpjREZQSk82UU9ZUmRzUG85UW5vT3NrMEdTNDljREFJVzFlVDgycGZxN3NKVV9RdWdMV2dKTkdkSzAwOXIxb2t5a21XV0ppS1h3T1N1Wmo0cWpzUjZuRmFkVkdWazRiMzI0WWkwOGJONWpnbG5Nc2JUMU11dVMyNjhXZHQ1Z0Q5dkpuM1ZpSkhUZEJScmJRaHROaUZuTVdKNXcxSFlxUFFMVkpGNnRqc2xnOVVFSnNQZ2ZSVHJBUnZ2WThDbk5QWlM1RlNjMTVOc1gtRF85c2t6MFU5c2lZamhTZG4zb1RBemo2cGNVTDV6aUZYVDB0Ug?oc=5",
+      "fuente": "El Vocero (GN)",
+      "fecha": "2026-11-30 10:47",
       "municipios": [
-        "Vieques"
+        "Luquillo"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "FB - Vieques"
+        "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Una niña de 3 años de edad cayó anoche al vacío desde un apartamento en el segundo la avenida Luis Muñoz Marín, en Caguas, informó la Uniformada. Al momento, se sabe que la menor habría sufrido heridas pero que estaba consciente. Según la pesqui",
-      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWk9vOWoxQWRlSV8zcXgzZ1doanJzNFZlUjJmcVR3M3dIX1A3eGU0aVhWTHhvMkd4S2thc2djSmpfVlRvRzdVaHdIS2NBdVQ0bWdLdEhKNDh5dGdEU0ViRWpjQ3pLOXpCT09Ccldsb0xESERmblJBNDVPZHBfS1h0MXN3cUdVcjBqeHlGenpRcWJXOHp2bWpQamZ3R0Y2WmUyRWRtalY5UDNMQ2F1RzZqRUpKUE8yWnV4M3J4N20wYldWMW9ack1PdVJnd1NLLUVyNVZyN2JsdVFHXzhid2tDMUJIcVMxUTdOOUg1ZHJBbDAzbjBuWVRrOA?oc=5",
-      "fuente": "En Contacto 787",
-      "fecha": "2026-11-30 10:14",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "En Contacto 787"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
       "es_nueva": false
     },
     {
@@ -1119,105 +938,24 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
       "es_nueva": false
     },
     {
-      "titular": "Queda en libertad y con grillete electrónico uno de los sospechosos de asesinar adolescente en Loíza",
-      "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNTVc5WWotN1oyVVJWSXFLTExWSmtSR2pNamw1Z3UwN0FiRkE0NS1mYnpCQmpFZzg2dHBmMWpJVWRBVU10ZENWNnVoQXVEclR6aEVKLWN0SkhoTkpzVHVvN2xvUm5iUmlhZld3MTJtMkIzX0ZXOGYybXdQb2NDOGdtc2dzR3pBak96U1Z4NndoVFR3NE1oZ1hFak00aVFibktiajU0V3gzOGdLRTU3ZndhdVVpdG41RTdOekV1SERLSU5xcUEzRm9PZVR4RGZ1V1pWbi1fOVZ1Tmo4al9jTThsZzJlVUxVdWpMSDdNXzlBMTJISWtKOGhSV2hiUFZkRl8yRDFyY3N4b0VjaU43SzNnLTlpR3loWGMw0gGeAkFVX3lxTE56NXN6eFMyUUlKRDFmWFZXZU9mU3dyVHJkNUY4eWROMjVJQzhjYTJ2bm9hNUp2THBXTk1HSGYwMjhSWEhRVC1WUEpmcDVLdmtEOVFSWFNBa0xvajlfX1ZvOENSRmhPRFBDSDh6X051d1V3Vkp4MGlEVC02M1pSejBGeU05bmJ4X0laN01jVndNa1h0VFdyajFYRTVmbVFsUHlicEl0LXp2eUJRZEpQSXBaZS1MY0tUa2RJX0hwcmJXTDRnMi1KY2ptZlFJdG55RklFVGl5SmF2TW85cl9vZUVwUUdBRFFLQ18zUzRUTGpUWlNyNHJkdHN4VTZCZ1pTWjV3WDdDcFZFRXBWbXRZVk1HcnV2dFpVRV9Lc0gzOFE?oc=5",
-      "fuente": "El Vocero (GN)",
-      "fecha": "2026-11-30 09:57",
+      "titular": "Hombre resulta herido de bala en Luquillo por sujetos que lo intentaron chocar",
+      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObDRJd0ZYeXFERk1pWFVnSmI0T3lFa3BMYXE0SWx2ZjMwRHNoMGRXZndoTEFBZXo5VWtQSjJ6QlJyZzZTdVNfSTFQQ0xxV25TSmxyRzFhRW1mSmx3UUp1TnhJM1gtbTBGVGM2ZmNRa2R4bmlFVmNIUHg0TzdGZkIzb3I2ZUF5c3lrOFVXX250RGlQaTkzd0RPRkFmNFVrZU5GNXZsWjJYcUhqZVVHS2F2a3dzTHFLWDJrV3hkR0h2SGllajBwelBPaHFnYXZRc3JXVjVETXo0TkNCd25Zc3ZIdlYyeXhhVGNIZkZvOGZpRi1ad0U?oc=5",
+      "fuente": "WAPA TV",
+      "fecha": "2026-11-30 10:04",
       "municipios": [
-        "Loíza"
+        "Luquillo"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "El Vocero (GN)"
+        "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
       "es_nueva": false
-    },
-    {
-      "titular": "🙏🏻🥹BENDITO DIOS🚨 NIÑA DE 3 AÑOS CAE DE UN SEGUNDO PISO EN CAGUAS😭\n\nUna niña de tres años cayó desde el balcón de un apartamento en Caguas. La menor fue transportada a un hospital para recibir atención médica.\n\nLas autoridades investigan las circunstancias del incidente. 🕊️\n\nInformación: Telemundo Puerto Rico \n\n#Caguas #PuertoRico #EntérateAquíConLiz",
-      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWXpzRi1hS3F6S0g2UjdaMzRZSjJxbEp0UWhCVW0wZDdIMGhzTzBhdlk5M19FUlBBMXBGYUcyanJDMnRpbE9kQ3hmYmNFYkxhZ2V2UGNac2JaLXRIUzhqY3hLOTFIU3BMRi05LVo0TVFFbDVweGtSRlg0OTRQaTF6Q0V3Z3Bia3JDbnV1MXVKdEdTb084cTJFOU5jbHB6LUE3Y1E4ek9XSkpBS25pM2VRdk91cDZUODJGOG1FZ2VqMnFYY0dwZzd3ZHdlVzBHZG1JbHJSX2gyR3pJM3hVMXRLRFZ4U1FyWnp0cG55bXRtUm1tVGVXdlMzZnNiNzM?oc=5",
-      "fuente": "Limarys Román",
-      "fecha": "2026-11-30 09:48",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Limarys Román",
-        "En Contacto 787"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Carolina sale airoso en el choque de gigantes contra Adjuntas",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWWtjSVo0S19MdkRRYUlHZU52Uy13WFVmdXNzVzZISHlNaVk5V08za2NYQy1INU5DZnJzZVhvd0h6eGh4S3h3Z3J3U3ZrVVRPWjk4ZVM1WkZObko1cUtuNmtmZGdZTmFmX1ZVendzTHVLaFU4Mmc0cjlLVUlzYnZBQ1RyTGx0ZzBDTS1wSWJGTlZCV1lVemdvci1sbncyT28xNDlqaHNvdVlNTEhOWFZIeXdpaHE?oc=5",
-      "fuente": "Primera Hora",
-      "fecha": "2026-11-30 09:24",
-      "municipios": [
-        "Carolina"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Primera Hora"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Revive algunas de las mejores jugadas de la final del Big Sixteen Sports entre Jireh de Río Grande y Guamani de Guayama. 🔥",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMTNZcWh1UzgwLWxtTFZtcWpjYVp4anlrWU9OaENweDRLdV9vdm8tWno3MkdRWFdHZWRGakxHWTVKUnB6Rk1BdE5DU3puMUpab2cwbkZYX19yQjdOWTFaN19WUE1uSGxxdFdsdFctY3pRN1ZpVC14NFVoZmJqV1pPZm81V19nc1NJVHp1NXVvTjY1aDhCVGh0VDYwZHVNOWgwUm5ZVTJYZEViXzFmZWRubWMzbGhEWDVhYjhyM2VneXh4X3lReUJDQTlkWVc2S3FqWTBWRk81SktGMmVp?oc=5",
-      "fuente": "FB - Río Grande",
-      "fecha": "2026-11-30 08:40",
-      "municipios": [
-        "Río Grande"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Río Grande"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Carolina remonta ante Adjuntas y se queda solo en la cima de la LVSM",
-      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORFNldnVzdGtsRFV2akZ6anJ5eGp0R2xWYnM3b3lJSDZJUnpYN0p3MUM0aThCbFR0VW5hVUhkY0ZFUUNXbTFxOU4tWXIwTDJCMk1wZmE1WldNYkVQYjQ3SU9tckhHNHRfZXNkc2M1aWhWQWMwdmR4a2ZGZ2xFbHE3NVdnZVl0X0VfRndfamNnSHAxWEJWeU0yVFRVNzZvMEUzTlJwcUVWbDVnb0pYRFU3dVpGYXYzWFRTc0MyOC1QQzk1Wl9pWDdMZzFrUkQ5V014TFJoVXZWYS1ZRmRsSEtydExxTUNsUGPSAewBQVVfeXFMT2V0ZWhDeW5JRDNxNHVIaUxpZjRlcWhSbUtmb2thR2lpa3R0NE1jRjJEZ1JrcjBoY19IZUVDaHpXX3dVWWFkdlBpcTRGTUNqaUpUMXEtSjNIWXA4QUpXYmNLTnY4b3pscE5NS0xoQ05zdTdNYXJacU9TTHItOTVLR1dNV3hHQUdvZHZmaHd1X0E0ZW5aUkcyeExPeUx0c1BQc184SzFfNHJqY0gweGJhaVhobE1FRDA1TUszQVpsWUZyZGlicGJnMk5MOWFtVmI1NWt0WUs0c2djUWxvWmo5cnJ4R1RGcWJlUndkd2w?oc=5",
-      "fuente": "El Vocero (GN)",
-      "fecha": "2026-11-30 08:39",
-      "municipios": [
-        "Carolina"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "El Vocero (GN)"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Redacción Islanewspr/ [SAN JUAN] Federación de Alcaldes exige a la Junta Fiscal liberar $82.6 millones para los municipios A cinco meses de iniciado el año fiscal, los municipios siguen esperando $82,621,558 ya presupuestados. El presidente de la Feder",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONVlwazNiR3lWc29NampKdXJ1T3VBTUNlWUQyX2FiaUJZQ2Fja1RHMnFlNkIzVERrMzRKMVNSZGpmSUU3dTlTMTRZQjhaNEVJQkxXQlZ6VEt6OVlEd2wtU3hMWkFXanJoUFJzYkUwVTBVcnltdXRsY3RJelFxc1duc0lTdWs1TEYtcElnamJJU1hWb2FiZ0ZVckV4cFFfSFdPWGNkZm16NHlKdTB5YzJ6VWEyWl9BdnN1Rkt3ZHNuNXIwUEpPenZ5TU85VFl3cXlNOWsydGoyRDVIdDcyMlRNV3ppNXo?oc=5",
-      "fuente": "FB - Naguabo",
-      "fecha": "2026-11-30 08:34",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Naguabo"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
     },
     {
       "titular": "Kaito Uchino domina a Santurce y guía otra blanqueada de Carolina",
@@ -1232,120 +970,8 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
       "es_nueva": false
-    },
-    {
-      "titular": "Persecución en la carretera: hieren de bala a un sexagenario en Luquillo",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT21tdW5ZUWMzdW15c1FYNk16ZGVNWGZmd1RGWmhsUXhoa0M1ZWp6Y1Yta1FJVjNjSWZUZUg2RkxuU0wyUUNPc3QxWkQ3YjJ5UElXUUxJUHoxWlM0VzVwY2lKSlNvUlNBaWRLblpMZ1NYZXl0Zlp3V2JxWmxaN1BuUmtHdU5lSUJHN3lEZm9VdEhfMk5iNFJoTFRWd3NrendSMzlFSGFZaTBsS1RVMjBkLXU3ZG0tUzVvZzlJSHl6UG1yRWs5MWpaSTMwMGZ1WTQ?oc=5",
-      "fuente": "Primera Hora",
-      "fecha": "2026-11-30 08:30",
-      "municipios": [
-        "Luquillo"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Primera Hora"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Hoy es un gran día para nuestra familia. La alcaldesa de Canóvanas, Lornna Soto, develará el nombre de mi madre y su foto en lo que fue El Centro Comunitario de San Isidro y que hoy es un hogar temporero para mujeres victimas de violencia. Nos honra e",
-      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeDZoSzFiY09ZZWRCTDZNX21iRmdxSk5yX05FUDhjdGg1TUY2Q0ZpdGpOb2dacTJUUmI4R1hHYWFxZ0Z1M0JwZ2JoUXIxdGNhN2tRVzZFaGp0VmNfOE1Gel9rN0p5d1h2YjVFdzJzeWRWWF9rSXJJRFRGMzdxZVJBZjJ2U2RvSlZKeW5MWDBES1NpVXpRUWwxVmdlQTVldVBhdUJ6Vm5lYlVxZGNmT1Z6Q0xGZXQxbzN2X2JBbS15UzRvNDFJYVZwZUVBd3hwYjRSSlBqNC01MEpVeHpGWWRaSk1FY29KcEsy?oc=5",
-      "fuente": "FB - Canóvanas",
-      "fecha": "2026-11-30 07:58",
-      "municipios": [
-        "Canóvanas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Canóvanas"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "📍Culebra Tours 🇵🇷🙌✅ Here, you’ll discover everything you can experience on our beautiful island, Puerto Rico! 🇵🇷 We’ll take you to unique spots, natural gems, and must-do activities, while introducing you to our delicious cuisine, history, and culture. ✨ Ever",
-      "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tcGhyTUFndS1LMlBveTBTVzk2Y25RR2tnUjUxdk9vVHRpSmQyWFB1cUlVVm15RzJXd0Fyb0I1bXlOd18yWFpzYXN5Wkt5RTd5V0cxOXYxeGViS3pxaE1obEtLT21wdDl2TUNuQ1ZBZ2tNNkhDWE5hMXJ1RWFVUQ?oc=5",
-      "fuente": "FB - Culebra",
-      "fecha": "2026-11-30 07:33",
-      "municipios": [
-        "Culebra"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Culebra"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Desde CasAventura casa vacacional Patillas a 📍Culebra Tours 🇵🇷🙌✅ Here, you’ll discover everything you can experience on our beautiful island, Puerto Rico! 🇵🇷 We’ll take you to unique spots, natural gems, and must-do activities, while introducing you to o",
-      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VZXVXT25FZDUwZThLM2dMVGFVbjVmbUd3Wm14TjlZOHd6MTJhOWt6QkxJNFE4V09sNDlhVFZDbzB1WmZickFOZDRSOUZrWksyU21lZGNrbzlnbDNqSm9UUkVUVlBzR2VtNkpnR0FHVUwyb0J2cjFvWDNfZ0g?oc=5",
-      "fuente": "FB - Culebra",
-      "fecha": "2026-11-30 07:26",
-      "municipios": [
-        "Culebra"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Culebra"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Un hombre de 64 años resultó herido de bala en el cuello durante la noche del domingo, luego de seguir a un vehículo cuyo conductor presuntamente intentó impactar su auto, en Luquillo. Según la investigación preliminar de la Policía, el perjudicado transit",
-      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY2JGa3k1VmlCZXZuRm1Oa0NSbm1KV3FYQVd4amZ3RWFjSWNmblZKZENwWlFJRmFnZjE4UHVOQTU0RXlfRnBfdjdvOXFKYlZxMm9QT1R6TnJvVGRwTTBydm5IUEdzTHpldC1RbkhvRXlLeHE0SlRqMUNhNFEtSkt3Q0JRZ1dSWndPUHlsR1JOS0g0VDlPOHAwYThmLVVaWEdyYWNWdG85SmZRY2Y5dWx0TkpQMjk1LWNOZmdKRDc1OU4xeGk3LVlIV0dmRzVKSWhTXzRvQmhjb0g3X1FXT1VvTzRqMlhNVEpqM3hJ?oc=5",
-      "fuente": "En Contacto 787",
-      "fecha": "2026-11-30 07:22",
-      "municipios": [
-        "Luquillo"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "En Contacto 787"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Hombre sigue a conductor que supuestamente intentó chocarlo y termina baleado en Luquillo",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWi1tbm9VOHBhQ0FkeXpVYzI4bktvRnNySGxUdlhBcl9OeU01R3lHd2lxQmV5Y1plMmxOcFRORkJTNl9aY0lNaXlwMHM5ZmxhZTBMcGlZS1RNOWV6R1NZeEdKVFVXTk03QmdIUjVPRk9KZzJCUERsY2dRQ1VRdFZBYnRCUUhyX2xoZ3pMUmVTbDJwRU83dVNhT2lxVUpkU2kyQmZqelNXV0c3MlVFWDEzeGx2bWQwYUo5RTV3SUctR2tQNXRrNlR5a2g2TQ?oc=5",
-      "fuente": "Luquillo",
-      "fecha": "2026-11-30 07:15",
-      "municipios": [
-        "Luquillo"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Luquillo"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Calendario de eventos en el mes de Diciembre 📆🎄🎅🏼\n\n🗓 4 dic: Encendido navideño de Bayamón\n📍 Casa Alcaldía, Bayamón\n\n🗓 4 dic: Encendido en el Bosque Navideño de Jayuya (desde las 7:00 p.m.)\n📍 Jayuya\n\n🗓 4 al 6 dic: Mercado Navideño en Ponce\n📍 Centro Cultural Carmen Solá de Pereira, Ponce\n\n🗓 5 dic: Salinas Boat Parade\n📍 Marina de Salinas\n\n🗓 5 dic: Festival Ciudad Cerveza (desde las 3:00 p.m.)\n📍 Plaza del Mercado de Sabana Grande\n\n🗓 5 y 6 dic: Festival Navideño de Parranda en Villalba (desde las 9:00 a.m.)\n📍 Monasterio Santa Clara de Asís, Villalba\n\n🗓 10 dic: Parranda en el Bosque\n📍 Jardín al Bosque, Río Piedras Jardín al Bosque - Glamping & Venue \n\n🗓 10 al 13 dic: Fiestas de Pueblo de Ponce\n📍 Plaza Las Delicias, Ponce\n\n🗓 11 dic: Parada Navideña de Villalba\n📍 Villalba\n\n🗓 11 al 13 dic: Festival del Petate\n📍 Área Recreativa Orlando López Martínez, Sabana Grande\n\n🗓 12 dic: San Juan Boat Christmas Parade\n📍 Bahía Urbana, San Juan\n\n🗓 13 dic: Fiesta Jíbara\n📍 Barrio Charcas, Quebradillas\n\n🗓 18 al",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZ0ZSLUpqaElWQkx4NHBMVUdSX1UwRkZyczJaVmlkQTlJbnNzU2lQaEpNQkZ3VTdnbFMxd2Vlb2lCRHBCQkRXZDI4RGpzQnlfQkxXeUlxdXUwZzRpN0NSaUxVQVZyY3VBVm9wc05YS1RNYm9CU29SOEZfVEtmN0UzU3JUaUk5ZDhVdHRodGc0Y0hUOGFwZlEzT0NaMkY3dFdtWFR3bk42RVh4RkI3cEh0c3ZnZXBqZ3pyWnFrUlFDdW5GMkxmQVF4aVlQMzQ2Rjg2M0h0cG5lWHdrUFRyMHBjTzl1a1VfbG90MmFWNENadGFodw?oc=5",
-      "fuente": "FB - Trujillo Alto",
-      "fecha": "2026-11-30 07:10",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Trujillo Alto"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
     },
     {
       "titular": "Niña de tres años resulta gravemente herida tras caer de balcón en Caguas",
@@ -1360,25 +986,24 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
       "es_nueva": false
     },
     {
       "titular": "Disparan en el cuello a sexagenario que siguió un vehículo que intentó chocar el suyo en Luquillo",
       "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbEw5dFM1RWVEcDNuNEpfUmxTeXVIbHJ3Qjh3dERONUE1Vng4WGRla1RsVXZkalFvTnc2UkxzSmR0dU12d05STFB2RkJhWDFzOE5tN2x3c1FzU0l2bzRTaFF3c3RGZWdTcGE0bUFEek5tVXB4U3pteWlsYUM1eFAtcy01SEh4OGI3Mmd3ZGpna1lCV1o5NTNEbjYzbVIxRTNESktqVVc5dHROTmhxRmNISUNfV1loM016ejl6NnR6SWFpXzZiOUxzdGo0dVQxWlQwRWZuell4VHdlYVFHVEJ3bUo4clE?oc=5",
-      "fuente": "Fajardo",
+      "fuente": "Luquillo",
       "fecha": "2026-11-30 06:43",
       "municipios": [
         "Luquillo"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "Fajardo",
         "Luquillo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Fin de semana deja cinco víctimas fatales en accidentes de tránsito en Salinas, Caguas y Carolina",
@@ -1394,264 +1019,8 @@
         "Radio Isla"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
+      "ultima_verificacion": "2026-12-01T07:35:14.755090-04:00",
       "es_nueva": false
-    },
-    {
-      "titular": "Modesta Irizarry Ortiz: la líder comunitaria de Loíza que da, incluso cuando tiene poco",
-      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY2lIcHRFNUN0M3NhWGxyMzUwWXlYeDVTZGxCSEtaNzlWSDU5M0wyaWQ5Njg0VVpUVW55ZE9oYlVYMHdiM1FJdE45eTJLNE82eXN4Ql91NUp5WVRraXVjZmhOWTZPU2d4b1hlNzRKNEkyeThFelpLLXZBWHRLWUo5WUNIUWhJMWJXaXZJS013UnJyaGJIWnFIVXZURDlnVlEwbDBYOGEwRGZwTG1ZWEg5TElVNUk3ZS1zaWRuS2MwYzUzbGpIenM3TzdKYmg4MGNXSjYwUmNhSHdlMWhtX25DUzExZw?oc=5",
-      "fuente": "El Nuevo Día (GN)",
-      "fecha": "2026-11-29 23:10",
-      "municipios": [
-        "Loíza"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "El Nuevo Día (GN)"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Comunidad en San Juan denuncia cables en el piso y poste a punto de caer",
-      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORm93TUNCeWxKdUtDTGl1cTlLSTE2VVlqajNYMmdUMHhuNEROaXVDVVRPNEh0bTBoZEFpbXU2S0stOF92SDdLLW5TbVREdVBqRWJrUmVXVzNPZ1dwWlEzZHhLbjNQd3hoVWNjUERqbzZoMnNxUkg2dUhBNk5RWHEyUmRlUnJPX0pUa1BKTmNXTDNWTkhwcktlZ3NuZTF1ZjdwTy1kc3NER0pCZUJMWmxibnBsTFRENGhFYlNIbEs5Q25WcmtXSnhWRVV0SV9hYzlWLS1tZVhOc3psZk9JMGxPaTJJdlZJNko5ckNr?oc=5",
-      "fuente": "WAPA TV",
-      "fecha": "2026-11-29 17:57",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "WAPA TV"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Atención, clientes de Trujillo Alto:\n\nNuestras brigadas se dirigen a evaluar y atender una avería en tu comunidad que afecta el servicio eléctrico en el área.\n\nPor tu seguridad, mantente alejado de las zonas delimitadas mientras nuestro personal trabaja.\n\nMantente pendiente de nuestras redes sociales para más actualizaciones.\n\nRecuerda que puedes reportar interrupciones en miluma.lumapr.com/logini",
-      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOG9STjlBblRuSDhEeC1uWk83UV9JRzI0U2NRRGFpc2lscmZYLWRINW5CbEJ6X2N3UDkwZXJPUmIwWldSSlR0R3JMMjlKRWlTVEUtekxlbVQzTl8ydHdJelJCMG5TRU5nOXB6MFhBdmJGbUVjUGFjTVlaX0tSYmVWMTlobUhpamdLQTBzSWhPSEx3SVk3cmRrSVVJRWZWMVBQcEZXNlR6SkYzQmVUTEwzQlFhS2NDRlREbFVVNE02bzVyVkk3bXBsYS0zZWg0S2t6MkM3dmpjR202NVc5aGpNMFpucw?oc=5",
-      "fuente": "FB - Trujillo Alto",
-      "fecha": "2026-11-29 17:37",
-      "municipios": [
-        "Trujillo Alto"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Trujillo Alto"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "¡La Navidad más larga del mundo se disfruta en San Juan! 🎄✨ Te esperamos de jueves a domingo, desde las 5:00 p.m., en el Parque Luis Muñoz Marín para celebrar en familia la magia de nuestras tradiciones. Y las fiestas continúan del 21 al 24 de enero c",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcm4wekNDU0wzbHZDYzVFdzNTZGpjWmo4N2ZsUE1iQWJKZWM2WTFMWlI1dUpqaWFZUHhLMDJ2dUJ3ckl1aGRlY1V6dGI5QTJHMmJmOUszMll4aGx4NXVoaF9EbHRERS1UMEU1VDUwMTJwMENNQjdUYmtRX2tjazJEc1JmRkx6dEtsdDFka1NNWlh6VUhtZGlGajRfaVFTd2lCUm1FanJyNkRGQ3UyV0EyQ3B6Q2EyOEI5M0RwLXhOVG9jMFhISWlKZFlDRkVkYW1obzN3X1RRNWF0ZmZRbzFscnl4SEk?oc=5",
-      "fuente": "FB - San Juan",
-      "fecha": "2026-11-29 16:43",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - San Juan"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "“We are in the final stage”: Josué Colón says natural gas deliveries to San Juan could resume soon",
-      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUDRSMHM0RFEyaU9JZi0zVmhKN0pPV1owVHZBSjJaaU8xRjZFeW8zR1o5VXd6a2gzOFRLRm5RZkw4TUpheXZyT1lPOWRVXzUzN1ItemI0T1FYMXdSVHV5TlBrbkxhYnBMN0pGWGk3TUZIbGdXNTBWUGtCT3d6c01mYW5lSWVxYll1YzdPRlA4cmkweGNpMVJCVk16c1JWWXh5TllqYUhIZ19sRUtNal9JSlBqMmJtaE5RRVpjY3dENm02OEpROEZJNzlnbF90bXRCUTVjODloLTBfdw?oc=5",
-      "fuente": "El Nuevo Día (GN)",
-      "fecha": "2026-11-29 15:57",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "El Nuevo Día (GN)"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Municipio Autónomo de Caguas is in Caguas, Puerto Rico.",
-      "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TZUpJakIyVkpoSmhUZWJ3TkJUcU1OcGJvOHRiSUdnVjZ1ekhaUkFKWWhXQ1Q3NDdPalJYaTUwMy1TU1dQR2dpR3d1aHdUMkU5LW9QYzdoeDZvVnYxMU5fWmZDRUtOWVA2ZjZlRQ?oc=5",
-      "fuente": "FB - Caguas",
-      "fecha": "2026-11-29 15:25",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Caguas"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Hombre muere atropellado en “hit and run” en carretera de Caguas",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdzNvM3NZQXM3OG15RHJueV9xdzdwVGc4U0QwTjB1ZkZQYTdHaFotd0w2RVdTdk5nUzhSZmYxNmdnYWhYeWoyNDZQM0pqeUdaOHdnYWFLR19HM1lxRng2Y1JOcEY3OTAzOEFXMXdMaHViTC1XcU1uVHkxS2Zrb0hua2c2YjZHSTZoRWpJZmxiUF9ISEFnYnYxd0pSa0M5aEhHT1J1eVJrWkV4R1JKdGoydkNKaWtuYmpSWno2c3JIbkNmQ2l1X05uMnRlRnBpZlg1aHlLYkYzZXVNLXluSEE?oc=5",
-      "fuente": "WAPA TV",
-      "fecha": "2026-11-29 14:53",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "WAPA TV"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Cuatro enmascarados agreden a hombre en un asalto en Loíza",
-      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVXBDaVdLeGtxeXh4Mnpvakt0SGVCdW1TdG9RYVZUQ20zdDhyVFlEdTIyLVIyWi1GUDNOaUZaOVNST2pOVXF6QnhCX3B2ck9hZEkyZHFHZEhBby1uRnV1TVhNc1IxQVM3ZDZqdkRDeExxcjdfMlRtcjJGWjVicFlaZWJWZ05oUFJiamxNc1N6Wkg1OHhENkVSZzlVaDIwMDdMaU9mNlp3bE1MZURqZVROQVFwRWNnb2twS2RnU2hR?oc=5",
-      "fuente": "Primera Hora",
-      "fecha": "2026-11-29 14:15",
-      "municipios": [
-        "Loíza"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Primera Hora"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "A new luxury brand arrives in Old San Juan",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV3F1SGV5NVppbFFqV0NzVUl6Qi1iblE1S09xYWVZUXZlVjktb2pDUW5CR0Z6MUUtX1Uxb1UzRk5vMG9icHludDRMSjF5ZFF3bzd4c1hMN2xkRHVQX2JaOGdQZFNkc3dnWlNKZTdVQUhTRVU1MnhVLTNvaFNDS1hnMldQNzNFaUlNWlBBVGh0ZjNQU2NkNDB4ag?oc=5",
-      "fuente": "Fajardo",
-      "fecha": "2026-11-29 12:56",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Fajardo"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Sin identificar hombre asesinado en Loíza",
-      "enlace": "https://www.notiuno.com/noticias/sin-identificar-hombre-asesinado-en-lo-za/article_c808a11a-e76b-4446-8b52-7cd6acacc0f5.html",
-      "fuente": "NotiUno",
-      "fecha": "2026-11-29 12:30",
-      "municipios": [
-        "Loíza"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "NotiUno"
-      ],
-      "conservada": true,
-      "ultima_verificacion": "2026-11-30T00:02:36.982004-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Acusarán en ausencia a presunto asesino de joven en Caguas",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMm0xSW5hZGtSdTdkNlFVUzdoTy1hTzNHZEdJdFNLWlA1ZmV4UWI0R2JZejdzTW5nZlpNVHNBdWJWbGVTR1Utd0NtWkFLNnVkUHU5ZG9EYXVJVGtJVTBhVXMtMkxRY0c2SGNKY2plSDJPR2hSZlE1RHBBbVZoT2FfdnMtYTlHcE8xOEx0XzZMY3N3RmZFb1BoaS1jSFRfWFc3aTdyYnI1REYwcktFOUtkcjVjaFkxV2pheHZFX1dYSG9Ld0tqd0E0bkxnajJDM05CQW5WWEgxdW5PUllJZkHSAeMBQVVfeXFMTTl2OGdXZ0dfR1RJY0ZfXy0wUDNTUkFwSHliNDZwNEV6M3RvbEpnOEJoQWZacU5CVGU5czlTU1VGM2lQcUpHaEVHbmF6VmQ0SnJkMndkUmljam1oSWJxQWNFeWlwWHp0UHlRQ3RJYkdLalR3VDhoLWFsQnBUT3V1V21DdUhfWm93THRTMWdKUzhCNXAtUk1temk4Mk1TS1RFa2VZSkRtMEpoVTRxcVFGMW8xZU9MZ2tVcEVEOUY0dmVWOTJsS2hRakh0OXJFbU5POVF5ZVdHWDRLVzVuZnh5OTc4RkE?oc=5",
-      "fuente": "El Vocero (GN)",
-      "fecha": "2026-11-29 12:28",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "El Vocero (GN)"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Pillo se lleva monedas antiguas",
-      "enlace": "https://www.notiuno.com/noticias/pillo-se-lleva-monedas-antiguas/article_de65d251-d1c6-4e08-b52d-2f5f61a24aa0.html",
-      "fuente": "NotiUno",
-      "fecha": "2026-11-29 11:52",
-      "municipios": [
-        "Río Grande"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "NotiUno"
-      ],
-      "conservada": true,
-      "ultima_verificacion": "2026-11-30T00:02:36.982004-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Halterofilia y natación abren el San Juan Fall Championship de la LAI",
-      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORFVWTXlOZ01EdkIyWl9XTE04NnU0U2NGdG1FdXFsbFc3SjRQSHg3TUcwcmVaYmh2aHBDUXUyY0tTZ1d1Y0tKSklqcGlpSFBLR3lJTEN4ZjlBdUloMkQ5dHZ0Z21NQzlKQ1lnTUVtQl83akpNOTM1UFRwX1Z6X1dJZm1VeGJyMnp4ZllSOWJma2x5Tmt5ejBjN0dIbjBsemFwZzQ1REhiazNjR0h1ODRKdWoxbDl5VVQ0U0RPMEF6Z3pvNzJhYzE2QllVSGdTRGUtZDVXdUJPcVBiY1JSNjlqYnFVeDUtN1Bh0gHuAUFVX3lxTE04c3FZRGFqclV2S2x6VnV0MF9uVzV6cFlNdGFKSnN1U0pVQ2pJRk9CUm5ObjJFa1RJNEtFd0hUOHg4MGsxTTBHWXJ0eWxvMWpZT252NXNfTW4zcEpjb05zX1V3b2g4WjhNSGJ5M1JRQ2hBMTB5YS1zelBEaW5KZl9kaWdsM2g5UlRVYTd5UkllYVZpZW1HZ3Vac09ucWpEaUNDOXAzZDk5NTJVX3BQU3dtUDRha1pwSVctT1JzelFZNk5mTGpyZEFiQktmYWNTUHlDNnE5NXJqZVA5S0pjQXhHa1VCY0FEVmVpLWZqTXc?oc=5",
-      "fuente": "El Vocero (GN)",
-      "fecha": "2026-11-29 11:44",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "El Vocero (GN)"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "DRNA no halla rastro de caimán tras avistamiento en una playa de Loíza",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ0doUmxKY2xpb0tWNEhhVkpBY0x0QWFmN095Z0VjUTdQRzYybDdpQlUwWm91LU9qdlFPLTd2WDhPMG5IS0FQNXBCVHlxdEFPLVJDS1BfODRKNEtmaWpKSG9ibEpBbzlqWVQtREhJS0M2ZWZkZ2tHRlVqVmV4MHZOdTl0RUNJTUw0ZGNia1VUMTRPYUtpQTFMRnZwTXkydmlwUmFVQ2NmekFNdndSY2pSeA?oc=5",
-      "fuente": "Loíza",
-      "fecha": "2026-11-29 10:15",
-      "municipios": [
-        "Loíza"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Loíza"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Destinan $27.9 millones para rehabilitar tres kilómetros de la PR-3 en Luquillo",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZHpodHQtdVByeEJCR1lXSTNRYVZ1NmxaV01rbnFoZk5kaW5uMUZCZF95Z0FTc1B0dHpzZWZ6TzNkYWI3UnQyODBvVEY4c2dFakQ0ZU95SFVBZ3VUTDBDcHNPTDdfYlAxcU9RdlprandZcjdaOGFzLWdnS3hIS2lwRE9yTXZtZlpaTFIyV2xOY3l4cHlqX3AtMTRYcEd5TXVKS2ZtV2ZKM2cxUWFnN1RfNjc0ejhlVk5EMXhoLV92bzlUNWpMbFlqUlgtQmJTMVFiNFVWQ210bG84TVVSbXJLbW9qbTNucGh2MFRSby01dzN5WlNHX2xF0gH8AUFVX3lxTE9sZ25BN0pHakFJX09qNTZvWVRmNzlfS2stbV9ZdEFTT0llMmRvbzBfYXcwVTJQU0xSTUxBZ1ZpQnpKQ3Rjd2xKNDVJdF9uX29RZWJXbXJzUG45RmYwY2wwWVRZdW1kRFhkbkh2UlM0N2VUOE5QZk5NY2NhWUZ3NnhvdW1LRl83NFJITE9qMnVCQW05YnVGRnBjQl80S05oN1NWSU12WUljZ0h0bFJmcmVlN1IxNE5yV2p2OG9kS3hiRUFQcldOa3pWb184cm1qUkg1UzdtRjdab2hERTVzR3MyRFlxNE5TaEk2VmpjLVpieDhEMFpuTHRJX3J6TA?oc=5",
-      "fuente": "Luquillo",
-      "fecha": "2026-11-29 09:15",
-      "municipios": [
-        "Luquillo"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Luquillo"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "El consorcio informó que sus brigadas atienden “varios eventos” que afectaron el servicio desde la madrugada en el área de San Juan.",
-      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaEhGdUlDemx3a2FOcmFEbGowazFGWXlNeGh6UlJXR1N6SUhJdUpVaHJVQmVKdzBFbnQybnNQMUVaRmdvRGFRVTZ6eHZFZnRhU1RaLU5JRFpPRzBpV1lpc05DMUVrRS1PaVBPVnNtNGxrT2RmSHZKTWNpVl9XNXNMcTBaSER2TkFZR2ZlWVlfUV9yaDB5TzQ4SnVFTTNSWXZRRVVvRDFyZXl1OWhZcnZyNVk2RXZoeXl4TVdpSkRRQXdtR2hVa0pwbmlvZ01zM0lVRGpwaUdDbFg3VVNTZjJSME9fTQ?oc=5",
-      "fuente": "FB - Trujillo Alto",
-      "fecha": "2026-11-29 08:29",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Trujillo Alto"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-11-30T23:08:02.951308-04:00",
-      "es_nueva": true
     }
   ]
 }
