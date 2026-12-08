@@ -801,21 +801,21 @@ tr.article-row:hover { background: var(--surface2); }
         <img src="logo-observador.jpg" alt="Observador" class="header-logo">
         <div>
             <h1>🗺️ Observador del Noreste</h1>
-            <div class="sub">Noreste de Puerto Rico — <span id="headerTime">2026-12-08 01:15:14 AM</span></div>
+            <div class="sub">Noreste de Puerto Rico — <span id="headerTime">2026-12-08 07:13:27 AM</span></div>
         </div>
     </div>
     <div class="stats">
-        <div class="stat-box"><div class="num">29</div><div class="label">Noticias</div></div>
-        <div class="stat-box"><div class="num" style="color:#ff4757">0</div><div class="label">Nuevas</div></div>
-        <div class="stat-box"><div class="num">9</div><div class="label">Municipios</div></div>
+        <div class="stat-box"><div class="num">30</div><div class="label">Noticias</div></div>
+        <div class="stat-box"><div class="num" style="color:#ff4757">4</div><div class="label">Nuevas</div></div>
+        <div class="stat-box"><div class="num">10</div><div class="label">Municipios</div></div>
         <div class="stat-box"><div class="num" style="font-size:14px">59/62</div><div class="label">Fuentes OK</div></div>
-        <div class="stat-box"><div class="num" style="font-size:13px;font-weight:normal">2026-12-08 01:15:14 AM</div><div class="label">Última recolección</div></div>
+        <div class="stat-box"><div class="num" style="font-size:13px;font-weight:normal">2026-12-08 07:13:27 AM</div><div class="label">Última recolección</div></div>
     </div>
 </div>
 
 <!-- SEARCH -->
-<div id="freshnessNotice" class="freshness" role="status" aria-live="polite" data-collected-at="2026-12-08T01:15:14.478201-04:00">
-    <strong id="freshnessText">Última recolección exitosa: 2026-12-08 01:15:14 AM (hora de Puerto Rico).</strong>
+<div id="freshnessNotice" class="freshness" role="status" aria-live="polite" data-collected-at="2026-12-08T07:13:27.825353-04:00">
+    <strong id="freshnessText">Última recolección exitosa: 2026-12-08 07:13:27 AM (hora de Puerto Rico).</strong>
     <p>Una recarga de la página no implica una nueva recolección. Aviso desde los 30 minutos; alerta desde los 45.</p>
     
 </div>
@@ -827,13 +827,6 @@ tr.article-row:hover { background: var(--surface2); }
 
 <!-- BREAKING NEWS -->
 
-<div class="section breaking-section">
-    <h2>🚨 Noticias de última hora</h2>
-    
-    <p><a href="https://nelpr.com/2026/12/07/tiroteo-en-el-expreso-deja-un-muerto-y-un-herido/" target="_blank" rel="noopener noreferrer">Tiroteo en el Expreso deja un muerto y un herido</a> — <span class="time-ago" data-date="2026-12-07T22:55:00-04:00">hace 2h</span></p>
-    
-</div>
-
 
 <!-- MUNICIPALITIES -->
 <div class="section">
@@ -842,7 +835,7 @@ tr.article-row:hover { background: var(--surface2); }
         
         <button type="button" class="muni-card " data-municipio="San Juan">
             <span class="muni-name">San Juan</span>
-            <span class="muni-count">6</span>
+            <span class="muni-count">5</span>
         </button>
         
         <button type="button" class="muni-card " data-municipio="Carolina">
@@ -850,14 +843,14 @@ tr.article-row:hover { background: var(--surface2); }
             <span class="muni-count">2</span>
         </button>
         
-        <button type="button" class="muni-card inactive" data-municipio="Trujillo Alto">
+        <button type="button" class="muni-card " data-municipio="Trujillo Alto">
             <span class="muni-name">Trujillo Alto</span>
-            <span class="muni-count">0</span>
+            <span class="muni-count">1</span>
         </button>
         
         <button type="button" class="muni-card " data-municipio="Caguas">
             <span class="muni-name">Caguas</span>
-            <span class="muni-count">6</span>
+            <span class="muni-count">5</span>
         </button>
         
         <button type="button" class="muni-card inactive" data-municipio="Luquillo">
@@ -882,7 +875,7 @@ tr.article-row:hover { background: var(--surface2); }
         
         <button type="button" class="muni-card " data-municipio="Río Grande">
             <span class="muni-name">Río Grande</span>
-            <span class="muni-count">2</span>
+            <span class="muni-count">3</span>
         </button>
         
         <button type="button" class="muni-card " data-municipio="Ceiba">
@@ -897,7 +890,7 @@ tr.article-row:hover { background: var(--surface2); }
         
         <button type="button" class="muni-card " data-municipio="Humacao">
             <span class="muni-name">Humacao</span>
-            <span class="muni-count">6</span>
+            <span class="muni-count">7</span>
         </button>
         
         <button type="button" class="muni-card inactive" data-municipio="Cataño">
@@ -940,6 +933,20 @@ tr.article-row:hover { background: var(--surface2); }
             <thead><tr><th>Municipio</th><th>Titular</th><th>Fuente</th><th>Hace</th></tr></thead>
             <tbody id="articlesBody">
                 
+                <tr class="time-group-header"><td colspan="4">⚡ Última hora</td></tr>
+                
+                <tr class="article-row" data-municipios="Caguas" data-titular="Reabren expreso PR-52 de Cayey a Caguas: identifican a joven asesinado">
+                    <td><span class="muni-tag">Caguas</span></td>
+                    <td class="titular-cell">
+                        <span class="badge-nuevo">NUEVA</span>
+                        
+                        <a href="https://www.elnuevodia.com/noticias/seguridad/notas/un-hombre-asesinado-y-otro-herido-de-bala-en-el-expreso-pr-52-de-cayey-a-caguas/" target="_blank" rel="noopener noreferrer">Reabren expreso PR-52 de Cayey a Caguas: identifican a joven asesinado</a>
+                    </td>
+                    <td>El Nuevo Día</td>
+                    <td class="time-ago" data-date="2026-12-08T06:34:00-04:00">hace 39min</td>
+                </tr>
+                
+                
                 <tr class="time-group-header"><td colspan="4">📅 Ayer</td></tr>
                 
                 <tr class="article-row" data-municipios="Carolina" data-titular="Carolina empata con Ponce en el tope del béisbol invernal y Santurce sigue en picada">
@@ -950,18 +957,7 @@ tr.article-row:hover { background: var(--surface2); }
                         <a href="https://www.elnuevodia.com/deportes/beisbol/notas/carolina-empata-con-ponce-en-el-tope-del-beisbol-invernal-y-santurce-sigue-en-picada/" target="_blank" rel="noopener noreferrer">Carolina empata con Ponce en el tope del béisbol invernal y Santurce sigue en picada</a>
                     </td>
                     <td>El Nuevo Día</td>
-                    <td class="time-ago" data-date="2026-12-07T23:32:00-04:00">hace 1h</td>
-                </tr>
-                
-                <tr class="article-row" data-municipios="Caguas" data-titular="Un hombre asesinado y otro herido de bala en el expreso PR-52 de Cayey a Caguas">
-                    <td><span class="muni-tag">Caguas</span></td>
-                    <td class="titular-cell">
-                        
-                        
-                        <a href="https://www.elnuevodia.com/noticias/seguridad/notas/un-hombre-asesinado-y-otro-herido-de-bala-en-el-expreso-pr-52-de-cayey-a-caguas/" target="_blank" rel="noopener noreferrer">Un hombre asesinado y otro herido de bala en el expreso PR-52 de Cayey a Caguas</a>
-                    </td>
-                    <td>El Nuevo Día</td>
-                    <td class="time-ago" data-date="2026-12-07T23:23:00-04:00">hace 1h</td>
+                    <td class="time-ago" data-date="2026-12-07T23:32:00-04:00">hace 7h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Caguas" data-titular="¿Una sueca en las Criollas de Caguas? La historia de una integrante muy particular">
@@ -972,7 +968,7 @@ tr.article-row:hover { background: var(--surface2); }
                         <a href="https://www.elnuevodia.com/deportes/baloncesto/notas/la-peculiar-historia-de-una-jugadora-sueca-que-se-convirtio-en-una-criolla-mas/" target="_blank" rel="noopener noreferrer">¿Una sueca en las Criollas de Caguas? La historia de una integrante muy particular</a>
                     </td>
                     <td>El Nuevo Día</td>
-                    <td class="time-ago" data-date="2026-12-07T23:10:00-04:00">hace 2h</td>
+                    <td class="time-ago" data-date="2026-12-07T23:10:00-04:00">hace 8h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Caguas" data-titular="Tiroteo en el Expreso deja un muerto y un herido">
@@ -983,7 +979,7 @@ tr.article-row:hover { background: var(--surface2); }
                         <a href="https://nelpr.com/2026/12/07/tiroteo-en-el-expreso-deja-un-muerto-y-un-herido/" target="_blank" rel="noopener noreferrer">Tiroteo en el Expreso deja un muerto y un herido</a>
                     </td>
                     <td>NELPR</td>
-                    <td class="time-ago" data-date="2026-12-07T22:55:00-04:00">hace 2h</td>
+                    <td class="time-ago" data-date="2026-12-07T22:55:00-04:00">hace 8h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="San Juan" data-titular="Se irá la luz en 22 municipios; hasta por 12 horas">
@@ -994,7 +990,7 @@ tr.article-row:hover { background: var(--surface2); }
                         <a href="https://nelpr.com/2026/12/07/se-ira-la-luz-en-22-municipios-hasta-por-12-horas/" target="_blank" rel="noopener noreferrer">Se irá la luz en 22 municipios; hasta por 12 horas</a>
                     </td>
                     <td>NELPR</td>
-                    <td class="time-ago" data-date="2026-12-07T22:19:00-04:00">hace 2h</td>
+                    <td class="time-ago" data-date="2026-12-07T22:19:00-04:00">hace 8h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Humacao" data-titular="Madre denuncia acoso y expresiones racistas contra su hija en una escuela de Humacao">
@@ -1005,7 +1001,7 @@ tr.article-row:hover { background: var(--surface2); }
                         <a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxORTBxX1J4WEJRbnFJLTBxRWlQQzZsYmFzOUJKenFlSWRZdXBTdjRTSEtiZnFvdUtzTk5vQkJvNm9jY3hNWWgwcWg3UHlKZDV5QkNaN1luR2RQU0VRRE9wR2l4c1B0NzhkQVZxRG1fS1o5Zk9VZTZadUFwT0JJR0U2RFI1MG80cWwzZk5PempSQmhMVzZkdTdvRnhpaUVPeHBMa196LWs4TDN6bTlCNWd1bHN6a3RNc3dyMGVvMFpCV3VRREVGWW1paWRvT2F5ay1LWk8xMkVtYnRMd9IB4gFBVV95cUxNOERuemR6cnZ4ZXU1N0xYUjBSYUhtb2gzaVpCbllsdnVVSnNDN2VPQ0pHdmp3ZkppSWZNc1FHUG5idG5ld0thMy1MblU1ZndUUlBHOGpsZkJ3WmVrSFFtWU9DNE9WSC0xenpJN1JaeUFLdW5YR3JmbVlYdm9iVXVqMEpBdjd3aW1KTDhKLW5xTnhfSkgyQW5XZEFudWgyTURhaV9Pa1JvQW5NYV9ESkkxZFJNeEhZN1JXc0h5Y0dmeWhKSHFSTDdOdlZER0tqbE9IWDN2cWJYUkxQTmR2Ylg4a3ZB?oc=5" target="_blank" rel="noopener noreferrer">Madre denuncia acoso y expresiones racistas contra su hija en una escuela de Humacao</a>
                     </td>
                     <td>Humacao</td>
-                    <td class="time-ago" data-date="2026-12-07T22:03:00-04:00">hace 3h</td>
+                    <td class="time-ago" data-date="2026-12-07T22:03:00-04:00">hace 9h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Ceiba" data-titular="Ceiba y Barranquitas con victorias en la COLICEBA">
@@ -1016,7 +1012,7 @@ tr.article-row:hover { background: var(--surface2); }
                         <a href="https://nelpr.com/2026/12/07/ceiba-y-barranquitas-con-victorias-en-la-coliceba/" target="_blank" rel="noopener noreferrer">Ceiba y Barranquitas con victorias en la COLICEBA</a>
                     </td>
                     <td>NELPR</td>
-                    <td class="time-ago" data-date="2026-12-07T21:25:00-04:00">hace 3h</td>
+                    <td class="time-ago" data-date="2026-12-07T21:25:00-04:00">hace 9h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="San Juan" data-titular="LUMA pide revocar sentencia que anuló la extensión de su contrato">
@@ -1027,7 +1023,7 @@ tr.article-row:hover { background: var(--surface2); }
                         <a href="https://nelpr.com/2026/12/07/luma-pide-revocar-sentencia-que-anulo-la-extension-de-su-contrato/" target="_blank" rel="noopener noreferrer">LUMA pide revocar sentencia que anuló la extensión de su contrato</a>
                     </td>
                     <td>NELPR</td>
-                    <td class="time-ago" data-date="2026-12-07T21:22:00-04:00">hace 3h</td>
+                    <td class="time-ago" data-date="2026-12-07T21:22:00-04:00">hace 9h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Canóvanas" data-titular="Asaltante le quita un sobre a mujer y al descubrir que solo contenía almanaques le exige dinero">
@@ -1038,7 +1034,7 @@ tr.article-row:hover { background: var(--surface2); }
                         <a href="https://nelpr.com/2026/12/07/asaltante-le-quita-un-sobre-a-mujer-y-al-descubrir-que-solo-contenia-almanaques-le-exige-dinero/" target="_blank" rel="noopener noreferrer">Asaltante le quita un sobre a mujer y al descubrir que solo contenía almanaques le exige dinero</a>
                     </td>
                     <td>NELPR</td>
-                    <td class="time-ago" data-date="2026-12-07T21:03:00-04:00">hace 4h</td>
+                    <td class="time-ago" data-date="2026-12-07T21:03:00-04:00">hace 10h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Carolina" data-titular="Joven de 21 años enfrenta cargos por violencia doméstica">
@@ -1049,7 +1045,7 @@ tr.article-row:hover { background: var(--surface2); }
                         <a href="https://nelpr.com/2026/12/07/joven-de-21-anos-enfrenta-cargos-por-violencia-domestica/" target="_blank" rel="noopener noreferrer">Joven de 21 años enfrenta cargos por violencia doméstica</a>
                     </td>
                     <td>NELPR</td>
-                    <td class="time-ago" data-date="2026-12-07T20:30:00-04:00">hace 4h</td>
+                    <td class="time-ago" data-date="2026-12-07T20:30:00-04:00">hace 10h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Río Grande" data-titular="📍 ¡OPEN HOUSE en Río Grande! 🏡
@@ -1132,7 +1128,7 @@ Lic. G-26883
 #FEMBiMortgage #OpenHouse #RíoGra</a>
                     </td>
                     <td>FB - Río Grande</td>
-                    <td class="time-ago" data-date="2026-12-07T17:04:00-04:00">hace 8h</td>
+                    <td class="time-ago" data-date="2026-12-07T17:04:00-04:00">hace 14h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Río Grande" data-titular="Hasta 12 horas sin luz: LUMA anuncia trabajos en subestación de Río Grande">
@@ -1143,7 +1139,7 @@ Lic. G-26883
                         <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVh0eXFueUNHT2c0UGZ4YklObmM0WHpONXgtNGE0YkhIa2ZOd1FXTERZWml4aWJtU0hIMTJiX0xBcmd2azlLUHVMbTEtM2hPRVZYQ250NmNhY1oyc2IwQkZFaDZxOFVKeUVSS2ZCaHR4TDIwOHBLcGlYTG82ZzBzNnAwZ2FsWHNzcnZwYUVfT2hfNWxDZnFxN3gwc1E0dGxXUjMtUlJwTDZ2UE81Snd0RkppcG54QQ?oc=5" target="_blank" rel="noopener noreferrer">Hasta 12 horas sin luz: LUMA anuncia trabajos en subestación de Río Grande</a>
                     </td>
                     <td>Río Grande</td>
-                    <td class="time-ago" data-date="2026-12-07T16:37:00-04:00">hace 8h</td>
+                    <td class="time-ago" data-date="2026-12-07T16:37:00-04:00">hace 14h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Caguas" data-titular="Alianza entre el Municipio de Caguas y La Maraña recuperará escuela en desuso">
@@ -1154,7 +1150,7 @@ Lic. G-26883
                         <a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYzNqMGd3MEFBSUdLTVYzd1JMMGJCVnowem1MTW1JSnpUS0k2SkY1NWFoS09UMXFFWjQ1NmlRZ0JpYllYeU0zOEFVZlpMYjVaVTVQX3RVam9acnFpQjFwYWJHcFBmR0lRSWpBNi14a29KRk9HcnF3Tl9hUXNnTTh3X0dLelV0cDBEek50eVoxanBpMm9UMjVIeGNaRERBVy1MODZCelQ3QjNSVFlYbjNjS2lLamdtNVJ1YVZ5N3ZjOHZYWVBIeVNHeUVrTVhfQ3RqWVNpWXFLcURnTFhHMkZDM21KMVZ0cEZEcUppYWxpSUx5akVFNVE?oc=5" target="_blank" rel="noopener noreferrer">Alianza entre el Municipio de Caguas y La Maraña recuperará escuela en desuso</a>
                     </td>
                     <td>WAPA TV</td>
-                    <td class="time-ago" data-date="2026-12-07T16:37:00-04:00">hace 8h</td>
+                    <td class="time-ago" data-date="2026-12-07T16:37:00-04:00">hace 14h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Caguas" data-titular="Caguas y La Maraña transformarán junto a la comunidad terrenos de antigua escuela">
@@ -1165,7 +1161,7 @@ Lic. G-26883
                         <a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUUVlOXBVdnZHbjZTRGZqUVlaYlBiZDJ1UXBYX0toSUY5dTFTUTEwcHdyNGVBNFYtRTVmZTJuOFIyWl92blNlUzU5RjBER21hQzJMUFU5RUVfTExkeW5HRlpjblY5Mi0tRHl3MnNWMU13OVFpZU9DRWw3aG1Zd3VJdTI3d1ltcEVrdXhSRGlzclVZWkFjekhBd3h2VXVENnBfWkZ0Wkk1b25QWldNUHpob2xqc3kyTy04TXpJWHlHSFluMGZkY084ZjB5OGh2cEhKdUxpWTJYQXJpcDBrUmNtc2Nzd2NzZmIxR2lsS1ZyLU5ZMkVwRF9v?oc=5" target="_blank" rel="noopener noreferrer">Caguas y La Maraña transformarán junto a la comunidad terrenos de antigua escuela</a>
                     </td>
                     <td>WAPA TV</td>
-                    <td class="time-ago" data-date="2026-12-07T16:15:00-04:00">hace 9h</td>
+                    <td class="time-ago" data-date="2026-12-07T16:15:00-04:00">hace 14h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Fajardo" data-titular="Victoria Ciudadana evaluará su futuro electoral y la posibilidad de una nueva alianza">
@@ -1176,7 +1172,7 @@ Lic. G-26883
                         <a href="https://waloradio.com/2026/12/07/victoria-ciudadana-evaluara-su-futuro-electoral-y-la-posibilidad-de-una-nueva-alianza/" target="_blank" rel="noopener noreferrer">Victoria Ciudadana evaluará su futuro electoral y la posibilidad de una nueva alianza</a>
                     </td>
                     <td>Walo Radio</td>
-                    <td class="time-ago" data-date="2026-12-07T16:12:00-04:00">hace 9h</td>
+                    <td class="time-ago" data-date="2026-12-07T16:12:00-04:00">hace 15h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Humacao" data-titular="Asesor legal de Legislatura de Humacao advierte que ya está prohibido el consumo de alcohol en estacionamientos de gasolineras">
@@ -1187,7 +1183,7 @@ Lic. G-26883
                         <a href="https://waloradio.com/2026/12/07/asesor-legal-de-legislatura-de-humacao-advierte-que-ya-esta-prohibido-el-consumo-de-alcoho/" target="_blank" rel="noopener noreferrer">Asesor legal de Legislatura de Humacao advierte que ya está prohibido el consumo de alcohol en estacionamientos de gasolineras</a>
                     </td>
                     <td>Walo Radio</td>
-                    <td class="time-ago" data-date="2026-12-07T16:02:00-04:00">hace 9h</td>
+                    <td class="time-ago" data-date="2026-12-07T16:02:00-04:00">hace 15h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Humacao" data-titular="Comisionado de la Policía Municipal de Humacao defiende multas de hasta $5,000 por consumo de alcohol en gasolineras">
@@ -1198,7 +1194,18 @@ Lic. G-26883
                         <a href="https://waloradio.com/2026/12/07/comisionado-de-la-policia-municipal-de-humacao-defiende-multas-de-hasta-5-000-por-consumo/" target="_blank" rel="noopener noreferrer">Comisionado de la Policía Municipal de Humacao defiende multas de hasta $5,000 por consumo de alcohol en gasolineras</a>
                     </td>
                     <td>Walo Radio</td>
-                    <td class="time-ago" data-date="2026-12-07T15:38:00-04:00">hace 9h</td>
+                    <td class="time-ago" data-date="2026-12-07T15:38:00-04:00">hace 15h</td>
+                </tr>
+                
+                <tr class="article-row" data-municipios="Río Grande" data-titular="Tiempo en Bartolo, Río Grande por horas">
+                    <td><span class="muni-tag">Río Grande</span></td>
+                    <td class="titular-cell">
+                        
+                        
+                        <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0VDNVT3QtbGJHY3hINGJfVWtGRFdYWnRIbm5YV1lzU010RzdjU3ZIUmlYblhYTkcxSEJ1VmtXZHJyejlSbEh1c2VSZ1NqaEhjc3h2THBhcnZQUEJ2Z3p3Wktn?oc=5" target="_blank" rel="noopener noreferrer">Tiempo en Bartolo, Río Grande por horas</a>
+                    </td>
+                    <td>Río Grande</td>
+                    <td class="time-ago" data-date="2026-12-07T15:26:00-04:00">hace 15h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Naguabo" data-titular="Naguabo celebra doble triunfo de Maritza Pérez en certamen navideño de ASSMCA">
@@ -1209,7 +1216,7 @@ Lic. G-26883
                         <a href="https://waloradio.com/2026/12/07/naguabo-celebra-doble-triunfo-de-maritza-perez-en-certamen-navideno-de-assmca/" target="_blank" rel="noopener noreferrer">Naguabo celebra doble triunfo de Maritza Pérez en certamen navideño de ASSMCA</a>
                     </td>
                     <td>Walo Radio</td>
-                    <td class="time-ago" data-date="2026-12-07T14:02:00-04:00">hace 11h</td>
+                    <td class="time-ago" data-date="2026-12-07T14:02:00-04:00">hace 17h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Humacao" data-titular="Educación activa protocolos tras denuncia de presunto racismo y acoso escolar en Humacao">
@@ -1220,7 +1227,7 @@ Lic. G-26883
                         <a href="https://waloradio.com/2026/12/07/educacion-activa-protocolos-tras-denuncia-de-presunto-racismo-y-acoso-escolar-en-humacao/" target="_blank" rel="noopener noreferrer">Educación activa protocolos tras denuncia de presunto racismo y acoso escolar en Humacao</a>
                     </td>
                     <td>Walo Radio</td>
-                    <td class="time-ago" data-date="2026-12-07T13:32:00-04:00">hace 11h</td>
+                    <td class="time-ago" data-date="2026-12-07T13:32:00-04:00">hace 17h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="San Juan" data-titular="Potencial cierre de dos tiendas en The Mall of San Juan">
@@ -1231,7 +1238,7 @@ Lic. G-26883
                         <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOXdVQks5TVBRU0tFdTZCbFd1clVjNG4wSEduZmdUYkRKRVU3NWJkeFVsaUtKdFNPcGUtYWwtNzdzR0xRRVFlSktLWTF4NjR5MUxfSTdOQlg1N0l6REZ0d0szWXZDb0JQVVRMekRfOWNpTXNPYjlKREtZR1l1Q1VLWFFKbTlyWkdCX2tvMVh0c2hENGJ2UkctazVnRFJOc3lJaXo0Z0tmSTVERENEdHdabWZCNnRjTGxp?oc=5" target="_blank" rel="noopener noreferrer">Potencial cierre de dos tiendas en The Mall of San Juan</a>
                     </td>
                     <td>El Nuevo Día (GN)</td>
-                    <td class="time-ago" data-date="2026-12-07T12:30:00-04:00">hace 12h</td>
+                    <td class="time-ago" data-date="2026-12-07T12:30:00-04:00">hace 18h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="San Juan" data-titular="Arrestan a hombre que conducía vehículo hurtado en Plaza Las Américas">
@@ -1242,7 +1249,7 @@ Lic. G-26883
                         <a href="https://nelpr.com/2026/12/07/arrestan-a-hombre-que-conducia-vehiculo-hurtado-en-plaza-las-americas/" target="_blank" rel="noopener noreferrer">Arrestan a hombre que conducía vehículo hurtado en Plaza Las Américas</a>
                     </td>
                     <td>NELPR</td>
-                    <td class="time-ago" data-date="2026-12-07T12:04:00-04:00">hace 13h</td>
+                    <td class="time-ago" data-date="2026-12-07T12:04:00-04:00">hace 19h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Humacao" data-titular="Madre denuncia presunto acoso escolar y racismo contra su hija en Humacao">
@@ -1253,7 +1260,18 @@ Lic. G-26883
                         <a href="https://waloradio.com/2026/12/07/madre-denuncia-presunto-acoso-escolar-y-racismo-contra-su-hija-en-humacao/" target="_blank" rel="noopener noreferrer">Madre denuncia presunto acoso escolar y racismo contra su hija en Humacao</a>
                     </td>
                     <td>Walo Radio</td>
-                    <td class="time-ago" data-date="2026-12-07T12:02:00-04:00">hace 13h</td>
+                    <td class="time-ago" data-date="2026-12-07T12:02:00-04:00">hace 19h</td>
+                </tr>
+                
+                <tr class="article-row" data-municipios="Trujillo Alto" data-titular="Municipio De Trujillo Alto">
+                    <td><span class="muni-tag">Trujillo Alto</span></td>
+                    <td class="titular-cell">
+                        <span class="badge-nuevo">NUEVA</span>
+                        
+                        <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBGakYzRUxDXzNzSmhUaFBLaW9LN2Z2VmpndUdwQ2hYcU85V3l5YWxIRmx1blpaaHVJNk12OHJiZ0Zoaks5M0pWOUdqT09OMlo1WWhaMTl5cWR6bi0tNFNyZXBJbURSaTF3RUMzZGRFQkQtd29PY2pibDN4NENUUQ?oc=5" target="_blank" rel="noopener noreferrer">Municipio De Trujillo Alto</a>
+                    </td>
+                    <td>FB - Trujillo Alto</td>
+                    <td class="time-ago" data-date="2026-12-07T11:56:00-04:00">hace 19h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Naguabo" data-titular="Bombazo de Gratitud reúne a exponentes de la bomba puertorriqueña en Naguabo">
@@ -1264,7 +1282,18 @@ Lic. G-26883
                         <a href="https://waloradio.com/2026/12/07/bombazo-de-gratitud-reune-a-exponentes-de-la-bomba-puertorriquena-en-naguabo/" target="_blank" rel="noopener noreferrer">Bombazo de Gratitud reúne a exponentes de la bomba puertorriqueña en Naguabo</a>
                     </td>
                     <td>Walo Radio</td>
-                    <td class="time-ago" data-date="2026-12-07T10:40:00-04:00">hace 14h</td>
+                    <td class="time-ago" data-date="2026-12-07T10:40:00-04:00">hace 20h</td>
+                </tr>
+                
+                <tr class="article-row" data-municipios="Humacao" data-titular="&#34;Estaba sumamente extenuado&#34;: Manny Manuel pide disculpas tras presentación en Humacao">
+                    <td><span class="muni-tag">Humacao</span></td>
+                    <td class="titular-cell">
+                        <span class="badge-nuevo">NUEVA</span>
+                        
+                        <a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRlNlNlBGdEwxLVJUeVdvb0ZkS1ptejJuT1lFX1F4SWx0cWtKdmpKQ2F0MmlNcFVJZG5XSFFvT1VLaUFNUFNuSG44VXZZY05rODRJMHZIbk15QkJ5TE1LOTFGWkpyWjBpaVJZOVc2NmpiWlRiVUVudXJicmpTcHlUOEs3dTJxLUdDd1hVY24wWWplaDl6RVNFOFJTT2xWZTNJTHE3bjE2bGR2c212eVoydmF6RDYyUjYwcWxZLWJQbWY0YjE4MnN3RnRPelFodkJBLWRfaF9GOEFkS29NSFBEWGlTN1Zkb19pTEJFT2RsS28wX2VsdFU0cVVwSXjSAYICQVVfeXFMT1FhNU13bFVXWVJWLWR1ZWN3anF6SUJ4UzJwNUdYeDFlNnlBUkJGMG0wcnZmNHd1Z0VWYnNmdUlVamZJbXVBdHJ3SXc0bjB1RFpwWHBjazlBaFBFMjY0WEVHRzhEZ05uZm9zQUs2QzdzdUFVTlluTzZGVTNfUkRCZnkwRDQ1ZWI0dXdmeGZBR0diNkp4T2FuaGtNbFBqRWlFMVBQa1pLQndWdDJHRVRIQTE2SDF1Yjh6R2p4UTN0SFBNT243RkxwRmI1WTdWRGxwT3FOMV85TURjZEZhd2Y1YW1Samd3d085UmhiUkxfc1FxOTJ5Wk9Xc3l4YVhYV1hDYm93?oc=5" target="_blank" rel="noopener noreferrer">&#34;Estaba sumamente extenuado&#34;: Manny Manuel pide disculpas tras presentación en Humacao</a>
+                    </td>
+                    <td>El Vocero (GN)</td>
+                    <td class="time-ago" data-date="2026-12-07T10:23:00-04:00">hace 20h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Humacao" data-titular="Manny Manuel pide disculpas tras lo ocurrido en las fiestas patronales de Humacao">
@@ -1275,7 +1304,7 @@ Lic. G-26883
                         <a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZ1lyNHBCWVRtMFB3WGFXbGVud1p5Vm1TeVJXbmxSM2F6SllzZjNQSEdyeEFEYXBMbUxwMVZKcEstcjgxUEZUY0Ixb1pRR0VZODJtUEhHZm10OGxVZGdNdm9qT0JvZHBCRlk2MzZQVjE2bVRBOWNfUDdCdkJQVjNNa1ZRNTBHUGhISXhfbjhVbFUyQUo0ZDZXUXhUb0RpZ1BtMFItaXRwRldsdXF6M1U2dTR4WTBpektTalU5WE94Ykc0RnY2NzN2SnE0ZzVVbG5LMlVFVGo1RmlQVWhkbnNtc0FhMA?oc=5" target="_blank" rel="noopener noreferrer">Manny Manuel pide disculpas tras lo ocurrido en las fiestas patronales de Humacao</a>
                     </td>
                     <td>El Nuevo Día (GN)</td>
-                    <td class="time-ago" data-date="2026-12-07T10:18:00-04:00">hace 14h</td>
+                    <td class="time-ago" data-date="2026-12-07T10:18:00-04:00">hace 20h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="Fajardo" data-titular="Municipio Autónomo de Fajardo. . El Municipio de Fajardo Te Informa
@@ -1288,7 +1317,7 @@ Lunes 7 de Diciembre 2026">
 Lunes 7 de Diciembre 2026</a>
                     </td>
                     <td>FB - Fajardo</td>
-                    <td class="time-ago" data-date="2026-12-07T09:01:00-04:00">hace 16h</td>
+                    <td class="time-ago" data-date="2026-12-07T09:01:00-04:00">hace 22h</td>
                 </tr>
                 
                 <tr class="article-row" data-municipios="San Juan" data-titular="¡A mover las maraquitas! Jackie Rodríguez regresa con fiesta navideña en el Viejo San Juan">
@@ -1299,64 +1328,30 @@ Lunes 7 de Diciembre 2026</a>
                         <a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeUZlcUtQU3BaVDA3dmYtbm1XVFFRcEZVLXFMYUpCUWFDMWNhaEZKX1FyOEoxS2RjcUtUOFlrWmRIMXd3YV94a3kwNU5BODFjMkt6dEM1akdnOUh6ZklvMWp1eXBRWjIzbG5FT0dTVlB2WmU2cDNHeEUtVHVHclZSNHYyTDJ5UklMZFVNU05EWVhkcm1MajZBZEhVNDl2cU96N1FSMmd0TGtBM3FLNURJbFE5eUx5T3FCVE1ITHhtY3dKSEZ4U3ZhelFDX3l3N3gwSmYxVXczenl2UTRxSHBRMEQyS0FoZUNZcEZXRw?oc=5" target="_blank" rel="noopener noreferrer">¡A mover las maraquitas! Jackie Rodríguez regresa con fiesta navideña en el Viejo San Juan</a>
                     </td>
                     <td>Primera Hora</td>
-                    <td class="time-ago" data-date="2026-12-07T08:23:00-04:00">hace 16h</td>
+                    <td class="time-ago" data-date="2026-12-07T08:23:00-04:00">hace 22h</td>
                 </tr>
                 
-                <tr class="article-row" data-municipios="Canóvanas" data-titular="En Brisas de Canóvanas acercamos los servicios municipales a nuestra comunidad. Durante el Directo Contigo, escuchamos a los vecinos, aclaramos sus dudas y les orientamos sobre cómo acceder a los servicios del Municipio.
+                <tr class="article-row" data-municipios="Canóvanas" data-titular="Canóvanas volvió a ser punto de encuentro para grandes celebraciones con el Clásico del Caribe en el Hipódromo Camarero. 🏇🎉
 
-Gracias a quienes se acercaron al centro comunal y al equipo que hizo posible la jornada. Seguimos llegando a nuestros barrios para que encontrar orientación y saber cuál es el próximo paso sea más fácil.
+Eventos como este demuestran la capacidad de nuestro municipio para recibir a miles de visitantes y ofrecer espacios para el disfrute de toda la familia. También impulsan la economía local al generar movimiento para los comercios, restaurantes, hospederías y otros negocios de la zona.
 
-#CanóvanasEsMás">
+Gracias a quienes nos visitaron y fueron parte de esta gran celebración. ¡En Canóvanas seguimos promoviendo experiencias que nos unen y fortalecen nuestro desarrollo!
+
+#CanóvanasEsMás #ClásicoDelCaribe">
                     <td><span class="muni-tag">Canóvanas</span></td>
                     <td class="titular-cell">
+                        <span class="badge-nuevo">NUEVA</span>
                         
-                        
-                        <a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeFZ3a0tvSWpQaXYzR0tQQ25fRjJxa3hfOGZzbUlkUmYtVWRKUFY3RjV4SVdXX1NPWnBrUXlVVGdyXzNhb01nTG4ybHBFVzY0U2J5UkdQdEljcjhkb092QlRNMzg0QXV1Q1d3TjZKMnRTdUhfaWdLOFpic1NTZExJTGxSbmpMY05XZ2ZzWC15cVJhOTFvYjlIZnZkWEIwaHEyZFVvaXIxbFJxOVhuZ2owSHlHejJZZ2ZhelJVRENyZHJ6Q2pKZ0VnNDhBQjZObzdORXFqa3ZoQndIWmhfejNLTlhGT3ZPa3pKZ3c?oc=5" target="_blank" rel="noopener noreferrer">En Brisas de Canóvanas acercamos los servicios municipales a nuestra comunidad. Durante el Directo Contigo, escuchamos a los vecinos, aclaramos sus dudas y les orientamos sobre cómo acceder a los servicios del Municipio.
+                        <a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxORkNCNDNia2hlUk1Nay12S3BFWVpndjl0ZDBHYUNQZ0owUlFFaEpxQ0o3TXZTWVJzcFMxcEc5WkJTWW9uWTBsM3Vfck9YRHZERm0tVGxWNzViV1ZwbGFSck9yY01BRkp1c0MwZjd3WDlVY2hhUlgwb2Y1dlc4OWlIWmhlMUxCaEFQd2UwWjdSUkM3T1pwdFE1OHZvSlJvWi11RUp0LWVDQWEwR0JXQl9lOWhpWnhYclJlNjlKcmJwN1B2WTlGZGVQaDVSdm5DNVQ4S1ZwMFVpVm5QX05PMjIyMlUzcmtxTzRyZ2UyS1JjYzdfbVFpMGY0?oc=5" target="_blank" rel="noopener noreferrer">Canóvanas volvió a ser punto de encuentro para grandes celebraciones con el Clásico del Caribe en el Hipódromo Camarero. 🏇🎉
 
-Gracias a quienes se acercaron al centro comunal y al equipo que hizo posible la jornada. Seguimos llegando a nuestros barrios para que encontrar orientación y saber cuál es el próximo paso sea más fácil.
+Eventos como este demuestran la capacidad de nuestro municipio para recibir a miles de visitantes y ofrecer espacios para el disfrute de toda la familia. También impulsan la economía local al generar movimiento para los comercios, restaurantes, hospederías y otros negocios de la zona.
 
-#CanóvanasEsMás</a>
+Gracias a quienes nos visitaron y fueron parte de esta gran celebración. ¡En Canóvanas seguimos promoviendo experiencias que nos unen y fortalecen nuestro desarrollo!
+
+#CanóvanasEsMás #ClásicoDelCaribe</a>
                     </td>
                     <td>FB - Canóvanas</td>
-                    <td class="time-ago" data-date="2026-12-07T07:17:00-04:00">hace 17h</td>
-                </tr>
-                
-                <tr class="article-row" data-municipios="Caguas" data-titular="Agentes de la Policía de Puerto Rico, investigan una muerte sin causa determinada reportada a eso de las 8:35 de la noche de ayer, en el kilómetro 10 de la carretera PR-181, ubicada en el barrio Espino, en San Lorenzo.
-
-Según la información preliminar, una llamada al Sistema de Emergencias 9-1-1 alertó a la Policía sobre una persona tirada en el pavimento y al llegar los uniformados al lugar, localizaron adyacente a un vehículo Toyota Echo del año 2001, el cuerpo de un hombre el presentaba herida de bala y una pistola marca Glock.
-
-Las circunstancias de su muerte aún se encuentran bajo investigación.
-
-Agentes adscritos a la División de Homicidios del Cuerpo de Investigaciones Criminales (CIC) de Caguas, en unión a la fiscal Josenid Orozco y personal del Instituto de Ciencias Forenses, se encuentran a cargo de la pesquisa.
-
-Más adelante se ampliará esta información.">
-                    <td><span class="muni-tag">Caguas</span></td>
-                    <td class="titular-cell">
-                        
-                        
-                        <a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxONUotTTVFQVVpVWktMHVTUzZ2RllfaUZaeGZ1eGtscEVzRWkzOVhGNkg3aTZGamZUYm9VSXVyYXhkVmstdFQtSURTbXdBTDZSa0VwUE5tdXpraGUxOV9WUnpPY2dhcEpWTmoyM0hPeDBrSXRGbi14MFliM1FDLXV1NVcwaDVBT3lNUXVfWjBkcHAwZ0p5bGZRcGlZX1VkTTNpanRLMzdJR0pUUnVJZVpkVlVfM2xiZ2l0ekxKT0RrM3d5cGpuQUljWDB2LV9BY1hyZVlZVXNReS1ZZ0RDNXh0bHZocnE?oc=5" target="_blank" rel="noopener noreferrer">Agentes de la Policía de Puerto Rico, investigan una muerte sin causa determinada reportada a eso de las 8:35 de la noche de ayer, en el kilómetro 10 de la carretera PR-181, ubicada en el barrio Espino, en San Lorenzo.
-
-Según la información preliminar, una llamada al Sistema de Emergencias 9-1-1 alertó a la Policía sobre una persona tirada en el pavimento y al llegar los uniformados al lugar, localizaron adyacente a un vehículo Toyota Echo del año 2001, el cuerpo de un hombre el presentaba herida de bala y una pistola marca Glock.
-
-Las circunstancias de su muerte aún se encuentran bajo investigación.
-
-Agentes adscritos a la División de Homicidios del Cuerpo de Investigaciones Criminales (CIC) de Caguas, en unión a la fiscal Josenid Orozco y personal del Instituto de Ciencias Forenses, se encuentran a cargo de la pesquisa.
-
-Más adelante se ampliará esta información.</a>
-                    </td>
-                    <td>En Contacto 787</td>
-                    <td class="time-ago" data-date="2026-12-07T06:48:00-04:00">hace 18h</td>
-                </tr>
-                
-                <tr class="article-row" data-municipios="San Juan" data-titular="Hombre resulta herido de bala en colmado de San Juan">
-                    <td><span class="muni-tag">San Juan</span></td>
-                    <td class="titular-cell">
-                        
-                        
-                        <a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT09SM2NoMXNUWnBDclY3SGJEamNaN3p4b2xWaXpad0dnR0l2ZmdaV3FPME1UUldqUFNjV216YjhYZE5nRGp2QmlWeXJHc0RweG81S21pQS10d0tYdFJzMG1Vd19ZOEdETGppQjBUR2tRY0FxUEhlVUxLT3N1RmZuMlpvdENEVmFWMWhUd0ZVWlRmNkxyTWxUTnhjTTJwR2FOcmxvejk5MW11NW5XVnF3MXVyZFA4dUIwZ3h6WHVORS13dEdEQTVYbmV4dk5lYjUza29lcm1B0gHbAUFVX3lxTE1TTXlZakQ5RVhFcXNUSnFCMjdVOWNhRWJCclR1MjJORTMxb3hLVExJSEtkY21pVmhQZldZSFdJRlR5Rm1MdERvcnBQWWZtVUNRS3hLMXpOM0pBQXpUS1hlcXEwOUdvZUw4SjRHazgxM29YbFh0TmpjU3owUUFGNTM0LXdZak5UOGIyMDR2ODFoaHNmdFo3ZngwOUg1MW5wTkF6UnF6cF9hTFlBTTJzNEhxX28yRnUzUkhlVGVxSS1JeVpzVlpMalNzXzY3MmZjNVJjd2IxeWtpcW9wdw?oc=5" target="_blank" rel="noopener noreferrer">Hombre resulta herido de bala en colmado de San Juan</a>
-                    </td>
-                    <td>El Vocero (GN)</td>
-                    <td class="time-ago" data-date="2026-12-07T03:20:00-04:00">hace 21h</td>
+                    <td class="time-ago" data-date="2026-12-07T08:22:00-04:00">hace 22h</td>
                 </tr>
                 
                 
@@ -1506,7 +1501,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 El Nuevo Día</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 3</p>
                 
             </div>
@@ -1514,7 +1509,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 NotiCel</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1522,7 +1517,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Radio Isla</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1530,7 +1525,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Es Noticia</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1538,7 +1533,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Telemundo PR</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1546,7 +1541,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Walo Radio</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 7</p>
                 
             </div>
@@ -1570,7 +1565,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 NELPR</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 7</p>
                 
             </div>
@@ -1578,7 +1573,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 San Juan</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1586,7 +1581,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Carolina</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1594,7 +1589,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Caguas</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1602,7 +1597,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Fajardo</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1610,7 +1605,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Humacao</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 1</p>
                 
             </div>
@@ -1618,7 +1613,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Trujillo Alto</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1626,7 +1621,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Canóvanas</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1634,7 +1629,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Loíza</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1642,15 +1637,15 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Río Grande</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
-                <p>Noticias recientes en esta consulta: 1</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
+                <p>Noticias recientes en esta consulta: 2</p>
                 
             </div>
         
             <div class="health-card">
                 <strong>🟢 Luquillo</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1658,7 +1653,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Ceiba</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1666,7 +1661,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Naguabo</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1674,7 +1669,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Cataño</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1682,7 +1677,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Vieques</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1690,7 +1685,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Culebra</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1698,7 +1693,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - San Juan</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1706,7 +1701,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - Carolina</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1714,15 +1709,15 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - Trujillo Alto</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
-                <p>Noticias recientes en esta consulta: 0</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
+                <p>Noticias recientes en esta consulta: 1</p>
                 
             </div>
         
             <div class="health-card">
                 <strong>🟢 FB - Canóvanas</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 1</p>
                 
             </div>
@@ -1730,7 +1725,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - Loíza</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1738,7 +1733,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - Río Grande</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 1</p>
                 
             </div>
@@ -1746,7 +1741,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - Luquillo</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1754,7 +1749,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - Fajardo</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 1</p>
                 
             </div>
@@ -1762,7 +1757,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - Ceiba</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1770,7 +1765,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - Naguabo</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1778,7 +1773,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - Humacao</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1786,7 +1781,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - Caguas</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1794,7 +1789,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - Cataño</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1802,7 +1797,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - Vieques</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1810,7 +1805,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 FB - Culebra</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1818,7 +1813,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Gobierno PR</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1826,7 +1821,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Senado PR</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1834,7 +1829,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Cámara PR</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1842,7 +1837,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Junta Gobierno</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1850,7 +1845,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 William Miranda</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1858,7 +1853,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Limarys Román</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1866,7 +1861,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Primera Hora</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 1</p>
                 
             </div>
@@ -1874,15 +1869,15 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 El Nuevo Día (GN)</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
-                <p>Noticias recientes en esta consulta: 4</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
+                <p>Noticias recientes en esta consulta: 3</p>
                 
             </div>
         
             <div class="health-card">
                 <strong>🟢 El Vocero (GN)</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 1</p>
                 
             </div>
@@ -1890,7 +1885,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 WAPA TV</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 2</p>
                 
             </div>
@@ -1898,7 +1893,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🔴 NotiUno</strong>
                 <p>Estado: ❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests</p>
-                <p>Última respuesta exitosa: 2026-12-06 01:17:32 PM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-06 12:32:50 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: Sin dato</p>
                 
             </div>
@@ -1906,7 +1901,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 WKAQ 580</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1914,7 +1909,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 TeleOnce</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1922,7 +1917,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Xposed Magazine</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1930,7 +1925,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 NotiCentro WAPA</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1938,7 +1933,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Telenoticias</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1946,7 +1941,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Telemundo FB</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1954,7 +1949,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Las Noticias T11</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1962,7 +1957,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Moluscotv</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1970,7 +1965,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Jay Fonseca</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1978,7 +1973,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Última Hora PR</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1986,7 +1981,7 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 Noticias En Línea</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
                 <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
@@ -1994,8 +1989,8 @@ Más adelante se ampliará esta información.</a>
             <div class="health-card">
                 <strong>🟢 En Contacto 787</strong>
                 <p>Estado: ✅ OK</p>
-                <p>Última respuesta exitosa: 2026-12-08 01:15:14 AM (PR)</p>
-                <p>Noticias recientes en esta consulta: 1</p>
+                <p>Última respuesta exitosa: 2026-12-08 07:13:27 AM (PR)</p>
+                <p>Noticias recientes en esta consulta: 0</p>
                 
             </div>
         
@@ -2004,7 +1999,7 @@ Más adelante se ampliará esta información.</a>
 </div>
 
 <div class="footer">
-    Observador del Noreste — 2026-12-08 01:15:14 AM (hora de Puerto Rico)<br>
+    Observador del Noreste — 2026-12-08 07:13:27 AM (hora de Puerto Rico)<br>
     La vista se recarga cada 15 min; la fecha indica la última recolección.
 </div>
 
