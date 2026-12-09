@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T11:28:34.544721-04:00",
+  "generated_at": "2026-12-09T12:01:57.477718-04:00",
   "interval_minutes": 5,
   "source_status": {
     "El Nuevo Día": "✅ OK",
     "NotiCel": "✅ OK",
     "Radio Isla": "✅ OK",
-    "Es Noticia": "❌ rate-limited/error: curl error: exit 28",
+    "Es Noticia": "✅ OK",
     "Telemundo PR": "✅ OK",
     "Walo Radio": "✅ OK",
-    "El Oriental": "❌ rate-limited/error: timeout/error: <urlopen error timed out>",
+    "El Oriental": "❌ rate-limited/error: XML RSS/Atom malformado",
     "PR es La Isa": "❌ rate-limited/error: XML RSS/Atom malformado",
     "NELPR": "✅ OK",
     "San Juan": "✅ OK",
     "Carolina": "✅ OK",
-    "Caguas": "✅ OK",
+    "Caguas": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "Fajardo": "✅ OK",
     "Humacao": "✅ OK",
     "Trujillo Alto": "✅ OK",
     "Canóvanas": "✅ OK",
     "Loíza": "✅ OK",
     "Río Grande": "✅ OK",
-    "Luquillo": "✅ OK",
+    "Luquillo": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "Ceiba": "✅ OK",
-    "Naguabo": "✅ OK",
+    "Naguabo": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "Cataño": "✅ OK",
     "Vieques": "✅ OK",
-    "Culebra": "✅ OK",
-    "FB - San Juan": "✅ OK",
+    "Culebra": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "FB - San Juan": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "FB - Carolina": "✅ OK",
     "FB - Trujillo Alto": "✅ OK",
     "FB - Canóvanas": "✅ OK",
@@ -58,15 +58,31 @@
     "Xposed Magazine": "✅ OK",
     "NotiCentro WAPA": "✅ OK",
     "Telenoticias": "✅ OK",
-    "Telemundo FB": "✅ OK",
+    "Telemundo FB": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "Las Noticias T11": "✅ OK",
     "Moluscotv": "✅ OK",
     "Jay Fonseca": "✅ OK",
     "Última Hora PR": "✅ OK",
-    "Noticias En Línea": "✅ OK",
+    "Noticias En Línea": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "En Contacto 787": "✅ OK"
   },
   "articles": [
+    {
+      "titular": "Madre exige investigación a fondo ante denuncias de racismo y acoso escolar en plantel de Humacao",
+      "enlace": "https://waloradio.com/2026/12/09/madre-exige-investigacion-a-fondo-ante-denuncias-de-racismo-y-acoso-escolar-en-plantel-de/",
+      "fuente": "Walo Radio",
+      "fecha": "2026-12-09 12:00",
+      "municipios": [
+        "Humacao"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Walo Radio"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
+      "es_nueva": true
+    },
     {
       "titular": "Humacao reconoce a líderes comunitarios de sus 13 barrios durante las Fiestas de Pueblo 2026",
       "enlace": "https://waloradio.com/2026/12/09/humacao-reconoce-a-lideres-comunitarios-de-sus-13-barrios-durante-las-fiestas-de-pueblo-20/",
@@ -80,8 +96,40 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": true
+    },
+    {
+      "titular": "Segunda tanda en Caguas. 🚗",
+      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ3JaSDFadU9lQjBmbW5fZno0Y3NKY3A4dXpiVWVZUVhMc0tnT0FaM194aU9RUFBZcTZ0TU9GY3oxRHBrT282MU5nbVh4bUZUMzZKZFUyZk5PcHdoVG5XMFB4OW9iZW5iVlVqSVZReFFIOG1Sci1TSHFlZzZ5cnU4cERLM0dSajJTc3JmdA?oc=5",
+      "fuente": "FB - Caguas",
+      "fecha": "2026-12-09 11:22",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Caguas"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Policía no descarta rencilla o narcotráfico como móvil de masacre en Canóvanas",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWWV5bHRLZ3V6LUE5M3JCNk9DTDRsUzlJM1hOQ3Z3NnlSb1k2aEhjYmQtaERvdFJQQzYzYTdhaVJXNlZOcklZSzRtYjhNenB2ZUFCUjVMc1Y0Ui04VjR6ckhYVUlMX0RfeVhUUkVhYkhUUDVobkhZOER0Zkc0d2w0WUtIRjJQR1c2V3ZUa3BnZDVLV3FpQm1CdFpQWEdFSlZ4UFhITlEtbU83SF83dVVNa0pxaUFIVnFKdjFj?oc=5",
+      "fuente": "Canóvanas",
+      "fecha": "2026-12-09 11:22",
+      "municipios": [
+        "Canóvanas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Canóvanas"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Plaza Las Américas anuncia horario extendido para las compras navideñas",
@@ -96,7 +144,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": true
     },
     {
@@ -112,7 +160,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": true
     },
     {
@@ -128,7 +176,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": true
     },
     {
@@ -144,7 +192,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": true
     },
     {
@@ -160,7 +208,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": true
     },
     {
@@ -176,7 +224,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": true
     },
     {
@@ -192,7 +240,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": true
     },
     {
@@ -210,7 +258,7 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -226,7 +274,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": true
     },
     {
@@ -242,7 +290,7 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": true
     },
     {
@@ -258,7 +306,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": true
     },
     {
@@ -274,8 +322,8 @@
         "FB - Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Identifican a objetivo de la quinta masacre del año en Canóvanas; el ataque dejó tres muertos y cuatro heridos\nFuentes policiales vinculan el crimen con disputas por el narcotráfico en sectores de Loíza y Canóvanas; los sicarios regresaron minutos después a disparar nuevamente contra la vivienda donde ultimaron a Melvin Edsaúl “Morguito” González Pérez y a dos amigos.",
@@ -291,7 +339,7 @@
         "FB - Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -308,7 +356,7 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -324,7 +372,7 @@
         "FB - Culebra"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -340,23 +388,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Policía no descarta rencilla o narcotráfico como móvil de masacre en Canóvanas",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmQ1VVIxemdZZi1RbDRRS1dMeUQ0TEZ3UHR0Nk5zTkYxeEY2SmVjdTNQZWg4STdlQkRQbUlrQldnOS0xSzF0ME81U1lLenJFU25RRDZDNjcxQzYtLVZGSm9MRGQxZDN3Njhwa2ZmQW5qazBCVk1oeUxoWGxfOVBGTmZPdDJIMHVNYjAzb1lHUE1GSWZYT05qV3V5T2xzRUtsS251Yl9UUXd2LUtQcTh6c3FXQkx4NDVEUENLMA?oc=5",
-      "fuente": "Canóvanas",
-      "fecha": "2026-12-09 07:33",
-      "municipios": [
-        "Canóvanas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Canóvanas"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -372,8 +404,24 @@
       "fuentes_origen": [
         "Es Noticia"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-09T09:16:28.276680-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Ocupan más de 170 casquillos de bala en escena de masacre de Canóvanas",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQelp0RUxFVTd2cVc4R0RXbmJvcEVBb19XcXI5cm1xcEotWWRObU9fbUxLRGE5LW5rQW83bUdLeDZxV0VCX21ta2w0cmdwLTA1Y3Z1bXpHVzh2VHVfZjVOVUd0WFktQWljUG9QV2VKVVRqTDAwNE5ZaGNQQWp5R2ZGbFYzM3A5ZHJGRlhfUVI0UW5ybnFYNkV1S0Z0eFAtWXZLZENDMWtxdUpZUTJVOGh0WXlhYk5PcXZyUkJEdE5jQ216SmVSbk45MzY0ZUJZbWhCLUx4aXNuLTlQNE93X2wwUkdrY3BtbHBI?oc=5",
+      "fuente": "WAPA TV",
+      "fecha": "2026-12-09 07:11",
+      "municipios": [
+        "Canóvanas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "WAPA TV"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -389,7 +437,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -405,7 +453,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -420,8 +468,8 @@
       "fuentes_origen": [
         "Es Noticia"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-09T09:16:28.276680-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -437,7 +485,7 @@
         "Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -453,7 +501,7 @@
         "Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -469,7 +517,7 @@
         "Radio Isla"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -485,7 +533,7 @@
         "Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -501,25 +549,24 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
       "titular": "Entre familiares y amigos: víctimas de masacre en Canóvanas se conocían",
       "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWm02VzhFWnVtQU5BOXpYb2JNdWtibUtEcktHMXk4enhBekRzanVVWTc2NWZiZXd4NkpRUWZNX1FpcEFPQ1kyWG1yejJHUENCZ1liTDc0aEh6RGxWS3loQjB3SEpDVWIxZHFqYzgtSGstMXpuUUhHZG9BeVVpZTFoZnRhTjM3TGdTMW5wd0VNOXlZd1JnZDJTZU5QN29QaW9LNk5mcmhMSEpWNDRUOXhzUU9yQjItN0pLVkVucTdqWTJOelUwd0VCSkxVNHU4c1V5ZUpDZjdDcnNLUDZJSC1vVUxfbXR4dlU1?oc=5",
-      "fuente": "Canóvanas",
+      "fuente": "WAPA TV",
       "fecha": "2026-12-09 06:02",
       "municipios": [
         "Canóvanas"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "Canóvanas",
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
-      "es_nueva": false
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Reportan posible masacre en Canóvanas: tres muertos y varios heridos en violenta escena",
@@ -534,7 +581,7 @@
         "Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -551,7 +598,7 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -567,8 +614,8 @@
         "Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Palancas abajo: Santurce sufre noveno revés al hilo al caer contra Ponce",
@@ -584,7 +631,7 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -601,7 +648,7 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -617,7 +664,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -633,7 +680,7 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -649,24 +696,8 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
-    },
-    {
-      "titular": "Posible masacre en Canóvanas: una llamada al sistema 9-1-1 alertó a las autoridades sobre una serie de detonaciones de armas de fuego cerca de un puesto de gasolina.",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYVBmOHdhTkZnZXFTMFBld2lWNldUM3FrZFVQM3dfbFpjNlZhbUpXRWFoc3FZTjJFVW5VNURCaHhXelRHajRxWTdzUkpNZTFCdjdzSUtZaHl2eEpmV0V1MTNOVlVINmxMYU43Wjl1OTZhS1hpU0JkYkI3SkJhOHlxNGxSMkFsVUI1VmpDUndxQTN6TnNjdkV6bW9lSHBUaGpTNUgweUtCRUZsNmszdk1tQ2M2eXRPRlAtS3lyN0lGUXhhRkJVXzZZTmtVRVptNTFXZElOcC1BMWhkel9BVjBNMHdTSzQ?oc=5",
-      "fuente": "En Contacto 787",
-      "fecha": "2026-12-08 23:03",
-      "municipios": [
-        "Canóvanas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "En Contacto 787"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
-      "es_nueva": true
     },
     {
       "titular": "🚨 ACTUALIZACIÓN: TRES PERSONAS MUERTAS Y CUATRO HERIDAS EN CANÓVANAS 🚨\n\nLa información inicial señalaba que la balacera ocurrió en una gasolinera. Sin embargo, la Policía informó posteriormente que los hechos ocurrieron en una residencia cercana a una gasolinera, en la carretera PR-18, barrio San Isidro, en Canóvanas.\n\nSegún la información preliminar, tres personas murieron y cuatro resultaron heridas. Al menos dos de los heridos se encuentran en estado delicado.\n\nLos hechos se reportaron alrededor de las 9:30 p. m. y las autoridades encontraron múltiples casquillos de bala en la escena. La Policía también evaluará evidencia fílmica.\n\n📍 Canóvanas\n📰 Información de Telemundo PR\n\nEntérate Aquí con Liz | Noticias y denuncias",
@@ -682,7 +713,7 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -698,7 +729,7 @@
         "FB - Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -714,8 +745,24 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
+    },
+    {
+      "titular": "Asesinan a tres personas en Canóvanas",
+      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcFdGUTY2UXhVa2tkZFhQWmdwOFpBS3NBaFhYUzRSa1Q4enZhcTJzR3k2cUE5M2tsY0x2Zi1FclBCbkM2Mm9WU3lKU1pUcXpWVzNhYmFaenE4TF9BdUQwaVRIX0R3MTV3UXhfMXR2MG5yOG5vd1RsOXFkbE1qZ0tRTjNJdGRkbEZaVklubGxGSVRsR21TMml4ZkJCTdIBowFBVV95cUxNQ0JpYllPN0xmbDhZNG5ReXFrTzkxOEhwckc1QmlVdkFYbnFxU3Z2dTZNNXMtZkVVS09zOGFraVNUMTR3NjFmbTQwM2dDY2hjR3lES3V1WElfdGljRFBReHg5R25QNzktblZJQjZQb3g5N3V3LTE0R2g2OHBvUVhKUnhyZUxfZjFjSVA1MGk1MUFZcWhSd0oyTXFEcWMyUDVORFdj?oc=5",
+      "fuente": "Canóvanas",
+      "fecha": "2026-12-08 22:18",
+      "municipios": [
+        "Canóvanas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Canóvanas"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Policía investiga muerte violenta tras tiroteo en el barrio San Isidro de Canóvanas",
@@ -730,7 +777,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": true
     },
     {
@@ -746,7 +793,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -762,7 +809,7 @@
         "FB - Luquillo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -777,8 +824,8 @@
       "fuentes_origen": [
         "Naguabo"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-12-09T09:15:50.249022-04:00",
       "es_nueva": false
     },
     {
@@ -793,8 +840,8 @@
       "fuentes_origen": [
         "Naguabo"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-12-09T09:15:50.249022-04:00",
       "es_nueva": false
     },
     {
@@ -810,7 +857,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -826,8 +873,8 @@
         "FB - Humacao"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
-      "es_nueva": false
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Hombre choca contra un árbol tras sufrir un percance de salud en Humacao",
@@ -842,7 +889,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -857,24 +904,8 @@
       "fuentes_origen": [
         "Naguabo"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Radicarían cargos contra sospechosos de asesinar a pelotero y su amigo en Carolina",
-      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSklscDFLZFY3WDk5UGItd25vXzNBUlgzV2NPVnRHblBGX1Q0ZzZIVF9sNXJaMHRMSDJKcFV5N293RDE2Z0lhR0kzNUYtakpRSjB5VlF0S2hhY3QwdEhsQlhIZ0RpUTBLcDVQSkxDUi0zQk5LakxSLWRkTWlmMXF2RE1nNzFfc3BPaDh0Z2pfRjlnWkNhVXhSTzBRVlJEblBnQTBoRUppNWY4UjFhSmxVSnNYZHIyclVNTHFpeUV0cFhhY3NPYVlQb3hIeUxaZzF4VHdyX3BWRm1tNzBOeDZSbHl2czhndzVfZWdtVmFOZzJCNDgxSWpGbQ?oc=5",
-      "fuente": "WAPA TV",
-      "fecha": "2026-12-08 17:07",
-      "municipios": [
-        "Carolina"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "WAPA TV"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-12-09T09:15:50.249022-04:00",
       "es_nueva": false
     },
     {
@@ -891,7 +922,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -907,7 +938,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -923,7 +954,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": true
     },
     {
@@ -939,7 +970,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -955,7 +986,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -972,7 +1003,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -988,7 +1019,7 @@
         "Río Grande"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -1004,7 +1035,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -1019,8 +1050,8 @@
       "fuentes_origen": [
         "Naguabo"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-12-09T09:15:50.249022-04:00",
       "es_nueva": false
     },
     {
@@ -1036,7 +1067,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -1052,8 +1083,8 @@
         "FB - Luquillo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
-      "es_nueva": false
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Vecinos alegan que perrito muerto en Naguabo fue golpeado con un martillo",
@@ -1067,24 +1098,8 @@
       "fuentes_origen": [
         "Naguabo"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "En libertad bajo fianza dos hombres imputados por sustancias controladas en Caguas",
-      "enlace": "https://waloradio.com/2026/12/08/en-libertad-bajo-fianza-dos-hombres-imputados-por-sustancias-controladas-en-caguas/",
-      "fuente": "Walo Radio",
-      "fecha": "2026-12-08 11:14",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Walo Radio"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-12-09T09:15:50.249022-04:00",
       "es_nueva": false
     },
     {
@@ -1101,7 +1116,7 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -1116,8 +1131,8 @@
       "fuentes_origen": [
         "Naguabo"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-12-09T09:15:50.249022-04:00",
       "es_nueva": false
     },
     {
@@ -1133,7 +1148,7 @@
         "Río Grande"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -1149,7 +1164,7 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -1165,7 +1180,7 @@
         "TeleOnce"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -1180,24 +1195,8 @@
       "fuentes_origen": [
         "Naguabo"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Ocupan almacén con cientos de piezas de pirotecnia en Carolina",
-      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY2tTc3FuSzNMckhncWdiakdLbXpkZV9GT1hBWV95NVoxeVBfUkgzMjBtdm1XRl9DUjJwOUl0YUdvOXNja05iUDFpbFA1V19wUzh3OWZER0NmRXZWN1dxcU1yLWdiclFwdDZ5cW5qSjIzUFcwMVZhS0VlUXl1QVRQWUZpYU1GSWV2MlZQZFdsVFBrR1kxamhvY19KeUhQSEtyb0pJZXJ3?oc=5",
-      "fuente": "Primera Hora",
-      "fecha": "2026-12-08 08:51",
-      "municipios": [
-        "Carolina"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Primera Hora"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-12-09T09:15:50.249022-04:00",
       "es_nueva": false
     },
     {
@@ -1213,7 +1212,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -1229,25 +1228,25 @@
         "William Miranda"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
       "titular": "Detienen a un hombre tras hallazgo de un perro muerto con una herida punzante en Naguabo",
       "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeEFiQ2dFcnF2R0NocVo5aFhKY0gyZnlLYW14RlppcTZvNEhuSC1GQkphUU1wZjFsQ1VaemNXX1RHWldheURIMjY4eWJFUF9xeVVrNVJPaEVrd0Vib2RKVE5BSWN0WG9fMXlUQ1VSV2x2cjhBX21oWDlIMWJBWmNiMm91cTBhNFY3TVNnNzNkY0o3SGRkSDVyQUFzWGFVWk96VUJTNmpKQW9IMnNVMkxkWnlhVkxlOFZVN2VSRTk4eVNyQVRnZmJmZmx5Wl9TUVlOTzhiR3lSQ3k?oc=5",
-      "fuente": "Naguabo",
+      "fuente": "El Nuevo Día (GN)",
       "fecha": "2026-12-08 08:14",
       "municipios": [
         "Naguabo"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "Naguabo",
-        "El Nuevo Día (GN)"
+        "El Nuevo Día (GN)",
+        "Naguabo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
-      "es_nueva": false
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
+      "es_nueva": true
     },
     {
       "titular": "🇵🇷🙏🏻😭FORTALEZA A LOS FAMILIARES🙏🏻IDENTIFICAN A JOVEN ASESINADO EN EL EXPRESO PR-52, EN CAYEY📍😫\n\nLa víctima fue identificada como Arturo Enrique Nieves Pérez, de 24 años y residente de Gurabo, quien fue encontrado sin vida dentro de una Jeep Cherokee negra, año 2014, tras una balacera reportada anoche en el kilómetro 36.8 del expreso PR-52, en Cayey.\n\nSu acompañante, de 19 años, resultó herido y permanece en condición crítica en un hospital.\n\nEn la escena, las autoridades ocuparon más de 60 piezas de evidencia, entre ellas casquillos, además de un arma de fuego cuya procedencia será investigada. El caso está a cargo de la División de Homicidios del CIC de Caguas, junto a la Fiscalía y personal del Instituto de Ciencias Forenses.\n\nEl tramo de Cayey hacia Caguas fue reabierto pasadas las 6:15 a. m. Para continuar hacia la zona este, se recomendó utilizar rutas alternas como la PR-01 mientras mejoraba el tránsito.\n\n📸 Fotos: Eriberto Mercado / NotiCentro\n📰 Fuente: Sylvi Escoto / Wapa.TV\n\n#C",
@@ -1262,7 +1261,7 @@
         "Limarys Román"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -1278,7 +1277,7 @@
         "FB - Caguas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     },
     {
@@ -1294,7 +1293,7 @@
         "FB - Caguas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-09T11:28:34.547256-04:00",
+      "ultima_verificacion": "2026-12-09T12:01:57.486126-04:00",
       "es_nueva": false
     }
   ]
