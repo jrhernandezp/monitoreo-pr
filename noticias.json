@@ -1,72 +1,234 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T05:45:30.991179-04:00",
+  "generated_at": "2026-12-10T07:31:59.911615-04:00",
   "interval_minutes": 5,
   "source_status": {
     "El Nuevo Día": "✅ OK",
     "NotiCel": "✅ OK",
     "Radio Isla": "✅ OK",
-    "Es Noticia": "✅ OK",
+    "Es Noticia": "❌ rate-limited/error: curl error: exit 22",
     "Telemundo PR": "✅ OK",
     "Walo Radio": "✅ OK",
     "El Oriental": "❌ rate-limited/error: XML RSS/Atom malformado",
     "PR es La Isa": "❌ rate-limited/error: XML RSS/Atom malformado",
     "NELPR": "✅ OK",
-    "San Juan": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Carolina": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Caguas": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Fajardo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Humacao": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Trujillo Alto": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Canóvanas": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Loíza": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Río Grande": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Luquillo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Ceiba": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Naguabo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Cataño": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Vieques": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Culebra": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - San Juan": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Carolina": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Trujillo Alto": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Canóvanas": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Loíza": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Río Grande": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Luquillo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Fajardo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Ceiba": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Naguabo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Humacao": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Caguas": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Cataño": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Vieques": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Culebra": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Gobierno PR": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Senado PR": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Cámara PR": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Junta Gobierno": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "William Miranda": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Limarys Román": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Primera Hora": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "El Nuevo Día (GN)": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "El Vocero (GN)": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "WAPA TV": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "San Juan": "✅ OK",
+    "Carolina": "✅ OK",
+    "Caguas": "✅ OK",
+    "Fajardo": "✅ OK",
+    "Humacao": "✅ OK",
+    "Trujillo Alto": "✅ OK",
+    "Canóvanas": "✅ OK",
+    "Loíza": "✅ OK",
+    "Río Grande": "✅ OK",
+    "Luquillo": "✅ OK",
+    "Ceiba": "✅ OK",
+    "Naguabo": "✅ OK",
+    "Cataño": "✅ OK",
+    "Vieques": "✅ OK",
+    "Culebra": "✅ OK",
+    "FB - San Juan": "✅ OK",
+    "FB - Carolina": "✅ OK",
+    "FB - Trujillo Alto": "✅ OK",
+    "FB - Canóvanas": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "FB - Loíza": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "FB - Río Grande": "✅ OK",
+    "FB - Luquillo": "✅ OK",
+    "FB - Fajardo": "✅ OK",
+    "FB - Ceiba": "✅ OK",
+    "FB - Naguabo": "✅ OK",
+    "FB - Humacao": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "FB - Caguas": "✅ OK",
+    "FB - Cataño": "✅ OK",
+    "FB - Vieques": "✅ OK",
+    "FB - Culebra": "✅ OK",
+    "Gobierno PR": "✅ OK",
+    "Senado PR": "✅ OK",
+    "Cámara PR": "✅ OK",
+    "Junta Gobierno": "✅ OK",
+    "William Miranda": "✅ OK",
+    "Limarys Román": "✅ OK",
+    "Primera Hora": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "El Nuevo Día (GN)": "✅ OK",
+    "El Vocero (GN)": "✅ OK",
+    "WAPA TV": "✅ OK",
     "NotiUno": "✅ OK",
-    "WKAQ 580": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "TeleOnce": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Xposed Magazine": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "NotiCentro WAPA": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Telenoticias": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Telemundo FB": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Las Noticias T11": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Moluscotv": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Jay Fonseca": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Última Hora PR": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Noticias En Línea": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "En Contacto 787": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable"
+    "WKAQ 580": "✅ OK",
+    "TeleOnce": "✅ OK",
+    "Xposed Magazine": "✅ OK",
+    "NotiCentro WAPA": "✅ OK",
+    "Telenoticias": "✅ OK",
+    "Telemundo FB": "✅ OK",
+    "Las Noticias T11": "✅ OK",
+    "Moluscotv": "✅ OK",
+    "Jay Fonseca": "✅ OK",
+    "Última Hora PR": "✅ OK",
+    "Noticias En Línea": "✅ OK",
+    "En Contacto 787": "✅ OK"
   },
   "articles": [
+    {
+      "titular": "Matan hombre a tiros en gasolinera de Fajardo",
+      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNjhncEdzREpUc1JUUXJNbTMybks0dlg5cjVScmowYURpNGpBRF9oUVdSbm9kLVNZaEVkOE9jTnBYazA1MGJhWFBGRGxLNnVIX2NyT05RVVVMc2xvMWFtLXFiVG1FS2hnc2x3eGgwZmtLVWN2NlNaaGhLdzRpejNSckNsYlRjR3l2S1pQLQ?oc=5",
+      "fuente": "Fajardo",
+      "fecha": "2026-12-10 07:20",
+      "municipios": [
+        "Fajardo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Fajardo"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Hallan baleado a un hombre en garaje de Fajardo",
+      "enlace": "https://www.notiuno.com/hallan-baleado-a-un-hombre-en-garaje-de-fajardo/article_ba561d08-2924-4e9e-91c3-00ba8d51ae92.html",
+      "fuente": "NotiUno",
+      "fecha": "2026-12-10 07:05",
+      "municipios": [
+        "Fajardo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NotiUno"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Asesinan a hombre en predios de puesto de gasolina en Fajardo",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQazhhWTBjSTBWa3dFM01reVJKc1dRbEhMYlVUUm9LN09QNW4zSmFac25EMExaVTNGVEdWUWRzVE5HNmJVc2FUN2xnaGhQeHdSUnNxVmJWamh1aE1lT1prLTRra3I0NDh5NU1Mc2hvYmtLNEVFcWNEZHNIa2xNcFNVWS03dGluSG10UEN5VzY4c1U2WkRLWWx4WlJUbDJPQU9IcEZPZ1dMMTNqYXJDamNlcGduTGhZUFFQQTBJ0gHDAUFVX3lxTFBrTlVmNTZfUkdGb1pPVmFyelJxT3VoVGxSekhoWXZ5LVRtTTE2VFFHRW04SGtnNmZEbkZmQi1XNXJYbDRIcGRZV2REY01KM2kxd3ZpVHVGUzNJR2owUkxLSzdidkZ3NWVudGd1Z0xBMjdaNjRJczVKSWJKWVh0X2ZBNzlPaTBHSFBGS2ljVmdQc3dyU0tsUVgzeGRqZ2tmMTV0VG54QlF4ZlR1bm5EZ1RYbkFhTDNJdnUxNW9TTllESDQ0WQ?oc=5",
+      "fuente": "Fajardo",
+      "fecha": "2026-12-10 06:44",
+      "municipios": [
+        "Fajardo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Fajardo"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Asesinan a tiros a un hombre en el barrio Puerto Real de Fajardo",
+      "enlace": "https://radioisla.tv/asesinan-a-tiros-a-un-hombre-en-el-barrio-puerto-real-de-fajardo/",
+      "fuente": "Radio Isla",
+      "fecha": "2026-12-10 06:43",
+      "municipios": [
+        "Fajardo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Radio Isla"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Hallan cuerpo de un hombre baleado en Fajardo",
+      "enlace": "https://www.elnuevodia.com/noticias/seguridad/notas/hallan-cuerpo-de-un-hombre-baleado-en-fajardo/",
+      "fuente": "El Nuevo Día",
+      "fecha": "2026-12-10 06:29",
+      "municipios": [
+        "Fajardo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Nuevo Día",
+        "El Nuevo Día (GN)"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Asesinan a tiros a un hombre en gasolinera en Fajardo",
+      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORnFfV3hxNC1mdUN5OGhNTi02eEVKcWFua0RUTTduTjFwSDJUSnZYQnRWeE8takgwM3dqeURyV2ltMTI3Yldya2hUd0pFRnh2azlXX01uTWdLWmNTYlJ2a0lYWDdlTDc5aGFpUG9ramNGeU5tUmFpc3l4TlhRSnlrdVNRQUJpMmdLZXBXMkN1UUVTVnZfXzhF?oc=5",
+      "fuente": "TeleOnce",
+      "fecha": "2026-12-10 06:24",
+      "municipios": [
+        "Fajardo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "TeleOnce"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Matan a hombre en Fajardo esta madrugada",
+      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNGNIRXZya0luXzZmcDVLQVVENkExcVlXSnBHd3RKby1PcEJzODNPa1UybU1UcVZ3a3VZZmwwY3cwYm9MWTlETHhXaDVWS3JfRUNmMFA5U2JSOHJrRVJRekNHSElyVm9zS1l5dkZXRVJpZWtIR0JxdDIxamZNYm81Ull1N3FDSlc2SWJWSHZ0cmRHZUE2RENoNXBqVkxXc0FrWXdScTlB?oc=5",
+      "fuente": "Fajardo",
+      "fecha": "2026-12-10 06:15",
+      "municipios": [
+        "Fajardo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Fajardo"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Sujeto golpea a su pareja con un Rosario de madera",
+      "enlace": "https://www.notiuno.com/noticias/seguridad-y-justicia/sujeto-golpea-a-su-pareja-con-un-rosario-de-madera/article_7d9439c8-8abc-42b1-9eea-493b8f98ee5e.html",
+      "fuente": "NotiUno",
+      "fecha": "2026-12-10 06:09",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NotiUno"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Asesinan a un hombre en Fajardo",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbjB6bE5VdDBrTkJMSmcxd3RSZE9yV3RxNWpaRjBvdU9FWVBZZU9kRm1mX3FpMi1GMzktQ3VGOE1hZzRkLWNCOEI0dmYtM1BwZUc1dUoxSk9yUjNkQXlubTgzRWktUGpQY1ZUbmdTY2ZPdTlRdXVPRG1JNGJXaUI0ekttQk9fZFM3WEhpTGpDTldxeEhJUGllMzRCQmZpMVhXZWxEUzJvdzRETkcwZHp5QWw4aTltUW1OYXfSAb8BQVVfeXFMTUZWYl9RU0xoYTBOSUIybmstMkdNUTEtM2VROTJTOVdhSDV6VGNrMUNFYVpBanRGQXZpcktINjRQNDlCU2hJUGVEYXNZb3QxcldPUmZzSkRmVFg2S1dHb0xHSElPUjl0Yno1V2VmMlE4ZnVjOE9lUHo5RXI5WEEySVdaVXRlNFczWlRhbUhBa1hhVlJvOWs4YUh1ODRZRW5oaWhyTmRqTlhaODh0a193eTlEWlRWbG5OZDNORjVZM1U?oc=5",
+      "fuente": "Fajardo",
+      "fecha": "2026-12-10 06:08",
+      "municipios": [
+        "Fajardo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Fajardo"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Los festivales navideños y los conciertos dominan el calendario cultural de este wikén",
+      "enlace": "https://noticel.com/noticias/20261210/los-festivales-navidenos-y-los-conciertos-dominan-el-calendario-cultural-de-este-wiken/",
+      "fuente": "NotiCel",
+      "fecha": "2026-12-10 05:48",
+      "municipios": [
+        "Trujillo Alto",
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NotiCel"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
+    },
     {
       "titular": "Se irá la luz en 19 municipios hasta por 12 horas",
       "enlace": "https://nelpr.com/2026/12/09/se-ira-la-luz-en-19-municipios-hasta-por-12-horas-4/",
@@ -80,7 +242,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -97,11 +259,11 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
-      "titular": "Indios vencen 9-2 a los Criollos en el Solá Morales",
+      "titular": "Festival de jonrones en el Solá Morales, mientras Santurce sigue agonizando",
       "enlace": "https://noticel.com/deportes/20261209/indios-vencen-9-2-a-los-criollos-en-el-sola-morales/",
       "fuente": "NotiCel",
       "fecha": "2026-12-09 23:04",
@@ -113,25 +275,24 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
-      "es_nueva": false
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Casi 200 casquillos en la escena: identifican a las tres víctimas fatales de masacre en Canóvanas",
       "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaGlVYmVWOGh2ajRhaVBldGtPbzdJRzNTeWlTOTlLM3U1aUYwZlF6RlU0ZVVQMjlnMEVlYURKWGVSU2JETHdTWDA0WFZ0UEdPSnFwUk5Sb1RyVnB1bE5YN3hBYkhQc01RS3F1eWhNUDFwWGIxcFRmdjZmTXc4NEV3T1FtQ3VFZmhkNDEzcll1Z0JMUFVoR0p4a0NKbzd2RVFzdGN5VGN0WGs3QW53Vlg2TDBCelFhblk4TTYzcVg2ejVjdXF5ZC1UQmxnMDA0RlhkVHpnUGVmOGpCUQ?oc=5",
-      "fuente": "Canóvanas",
+      "fuente": "El Nuevo Día (GN)",
       "fecha": "2026-12-09 22:41",
       "municipios": [
         "Canóvanas"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "Canóvanas",
         "El Nuevo Día (GN)"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
-      "es_nueva": false
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
     },
     {
       "titular": "🚨 Tres jóvenes perdieron la vida en una balacera en Canóvanas.\n\n🚔 La Policía recuperó más de 170 casquillos y continúa investigando el ataque.\n\n🔎 Conoce los detalles en el primer comentario. #directoysinfiltroap",
@@ -145,8 +306,8 @@
       "fuentes_origen": [
         "En Contacto 787"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -162,23 +323,23 @@
         "FB - Loíza"
       ],
       "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "ultima_verificacion": "2026-12-10T05:42:32.494271-04:00",
       "es_nueva": false
     },
     {
-      "titular": "Municipio Autónomo de Cataño (@catano)",
-      "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zd0NOdkZ4SlhWbjFSd1ZRcUk0dzM4M1VPTzE3NmpCZmpnOHBHeTF4R2p0aUJsVUt4eXlaMnAxQmpyd25WcVlLc21EZTBNeTBnOTJNOEs4UlVoUVNPVGN2RQ?oc=5",
-      "fuente": "FB - Cataño",
-      "fecha": "2026-12-09 20:32",
+      "titular": "Policía no descarta rencilla o narcotráfico como móvil de masacre en Canóvanas",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWWV5bHRLZ3V6LUE5M3JCNk9DTDRsUzlJM1hOQ3Z3NnlSb1k2aEhjYmQtaERvdFJQQzYzYTdhaVJXNlZOcklZSzRtYjhNenB2ZUFCUjVMc1Y0Ui04VjR6ckhYVUlMX0RfeVhUUkVhYkhUUDVobkhZOER0Zkc0d2w0WUtIRjJQR1c2V3ZUa3BnZDVLV3FpQm1CdFpQWEdFSlZ4UFhITlEtbU83SF83dVVNa0pxaUFIVnFKdjFj?oc=5",
+      "fuente": "Canóvanas",
+      "fecha": "2026-12-09 20:38",
       "municipios": [
-        "Cataño"
+        "Canóvanas"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "FB - Cataño"
+        "Canóvanas"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -193,8 +354,8 @@
       "fuentes_origen": [
         "FB - Cataño"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -210,7 +371,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -226,7 +387,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -242,7 +403,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -258,7 +419,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -275,7 +436,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -291,7 +452,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -307,7 +468,23 @@
         "FB - Canóvanas"
       ],
       "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "ultima_verificacion": "2026-12-10T05:42:32.494271-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "\"No era un monstruo que mataba\": Madre de una de las víctimas de la masacre de Canóvanas defiende a su hijo",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaVA1aEQ0Y0xuaGhQS05PekhBYVZkaEhibXU0elU2REV1ZXoxeTVKaTBWSktNQXdveldDR1llMGNsSmZHOU9HLTlzWUF5Q0dDajZ1UVpaRE12ZmtFQ2g2eFlFWUZUb2hvdkpDTHlNRnBLWU9VczRoalp0eWIxR3JWQWVzYWhWRHBaUldURjFiRTFJM1A3Vnd0VGwwcU1VUXNEM2JhNWRvV3JYTEtaZGwtcUR6VzRmUmZiNERqSW5CTmg2eTY1QzJpYnJQdHd5VGl2VllfR2o0d0RFQXIzYWpRTXg0S3JuUQ?oc=5",
+      "fuente": "El Vocero (GN)",
+      "fecha": "2026-12-09 16:41",
+      "municipios": [
+        "Canóvanas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Vocero (GN)"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -323,7 +500,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -339,7 +516,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -355,7 +532,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -371,7 +548,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -386,8 +563,8 @@
       "fuentes_origen": [
         "El Vocero (GN)"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -402,8 +579,8 @@
       "fuentes_origen": [
         "WKAQ 580"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -419,7 +596,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -434,8 +611,8 @@
       "fuentes_origen": [
         "En Contacto 787"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -450,8 +627,8 @@
       "fuentes_origen": [
         "WAPA TV"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -467,39 +644,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Segunda tanda en Caguas. 🚗",
-      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ3JaSDFadU9lQjBmbW5fZno0Y3NKY3A4dXpiVWVZUVhMc0tnT0FaM194aU9RUFBZcTZ0TU9GY3oxRHBrT282MU5nbVh4bUZUMzZKZFUyZk5PcHdoVG5XMFB4OW9iZW5iVlVqSVZReFFIOG1Sci1TSHFlZzZ5cnU4cERLM0dSajJTc3JmdA?oc=5",
-      "fuente": "FB - Caguas",
-      "fecha": "2026-12-09 11:22",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Caguas"
-      ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Policía no descarta rencilla o narcotráfico como móvil de masacre en Canóvanas",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmQ1VVIxemdZZi1RbDRRS1dMeUQ0TEZ3UHR0Nk5zTkYxeEY2SmVjdTNQZWg4STdlQkRQbUlrQldnOS0xSzF0ME81U1lLenJFU25RRDZDNjcxQzYtLVZGSm9MRGQxZDN3Njhwa2ZmQW5qazBCVk1oeUxoWGxfOVBGTmZPdDJIMHVNYjAzb1lHUE1GSWZYT05qV3V5T2xzRUtsS251Yl9UUXd2LUtQcTh6c3FXQkx4NDVEUENLMA?oc=5",
-      "fuente": "Canóvanas",
-      "fecha": "2026-12-09 11:22",
-      "municipios": [
-        "Canóvanas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Canóvanas"
-      ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -515,7 +660,7 @@
         "FB - Canóvanas"
       ],
       "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "ultima_verificacion": "2026-12-10T05:42:32.494271-04:00",
       "es_nueva": false
     },
     {
@@ -531,7 +676,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -546,8 +691,8 @@
       "fuentes_origen": [
         "El Vocero (GN)"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -563,23 +708,23 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
-      "titular": "Identifican víctimas masacre de Canóvanas que deja cuatro heridos de bala",
-      "enlace": "https://www.notiuno.com/noticias/seguridad-y-justicia/identifican-v-ctimas-masacre-de-can-vanas-que-deja-cuatro-heridos-de-bala/article_cb3c7dc3-f9d5-49dc-953b-3e8e7b06e74a.html",
-      "fuente": "NotiUno",
+      "titular": "Asesinan a tres personas y otras dos resultan heridas en Canóvanas",
+      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1MxSFpDblZTYVJ1Q2sxVlVjMHJtdnJMa2lRRkw3NERaNm90bFJPbF9nR19tSXZKcm1iN3JhdWxuRlBGWUJUSV9hRXFQeTlIaHlHQUprUFR3VDhnVDQtNjJxTXhrS3JpTFRfUkk2Um4xLVQxTTI2ZGpxdVQ3ZlNMczBTVFBiMENxcjEzX0JMQW11bmdwbDRvbEJtdnFBU0N6?oc=5",
+      "fuente": "Canóvanas",
       "fecha": "2026-12-09 10:27",
       "municipios": [
         "Canóvanas"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "NotiUno"
+        "Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -594,8 +739,8 @@
       "fuentes_origen": [
         "El Vocero (GN)"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -610,25 +755,8 @@
       "fuentes_origen": [
         "Canóvanas"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Identifican a objetivo de la quinta masacre del año en Canóvanas; el ataque dejó tres muertos y cuatro heridos\nFuentes policiales vinculan el crimen con disputas por el narcotráfico en sectores de Loíza y Canóvanas; los sicarios regresaron minutos después a disparar nuevamente contra la vivienda donde ultimaron a Melvin Edsaúl “Morguito” González Pérez y a dos amigos.",
-      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZWFXRjU3M3lGblhxSW5uOUF4SzJxaXFPYzIwLW9yeTZ2S011WmxjcW1wMnVfTkhZeUpsYnFFM1EzN0swOExtNG9tT2hXTkZVdjQyWlJsNFJqalVZYVlybS1pZDJhTjFSQy1lTE9ZVXd3XzZpaU01YU5hM3hCQTBUZzdOXzdjZGtFZTU0X3VPOTZmVUYzVVhIbWRlZWFUTHZGTWdJNFFjcGpreFpON2NDVkxqeWtfQjUtSjdQckZzbGhObE5mV3NscFJ0VXRMc2haT0xTbU9Cdi1qSVJpRFJVdjVIcndYVFFSalVvQl9oR2xnVzVvdWRsNVBB?oc=5",
-      "fuente": "FB - Canóvanas",
-      "fecha": "2026-12-09 08:07",
-      "municipios": [
-        "Canóvanas",
-        "Loíza"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Canóvanas"
-      ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -644,25 +772,9 @@
         "Canóvanas",
         "El Nuevo Día (GN)"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Mitad de semana y así celebramos las navidades en PR🎄❤️🇵🇷\n:\n#culebra #culebrita #tiratepr",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNlJpRzYtMkdncDR4eVNrRWQ3S0VqekRrQlp6czRJN3RQWXUyOS1UMGN4U3Brb2lWa1hHRUluVWxnVGUzeW50QXRtdFlPVVdvUVNZOWFQa250M296M1ZHcmMzU294eFRpd3RJZ1BRUXNEZUVySzZjbE9CWkJiRzdjenMxOHBHMXpVOUt2TS10bUxQdXhFcjlpRm1XeEJuUHBjLTVySzg0QW1hZk5kUGVLSWt2UkVEeG9lVVIyU1F2QjQwY3VLSE9yQ3YyR0tPZXBfTmJSV0FqNU56OW8?oc=5",
-      "fuente": "FB - Culebra",
-      "fecha": "2026-12-09 07:50",
-      "municipios": [
-        "Culebra"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Culebra"
-      ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
-      "es_nueva": false
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Hombre resulta herido tras caerle encima un vehículo mientras realizaba labores de mecánica en Naguabo",
@@ -677,7 +789,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -693,24 +805,24 @@
       "fuentes_origen": [
         "Es Noticia"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "conservada": true,
+      "ultima_verificacion": "2026-12-10T05:42:32.494271-04:00",
       "es_nueva": false
     },
     {
-      "titular": "FOTOS: Más de 174 piezas de evidencia en masacre de Canóvanas",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQTRYVllNNkVVWXhXQTJTdVFCYmM2WTJ3OHlyQ1dzU19EZzVSLW1LQ0JTQV9RYnRnbTVydHp0ZEdSWjRUR3k1RTVKNnYxVkZESG5HRUtJQnZvcGpJRTFZTTVqa2VIcmw3MkFFMTdoTGtzXzc4WE1MNmtvV21BZGh4NEZRREQ5bENoTDBWMkdEQk04ZVNFQ3pSRFNEemdoUVdkS21qSy1YdTVuV1FFdGY4WmxVM3huX3NmNDdrVlE5S0VoSzR4amViMlZR?oc=5",
-      "fuente": "Canóvanas",
-      "fecha": "2026-12-09 07:13",
+      "titular": "Ocupan más de 170 casquillos de bala en escena de masacre de Canóvanas",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQelp0RUxFVTd2cVc4R0RXbmJvcEVBb19XcXI5cm1xcEotWWRObU9fbUxLRGE5LW5rQW83bUdLeDZxV0VCX21ta2w0cmdwLTA1Y3Z1bXpHVzh2VHVfZjVOVUd0WFktQWljUG9QV2VKVVRqTDAwNE5ZaGNQQWp5R2ZGbFYzM3A5ZHJGRlhfUVI0UW5ybnFYNkV1S0Z0eFAtWXZLZENDMWtxdUpZUTJVOGh0WXlhYk5PcXZyUkJEdE5jQ216SmVSbk45MzY0ZUJZbWhCLUx4aXNuLTlQNE93X2wwUkdrY3BtbHBI?oc=5",
+      "fuente": "WAPA TV",
+      "fecha": "2026-12-09 07:11",
       "municipios": [
         "Canóvanas"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "Canóvanas"
+        "WAPA TV"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -726,7 +838,7 @@
         "Primera Hora"
       ],
       "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "ultima_verificacion": "2026-12-10T05:42:32.494271-04:00",
       "es_nueva": false
     },
     {
@@ -741,24 +853,8 @@
       "fuentes_origen": [
         "Es Noticia"
       ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Tres muertos y cuatro heridos tras balacera en una residencia en Canóvanas",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbHJ5M2hQWjNTeGlXZVZteWdIVF9zOVkweHoxYktyUkYtejZ4akRZdURrOVNjbUI1YURLLUZYRzJVV280ZDh2OUdyQll4bW9XM3o3LU9WanJaT0x5dW1OdHVTRHZxUm51cEg0dGV1VTVTbFdQU01qOEZIOVFEUFNSSjZ2eGxjaEdfdy1mM1M1WUZjUGxxeVdvczd0ZE5uejBYUGlPRDNGVjRwdGJfUnNQVnNQdFRiUVBuQ29mTDBKM2Y2WlR0blJ2QUVYeWzSAdQBQVVfeXFMTTdySzUzUUVUR2JDNlY1amVjWXJvTHhDTUNYNm5EY2d2UmkydkM2MjBWWWdBaXJQQnlwU3BZNU5HTnJuZXdtT3MxT2dDTzFKc09rLXA0VEw0UE9vUEdVbFBPN1RxTlZZSEtEUmhVRG9Ja0lXeWpFRU9UbU9NeXJBYUpfb205MXBGclRXRG16NHdZZWZkVUhBSTlGb0NxRVEtTFFJUzVuYll0N1lXMXNOd0FyOGx6SERSZGgtRGtDRVdDdU9NMjRHSDVmeXA3X0hRRkZlU0w?oc=5",
-      "fuente": "Canóvanas",
-      "fecha": "2026-12-09 06:23",
-      "municipios": [
-        "Canóvanas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Canóvanas"
-      ],
       "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "ultima_verificacion": "2026-12-10T05:42:32.494271-04:00",
       "es_nueva": false
     },
     {
@@ -773,8 +869,8 @@
       "fuentes_origen": [
         "Canóvanas"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -790,14 +886,30 @@
         "Radio Isla"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-10T05:45:30.991530-04:00",
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
-      "titular": "Masacre en Canóvanas deja tres hombres muertos y cuatro heridos de bala",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNanpLUUhtaS13TE5ON2dqYzBYVWRMNmdKS0xsVUR3VGc0eHp4WkNRWHRtQ0pyWFZ4aXQ4ZEFoZFc1Z3JMNGRzcmtlMDVXeVJEdE1fcXp1V2pzOUU1OVB0a19QSDhsVExoMUc1QWV4d2tfSk1lMTROODdLMHhibTlGWnhRblFzTEFCblRPS1JRcHdoRkNuNkR2ZWVQR05ncndqMEJYLVVxOWtjX1lVSGNwQzJUV2NhMTFlUXRDb0QyQ3RYMTRqcFhpQWZZQWY4bVE?oc=5",
+      "titular": "Entre familiares y amigos: víctimas de masacre en Canóvanas se conocían",
+      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWm02VzhFWnVtQU5BOXpYb2JNdWtibUtEcktHMXk4enhBekRzanVVWTc2NWZiZXd4NkpRUWZNX1FpcEFPQ1kyWG1yejJHUENCZ1liTDc0aEh6RGxWS3loQjB3SEpDVWIxZHFqYzgtSGstMXpuUUhHZG9BeVVpZTFoZnRhTjM3TGdTMW5wd0VNOXlZd1JnZDJTZU5QN29QaW9LNk5mcmhMSEpWNDRUOXhzUU9yQjItN0pLVkVucTdqWTJOelUwd0VCSkxVNHU4c1V5ZUpDZjdDcnNLUDZJSC1vVUxfbXR4dlU1?oc=5",
+      "fuente": "WAPA TV",
+      "fecha": "2026-12-09 06:02",
+      "municipios": [
+        "Canóvanas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "WAPA TV"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Reportan posible masacre en Canóvanas: tres muertos y varios heridos en violenta escena",
+      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaXBOVmZnM3VNbkFJcm5OemxHR2pBbkRUVGlmQ3liN3dGdHZQcVhpQjdZWkpDQnVsOU1LSjVkcG5FZ0ZHZlZ1VWZ5SHgtX0JiN2hMcE1fNGQxSFBNU3hJUU1nVmRCaGNDSnZuRHYzRzJBMVEycmt6MWNIUUJtWUpfN1hsdzJQTlpUTi0tWEd0UVhWRWVVLUM5V2tQWmVFTUhnMXZjSHpudU1Ld2RCM3RPM2lXMTkwRHQzbHVVRFBuUm15eWUweF9oYnRkSXB2NTdkbmYwN0R3?oc=5",
       "fuente": "Canóvanas",
-      "fecha": "2026-12-09 06:16",
+      "fecha": "2026-12-09 05:08",
       "municipios": [
         "Canóvanas"
       ],
@@ -805,8 +917,8 @@
       "fuentes_origen": [
         "Canóvanas"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     },
     {
@@ -821,8 +933,8 @@
       "fuentes_origen": [
         "FB - Caguas"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-10T01:56:17.008796-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-10T07:31:59.923278-04:00",
       "es_nueva": false
     }
   ]
