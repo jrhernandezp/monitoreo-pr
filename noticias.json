@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T04:02:46.807679-04:00",
+  "generated_at": "2026-12-15T07:42:40.790910-04:00",
   "interval_minutes": 5,
   "source_status": {
     "El Nuevo Día": "✅ OK",
     "NotiCel": "✅ OK",
     "Radio Isla": "✅ OK",
-    "Es Noticia": "❌ rate-limited/error: curl error: exit 22",
+    "Es Noticia": "❌ rate-limited/error: curl error: exit 28",
     "Telemundo PR": "✅ OK",
     "Walo Radio": "✅ OK",
-    "El Oriental": "❌ rate-limited/error: XML RSS/Atom malformado",
-    "PR es La Isa": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "El Oriental": "❌ rate-limited/error: timeout/error: <urlopen error timed out>",
+    "PR es La Isa": "❌ rate-limited/error: XML RSS/Atom malformado",
     "NELPR": "✅ OK",
     "San Juan": "✅ OK",
     "Carolina": "✅ OK",
@@ -68,6 +68,150 @@
   },
   "articles": [
     {
+      "titular": "Ingresan a prisión a hombre por violación a la Ley de Sustancias Controladas en Humacao",
+      "enlace": "https://waloradio.com/2026/12/15/ingresan-a-prision-a-hombre-por-violacion-a-la-ley-de-sustancias-controladas-en-humacao/",
+      "fuente": "Walo Radio",
+      "fecha": "2026-12-15 07:38",
+      "municipios": [
+        "Humacao"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Walo Radio"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Los Criollos vuelven a dominar a Ponce y llevan tres victorias al hilo",
+      "enlace": "https://noticel.com/deportes/20261215/los-criollos-vuelven-a-dominar-a-ponce-y-llevan-tres-victorias-al-hilo/",
+      "fuente": "NotiCel",
+      "fecha": "2026-12-15 07:34",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NotiCel"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Las Pollitas conquistan el campeonato del BSNF",
+      "enlace": "https://noticel.com/deportes/20261215/las-pollitas-conquistan-el-campeonato-del-bsnf/",
+      "fuente": "NotiCel",
+      "fecha": "2026-12-15 07:08",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NotiCel"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Denuncian que impiden a niños y jóvenes utilizar cancha en Trujillo Alto",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY2hTazZqVXdxZzU1cFNDMXE0YVViM0FESWEteC10T1lPRXV0RHFMUWJOaGNBVGpKTVpLaUlCVWpTeVpUQ0FqQ283aDZHVE1zVUo2OVU4c085VjBxYWZCYkNTaGc1cEhoQzM2RGZORHRodVVIdVQ3c29iY0hPZmZVZEdzZHFxRXdwdWhqVEFyb05UNV9XRTBtWFc4NEUwN2twQmxGQkxfZENiSkFCbFlocVRBYmQ4QV93dzlsYWVuMkZBWUR5TnpDbUJB0gHSAUFVX3lxTE1DUUk4dUtaTDVmdlUydW1QQzdQcmZVSDJ4eWNuZXBOSkI3ZFlnMHh3OC1kbjNJNWREbWQ4NlhERGU2V0xnLW1vdkJoaS0wOE5yTUtPc3pWVXZDZF9pTG14VkxTUHFJLWEwajFmZlZkRHhRQ1BtUE13R2xkMGluNjFGbUFZdnRvM3pIUlFBdUpleExrNHBYclNtdmFsMHh2aHZkWXR5UngxcHFHbFVEUXlPbTZIdG94RTBaeDhvWkNLZ1FtWEhDeUJnLXd2UWlmaTZkdw?oc=5",
+      "fuente": "Trujillo Alto",
+      "fecha": "2026-12-15 07:05",
+      "municipios": [
+        "Trujillo Alto"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Trujillo Alto"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Arrestan a cinco personas y ocupan drogas durante allanamiento en residencial de Fajardo",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYmJ5Wmo5VlhocjhoT1Z6eG9ab21wcm9SaHhfVTZhc3ZXSkF2aHAxWjk3d185YTZHZFpnWHVvbF9uNmVwZlR2V28yV2xXbDhHM2Y1SG85a3lCTENvUzByVTRVdmFncXNCelNXVEljaUxnYk5hQ0JNZDBmVF9WMnJlZEZYVndOYmZqLTY3YlZaZ2Q4VktZdUc2VFlwQ2VRdi1fZTQ3QVZtd3Y2Rk5iM1hmYTg5NW5uaGI4Ym9DNXJVcGQ3RmltbGc?oc=5",
+      "fuente": "TeleOnce",
+      "fecha": "2026-12-15 06:52",
+      "municipios": [
+        "Fajardo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "TeleOnce"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "FEMA aprueba $1.5 millones para fortalecer el Centro de Artes Ángel “Lito” Peña de Humacao",
+      "enlace": "https://waloradio.com/2026/12/15/fema-aprueba-1-5-millones-para-fortalecer-el-centro-de-artes-angel-lito-pena-de-humacao/",
+      "fuente": "Walo Radio",
+      "fecha": "2026-12-15 06:51",
+      "municipios": [
+        "Humacao"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Walo Radio"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Se espera otro día ventoso y con oleaje peligroso en las costas",
+      "enlace": "https://noticel.com/noticias/20261215/se-espera-otro-dia-ventoso-y-con-oleaje-peligroso-en-las-costas/",
+      "fuente": "NotiCel",
+      "fecha": "2026-12-15 06:41",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NotiCel"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Arrestan a cinco personas e intervienen con menores en allanamiento en Fajardo",
+      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaVZLeDROMlRYeTNwWDJRWHhKMkVvZjFiaVZGTExxUU95bUZZMXhvcklYNENlLVRvN1F1cDcyRHBaZmJTb18ycVJHRGJ1dk9FNF9jSy1jRXJINEtLWXY0UmE2THBOMU03ZGpONDQ5dktFbHpGOTRYUHYybHkzUUk5dlJLVkVfckNldkF5dGE0QVpsckI2dWdvTkxWbUhXSTRfX2dZaVExZUo1ekR5UmR4ZlpTaHo1Vjg5MTYwU2pMbm0yNUdlOHNwRTFydTlId25uZmfSAdoBQVVfeXFMUENZNWJkMVJ1cmhxSGNoQ2JMWWhtYWFsNnlCdDg4S2h5aENmajJENmhuT25LSmE1d0FmcmJpc0J4ZnZoNWwwN0NWeW5NZGV1RXRnc3N0eVdKalhiRjBlbkdncTFTOHZIcUY2RjJMZVFGMDM3MFVxVTZkUTlTSzVHc3NrTVBOWkF6ejFHbFo5cVFoWEhPdkp3aDVtVFNJUU5vd2xQbUdsM3lrOTdFdVB4bWItR3M2bXJwLUZ1NXVSLU1qbk43Tk5iUXJ6M3Q0bHBRUjRObl9JbFcxcmc?oc=5",
+      "fuente": "Fajardo",
+      "fecha": "2026-12-15 06:41",
+      "municipios": [
+        "Fajardo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Fajardo"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Gilberto Santa Rosa anuncia nueva gira mundial para celebrar sus 50 años de carrera",
+      "enlace": "https://noticel.com/entretenimiento/20261215/gilberto-santa-rosa-anuncia-nueva-gira-mundial-para-celebrar-sus-50-anos-de-carrera/",
+      "fuente": "NotiCel",
+      "fecha": "2026-12-15 06:26",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NotiCel"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": true
+    },
+    {
       "titular": "Yanquiel Fernández pega jonrón por cuarta noche seguida en victoria de los Criollos",
       "enlace": "https://www.elnuevodia.com/deportes/beisbol/notas/yanquiel-fernandez-pega-jonron-por-cuarta-noche-seguida-en-victoria-de-los-criollos/",
       "fuente": "El Nuevo Día",
@@ -80,8 +224,8 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "¡Reconquista de las Pollitas! Isabela vuelve a reinar en el BSNF tres décadas después",
@@ -96,8 +240,8 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "LUMA pide revisar más de $100 millones en gastos adicionales de Genera PR antes de ajustar la factura de luz",
@@ -112,8 +256,8 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "🎄 De comunidad en comunidad, nuestras trullas navideñas continúan llevando música, alegría e ilusión a los hogares de Cataño. \n\n¡Qué bonito se vive la Navidad en Cataño! 🎅🏻🤴🏻🤴🏿🤴🏼",
@@ -128,8 +272,8 @@
         "FB - Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Culebra encabeza la lista con apenas 611 participantes, mientras el programa atiende a más de 1.2 millones de personas en toda la Isla.",
@@ -144,8 +288,8 @@
         "FB - Culebra"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "🚀🌕 ¡De Ceiba a la Luna! El talento boricua vuelve a destacarse.\n\n🇵🇷 Estudiantes puertorriqueños recibieron importantes reconocimientos por un proyecto de base lunar.\n\n👏 Descubre su historia en el primer comentario. #directoysinfiltroap",
@@ -160,8 +304,8 @@
         "FB - Ceiba"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Euforia entre fanáticos de Isabela y Caguas a horas del decisivo partido de la final del BSNF",
@@ -176,8 +320,8 @@
         "TeleOnce"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "En funciones el nuevo cuartel municipal de San Juan",
@@ -192,24 +336,8 @@
         "San Juan"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "No ha lugar a petición del gobierno para que no se le pagaran $142 millones a LUMA",
-      "enlace": "https://noticel.com/ultima-hora/20261214/no-ha-lugar-a-peticion-del-gobierno-para-que-no-se-le-pagaran-142-millones-a-luma/",
-      "fuente": "NotiCel",
-      "fecha": "2026-12-14 17:50",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "NotiCel"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Municipio de Loíza",
@@ -224,8 +352,8 @@
         "FB - Loíza"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Nidsa Diaz Rodriguez Obituario - Canovanas, PR",
@@ -240,7 +368,23 @@
         "Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Guardia jubilado narra cómo ocurrió agresión en el parking de Carolina",
+      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcThCZXUxZUluSGUxSGl3Umx4dFFaNm5xVW0yTHhWWXM3MlgtMG1KZlMzakM0U3NXc0t2LXBpMEIteVNGai12QVVfUVlnRHZOZlY0TDNSTkJWTVdQb01kZm9sSUI0eGhneDV3SW9XaXc2bFZjdkxyV2ZyVTlvTV9iUkFZSVJndWM1WnBFMElmcTl0TXpLYWNjUWZ0Tmp2aUJNWnV1VUpqV2wxUUNDekczS0NXT3YzMHBlcDFKaXFWSnZ0bUtvbVNfeDR6QW9fSFhuUXk2YUx5NjhzMjk4XzJiQU03TUo3RE0?oc=5",
+      "fuente": "WAPA TV",
+      "fecha": "2026-12-14 17:29",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "WAPA TV"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
       "es_nueva": true
     },
     {
@@ -257,8 +401,8 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Gracias a jayfonsecapr y al equipo de #LosDatos por darle espacio a las buenas noticias basadas en hechos. \n\nEn un entorno informativo tan complejo, contar con plataformas de análisis riguroso que visibilizan el impacto real de la ciencia ciudadana es fundamental. \n\nEse respaldo nos impulsa en nuestra meta de proteger cada nido en San Juan rumbo al 2027. ¡Seguimos trabajando por nuestras playas de anidación y patrimonio ambiental! \n\n#jayfonseca",
@@ -273,8 +417,8 @@
         "Jay Fonseca"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Municipio de Carolina fortalece el Sistema de Transportación SITRAC - Foro Noticioso Puerto Rico",
@@ -289,8 +433,8 @@
         "Carolina"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Citan a dos sospechosos por agresiones contra hombres en centros comerciales de Carolina",
@@ -305,8 +449,8 @@
         "TeleOnce"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Frente Amplio de Acción Social reclama un regreso seguro a clases para los estudiantes afectados  de escuela en Humacao",
@@ -321,24 +465,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Exigen a Educación a actuar ante alegados casos de acoso escolar y racismo en escuela de Humacao",
-      "enlace": "https://noticel.com/ultima-hora/20261214/exigen-a-educacion-a-actuar-ante-alegados-casos-de-acoso-escolar-y-racismo-en-escuela-de-humacao/",
-      "fuente": "NotiCel",
-      "fecha": "2026-12-14 15:54",
-      "municipios": [
-        "Humacao"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "NotiCel"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Gobernadora mantiene sin cambios las tarifas del transporte marítimo a Vieques y Culebra hasta mayo de 2027\n\n14 DIC 2026- Con el propósito de proteger el bolsillo de los residentes, visitantes y comerciantes de las islas municipio, la gobernadora Jenniffer González Colón emitió la Orden Ejecutiva 2026-058, mediante la cual aplaza hasta el 31 de mayo de 2027 la implementación del ajuste tarifario del servicio de transporte marítimo a Vieques y Culebra.\n\nEsta extensión de tiempo permitirá completar el proceso de registro de los residentes de las islas municipio, los comerciantes bona fide, los empleados que laboren en la construcción y el desarrollo de proyectos financiados con fondos públicos federales o estatales, así como cualquier ciudadano que preste servicios esenciales a las islas municipio; y la implementación operacional del sistema tarifario dispuesto en el Reglamento 9682 de la Autoridad de Transporte Integrado de Puerto Rico (ATI).\n\nLa Orden Ejecutiva permite mantener vigente",
@@ -354,8 +482,8 @@
         "FB - Vieques"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Ingresan a prisión a residente de Humacao por presunta agresión con un destornillador en Santurce",
@@ -370,8 +498,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "LUMA anuncia trabajos programados en Vieques, Culebra y municipios de la región este",
@@ -387,8 +515,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Hombre de Gurabo es ingresado a prisión por posesión de sustancias controladas",
@@ -403,8 +531,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Asesinan a un hombre en Fajardo",
@@ -419,24 +547,8 @@
         "Fajardo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Tiempo en Esperanza Comunidad, Vieques por horas",
-      "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wSG5uVjB4TFVVdXBMRDQtbHZyZXZLNkxEUUxjYVZ4d1VmVTBBYzVUaUdhQzRmazRlVWZob1hPam5va29SSDhPZWNTRHhJTE9KZVFtTmRvU3pSYmJRZHpnRU05bTF0bTVRYWY3djNSUGw5dw?oc=5",
-      "fuente": "Vieques",
-      "fecha": "2026-12-14 12:56",
-      "municipios": [
-        "Vieques"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Vieques"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Identifican a joven de 21 años fallecido en accidente de motora",
@@ -451,8 +563,8 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Discusión en estacionamiento de centro comercial termina en agresión a adulto mayor",
@@ -467,8 +579,8 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Por cuarto día consecutivo: buzos continúan búsqueda de armas vinculadas a masacre en Canóvanas",
@@ -483,8 +595,8 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Balean mujer frente a un motel",
@@ -499,8 +611,8 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Estudiantes del CROEC de Ceiba logran doble reconocimiento en competencia internacional de ingeniería espacial",
@@ -515,8 +627,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Dos agresiones captadas en vídeo en centros comerciales de Carolina",
@@ -531,8 +643,8 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "¿Pollitas o Criollas? Isabela y Caguas se juegan la corona este lunes en el “Buga” Abreu",
@@ -547,8 +659,8 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Policía investiga agresión en medio de altercado de tránsito en Carolina",
@@ -563,8 +675,8 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Hombre golpea a otro que le tocó bocina en un centro comercial en Carolina",
@@ -579,8 +691,8 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "P.E.C.E.S. celebrará su 41.ª Asamblea Anual Comunitaria en Humacao",
@@ -595,24 +707,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Gracias a El Vocero de Puerto Rico por esta nota cubriendo nuestra visión para los 3 equipos en Caguas 🔥🏀",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTENabWt1VHN0M2hjQV90SlFXVU91T0dJRTFfMVhRUXhDZjd5X01kRDFwVzRXQ3o0VmF5eEJNTHlGalgzeU9GNkFranR6blJ6WTQ2dGpTWkxKTU9CMGR5M3RERTZOa0xidHhxcmozVUpIY2ZfcnJnTWJ0R19URkFnTUFiR1YzZTdQOURzdU9Rb2NsWUM4cTdWQU5TNjYxT0JWWTF2cHBoZ0t1YzliZ1NaZmZsdWpHWXRCV2dRT0o4bTNydFJSa1FRQWlnYTcyTmlYNV9nN0tuUUJCWHZackFTNU1CX0dIZ0ppZ0E?oc=5",
-      "fuente": "FB - Caguas",
-      "fecha": "2026-12-14 10:59",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Caguas"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Meteorología extiende advertencia de vientos fuertes",
@@ -627,12 +723,12 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "𝐅𝐎𝐓𝐎𝐒 𝐂𝐎𝐍 𝐒𝐀𝐍𝐓𝐀 | 𝐋𝐀 𝐌𝐀𝐆𝐈𝐀 𝐃𝐄 𝐋𝐀 𝐍𝐀𝐕𝐈𝐃𝐀𝐃 𝐄𝐍 𝐅𝐀𝐉𝐀𝐑𝐃𝐎\n\nEl Municipio Autónomo de Fajardo, su alcalde, Hon. José Aníbal “Joey” Meléndez Méndez, y la primera dama, Yarenis M. López De Jesús, te invitan a disfrutar de esta hermosa oportunidad de compartir con Santa Claus y llevarte un recuerdo especial de esta temporada navideña.\n\nTe esperamos en las siguientes fechas y localidades:\n\n📍 DOMINGO, 6 DE DICIEMBRE\n🕔 5:00 p.m. – 9:00 p.m.\n🎄Festival Gastronómico y Artesanal Arepa Caridura\n(Parque Pasivo, Las Croabas)\n\n📍SÁBADO, 12 DE DICIEMBRE\n🕘 9:00 a.m. – 1:00 p.m.\n🎄Día Familiar Navideño\n(Centro 2Gen y Biblioteca Municipal; Ricardo S. Belaval)\n\n📍 MARTES, 15 DE DICIEMBRE\n🕘 9:00 a.m. – 1:00 p.m.\n🎄Vestíbulo (Casa Alcaldía)\n\n¡Retrátate con Santa Claus y recibe este lindo recuerdo directamente en tu teléfono inteligente!\n\n¡Celebremos juntos la alegría, la ilusión y la magia de la Navidad en Fajardo!",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdThVNHFwZGhHYkt1Xy01cGVDVG9aVXNBUC00TFlZaldTVHUwTVkzcXJaWWJobVY4OERycmtGOERrbzcwajNCWl9YZi1tMFBOWGRobjk4UDNDSWNOQng3R0FXb3FvYjNUUnNpYlhiY1ZLZmR0UVpNbW1jelkxMVBXUXFNZHdvUWdsSVhFZ2Fka0JrRXpxTU1pNTVWM29nRVVCYzU4STRMYUgySjV5UDQ3Y0RScG1hR2dSV2F2N1BlUThkZHN2OWVfTFNvQkJuTlViel83eEJhbTdTajJWZlRpc19R?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcUhYbjJhTDR4Y2hrVXZTa2dneE1ueUN1Z2gzdnBjZFRUcmY5TzRhQVk0bTBoMG9CZUxydVVqUFRRMnh2cmc4Q2Jvb0x1NXpnS3Y0ZkMtcHFiWUlldUQxZlB1VlJtd3JPbTQ3UVlydURLSzBxZ2VoZUVzUnJCazY0SEFVb1k3b3RzejQ1RUQ1QVBpak5TdXVJMk1ETE5sRGxtR0xZblZ5SUVZT3ozQ01PS2NQZ0ltRFR2b1A0U0dlc3c4T2I0NW9VQldPY2sxSnZkQW9iRmk5cXlEcVJCOS1yX0pQcGtNMC1ybjFPWllfWG5Ha0U?oc=5",
       "fuente": "FB - Fajardo",
       "fecha": "2026-12-14 10:19",
       "municipios": [
@@ -643,8 +739,8 @@
         "FB - Fajardo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Agreden a sexagenario en altercado de tránsito en Plaza Carolina",
@@ -659,24 +755,8 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Policía busca sospechosos de robo en farmacia de Caguas",
-      "enlace": "https://waloradio.com/2026/12/14/policia-busca-sospechosos-de-robo-en-farmacia-de-caguas/",
-      "fuente": "Walo Radio",
-      "fecha": "2026-12-14 09:27",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Walo Radio"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Investigan si mujer baleada frente a motel en Caguas era el objetivo del ataque",
@@ -691,8 +771,8 @@
         "TeleOnce"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Investigan muerte de enfermera en Loíza",
@@ -707,8 +787,8 @@
         "Loíza"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Balean a joven que habría ido a buscar a un amigo en motel de Caguas",
@@ -723,24 +803,8 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Mujer resulta herida de bala en el cuello durante ataque a tiros en Caguas",
-      "enlace": "https://waloradio.com/2026/12/14/mujer-resulta-herida-de-bala-en-el-cuello-durante-ataque-a-tiros-en-caguas/",
-      "fuente": "Walo Radio",
-      "fecha": "2026-12-14 09:00",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Walo Radio"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Balean a joven de 24 años frente a Motel en Caguas",
@@ -771,8 +835,8 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "[LOÍZA] MUNICIPIO  RECIBE A VITRINA SOLIDARIA PARA TALLER DE DESARROLLO DE PEQUEÑOS NEGOCIOS.\n\nLa alcaldesa de Loíza, Julia Nazario Fuentes, agradeció a todo el componente de Vitrina Solidaria por la reciente visita el Centro Esperanza, para la presentación del taller ‘Conoce a tu Cliente’, impartido por la experta en mercadeo Emily Colón. “Como parte de las alianzas que hacemos en el Municipio, abrimos las puertas a Vitrina Solidaria, que potenció el interés de los asistentes en temas de desarrollo de negocios. La educación empresarial de calidad, útil y libre de costo a emprendedores, es valiosa y grandemente apreciada por nosotros”.\n\nNazario Fuentes destacó la generosa aportación de la gerencia y personal del Centro Esperanza, que acogió este encuentro. Añadió que el componente de Vitrina Solidaria se está preparando para los próximos talleres de enero, y exhortó a estar atentos a las redes sociales para aprobechar las próximas convocatorias!  \n\nEl Programa de Apoyo Técnico para Emp",
@@ -787,8 +851,8 @@
         "FB - Loíza"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Motorista presuntamente rebasa luz roja y choca contra auto en San Juan",
@@ -803,8 +867,8 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Recuperan arma presuntamente vinculada a masacre en Canóvanas",
@@ -819,8 +883,8 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Imputan hombre por delitos sexuales contra menor durante una década en Luquillo",
@@ -835,8 +899,24 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
+    },
+    {
+      "titular": "Tiempo en Esperanza Comunidad, Vieques por horas",
+      "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wSG5uVjB4TFVVdXBMRDQtbHZyZXZLNkxEUUxjYVZ4d1VmVTBBYzVUaUdhQzRmazRlVWZob1hPam5va29SSDhPZWNTRHhJTE9KZVFtTmRvU3pSYmJRZHpnRU05bTF0bTVRYWY3djNSUGw5dw?oc=5",
+      "fuente": "Vieques",
+      "fecha": "2026-12-14 07:17",
+      "municipios": [
+        "Vieques"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Vieques"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Mini Chef Trópiko Edición Navideña in Caguas, Puerto Rico on Dec 22, 2026",
@@ -851,8 +931,8 @@
         "FB - Caguas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Una cita con la historia para las Pollitas de Isabela y las Criollas de Caguas",
@@ -867,8 +947,8 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Tres franquicias bajo una misma sombrilla: La ambiciosa apuesta deportiva de Caguas",
@@ -883,24 +963,8 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
-    },
-    {
-      "titular": "Municipio Autónomo de Cataño (@catano) - Информације | Фејсбук",
-      "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4taFBVRjNxb2FGYWlaWndENmtaa296Vk5FYmlzaDZPbzg5NlpPa09tUWVHbU1iNXBYeEFTYi0wMW1WOVpmdU9feHR0cjdJWFB0Vm9KTHZHZFRma1IxaFlaZQ?oc=5",
-      "fuente": "FB - Cataño",
-      "fecha": "2026-12-14 00:37",
-      "municipios": [
-        "Cataño"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Cataño"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-15T04:02:46.811764-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-15T07:42:40.794099-04:00",
+      "es_nueva": false
     }
   ]
 }
