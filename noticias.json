@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T07:39:38.664349-04:00",
+  "generated_at": "2026-12-18T07:53:31.144207-04:00",
   "interval_minutes": 5,
   "source_status": {
     "El Nuevo Día": "✅ OK",
@@ -10,7 +10,7 @@
     "Telemundo PR": "✅ OK",
     "Walo Radio": "✅ OK",
     "El Oriental": "❌ rate-limited/error: XML RSS/Atom malformado",
-    "PR es La Isa": "❌ rate-limited/error: XML RSS/Atom malformado",
+    "PR es La Isa": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "NELPR": "✅ OK",
     "San Juan": "✅ OK",
     "Carolina": "✅ OK",
@@ -52,7 +52,7 @@
     "El Nuevo Día (GN)": "✅ OK",
     "El Vocero (GN)": "✅ OK",
     "WAPA TV": "✅ OK",
-    "NotiUno": "✅ OK",
+    "NotiUno": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "WKAQ 580": "✅ OK",
     "TeleOnce": "✅ OK",
     "Xposed Magazine": "✅ OK",
@@ -68,6 +68,38 @@
   },
   "articles": [
     {
+      "titular": "Arrestan a mujer por presunta agresión con arma blanca en Humacao",
+      "enlace": "https://waloradio.com/2026/12/18/arrestan-a-mujer-por-presunta-agresion-con-arma-blanca-en-humacao/",
+      "fuente": "Walo Radio",
+      "fecha": "2026-12-18 07:50",
+      "municipios": [
+        "Humacao"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Walo Radio"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Hombre muere atropellado en Río Grande",
+      "enlace": "https://noticel.com/ultima-hora/20261218/hombre-muere-atropellado-en-rio-grande/",
+      "fuente": "NotiCel",
+      "fecha": "2026-12-18 07:31",
+      "municipios": [
+        "Río Grande"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NotiCel"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
+      "es_nueva": true
+    },
+    {
       "titular": "Secretario de Hacienda presenta su renuncia efectiva de inmediato",
       "enlace": "https://radioisla.tv/secretaria-de-la-gobernacion-recibe-la-renuncia-del-secretario-de-hacienda/",
       "fuente": "Radio Isla",
@@ -80,7 +112,7 @@
         "Radio Isla"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -95,9 +127,9 @@
       "fuentes_origen": [
         "NotiUno"
       ],
-      "conservada": false,
+      "conservada": true,
       "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
-      "es_nueva": true
+      "es_nueva": false
     },
     {
       "titular": "Peatón fallece tras ser atropellado en Río Grande",
@@ -113,7 +145,7 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -129,7 +161,7 @@
         "Trujillo Alto"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -145,23 +177,7 @@
         "Radio Isla"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Se tumban $1,200: Investigan robo a mano armada en una gasolinera de Trujillo Alto",
-      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVjZfZmJ1b2tDRE5XbEdWUWNrYmlKMFFtWkxQSzNBcU4zeE03NVFRU1lEbVExR09yb2lUOXpzWExvWXF6T1lMN3ZuNjJodk1lR2hrbVJZMTRmLUlScEFiRjUyOFd0ei1ldDVoVnNlRjEyeS0yYzhRYWU0ZV9sb01LYVpnQ1BVY3BHT0t6UUItOVRXVjNJSGRiVGZuTlVmV0lNR210blE0V2xQQVpWMXQtemV3bU84OGRJOFJPTW9EX29lOVF1OWhpczJGRzRUTE1PdzlwUTRkVENrVWxmRm5Kd3Rrd252cWZ3ZWRBemJRemxqeWNUZFlNTEdtUdIBgAJBVV95cUxNRnZEc2NVdTNMQUFPandWVDV5dUdNbU5iQnpORUp5Ml9ER0RVOGw4eUUtOWprLWVmVFFaVXhWalF4cjdHMWhVbUZmUnBWYVpoUVU3d3BaWjMwb2dSN05vSmNyUmRkUEpLZGMtWnVCbl9oNmt4Q2dZbWI4SXM1ZWgyREZOcWZyR0pfeG04VDhUVm90ZXRhcXVmV1ZtcmJKVTdhRG02ZHpoc283aHhTSWs2SWk2djdxdWpsdmlIYzE1eXd6UFgwc2pFY2RQaDFxTTRpTmx3eGtScUFEQzF5TWMyVlFDUVlMVHRYM2lpeTM5NU5IYjd4VGR6M1JHZVNKbjkz?oc=5",
-      "fuente": "El Vocero (GN)",
-      "fecha": "2026-12-18 06:10",
-      "municipios": [
-        "Trujillo Alto"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "El Vocero (GN)"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -179,8 +195,24 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
+    },
+    {
+      "titular": "Investigan robo en una gasolinera en Trujillo Alto - Foro Noticioso Puerto Rico",
+      "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HYkpKYk82WXBKeGdDZEhmbDQ2Z0JkMmJhZFNqNTllbkdBdjdZSllGdUktN3lCejlwcEZz?oc=5",
+      "fuente": "Trujillo Alto",
+      "fecha": "2026-12-18 05:50",
+      "municipios": [
+        "Trujillo Alto"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Trujillo Alto"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Gigantes son el primer equipo en ponchar el pase a la postemporada del béisbol invernal",
@@ -195,7 +227,7 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -211,7 +243,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -228,7 +260,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -244,7 +276,7 @@
         "Río Grande"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -261,7 +293,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -279,7 +311,7 @@
         "FB - Luquillo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -296,7 +328,7 @@
         "TeleOnce"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -313,7 +345,7 @@
         "TeleOnce"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -329,7 +361,7 @@
         "FB - Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -345,7 +377,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -361,7 +393,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -377,7 +409,7 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -393,7 +425,7 @@
         "FB - Culebra"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -409,7 +441,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -425,12 +457,12 @@
         "Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
-      "titular": "Municipio Autónomo de Naguabo",
-      "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT2hBaWl0ZmlrdUdCdk1rWHNiS2NhRGtUNHRmNEY0Z3JXaFdMdFdkNTdpdDBqZHc4OUM5d0EwNFQ5SzdZbG9MYUhBalVCMmhleHRvTE1mR01xbVpqc2w2LThOTFJMQzQ5Nk80bm9DUjl6V1hkc1BQQjYxVnhvT0NxQ0p3?oc=5",
+      "titular": "🎄 ¡Las Trullas... - Municipio Autónomo de Naguabo",
+      "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWXJtdXN3M1dMNmVkM1Npa2xhWjJLdXZmY1ZLVHREUDRENVFPSnlTajNjMU5PWFItclJFRFZyNjdyNW9fV0NPX1k3MEZFQ29kdzlyRWlmdjk1MXdlWm9fd3VjbndlODZPUWFrS2xMMlNPRy1UZ1pUTHphS0FVUTJuRmtB?oc=5",
       "fuente": "FB - Naguabo",
       "fecha": "2026-12-17 14:03",
       "municipios": [
@@ -441,7 +473,23 @@
         "FB - Naguabo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "♟️❤️ En Caguas, los... - William Miranda Torres - Alcalde",
+      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXg5cnNlOTd3Qk9WbnNuNnZiVGxLVUdFZ3N5eFd1QXpLRlpqc1VYRzhfbFRTTUQyQV93Z1BCT2ozLXdIRFd3SmI0N1RMOEdkdVFPOW11VFp0YnVfdGpNQWFJMWFWRDdJZVZQTlB2UXo5RDVpdENaTW40b3htRDNiQ2gtTQ?oc=5",
+      "fuente": "William Miranda",
+      "fecha": "2026-12-17 13:58",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "William Miranda"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": true
     },
     {
@@ -457,7 +505,7 @@
         "Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -473,23 +521,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "🏐 ¡Canóvanas debutó con victoria en Volicom!\n\nNuestras jugadoras del Programa Municipal de Voleibol remontaron tras perder el primer set y cerraron el partido con un 15-5 en el tercero. En el primer reporte de la categoría 13U Femenino (Desarrollo), nuestro equipo aparece como Programa M entre los 10 destacados y lidera la tabla con 2.25 puntos por turno de saque.\n\n¡Felicidades a nuestras jugadoras y a su equipo de entrenadores! Gracias a las familias que las acompañan y las alientan desde las gradas. ¡Canóvanas es más! 💜\n\n#CanóvanasEsMás #VidaSaludable",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYkZGdFVwRl90bFNRWFBSMG5JMWtRWTh3LUlQWUJoekx3bzFIWmwyYnpPSXRxdklyV1RDMTFROERxY051ZVRaaEpzQnEwVC1ZQy1WMWt2VjhoWmdqaFl5RExxS0NHaEZmR0tZRWUyT2ltLTdlRWZsZV9hR0JMUHl0Z3hWWW1kbGl6ZkNrUGtRX1BIM2htSTRkdUxOX0VCTUUwbV9mTEZxVENCUTVrX19UeEdEYUJQVEd4Q2dTcUM3bjFaN3h5WmdDa2M2UUpyXzRzZy1pN2x1akZOMHVjRTl3ZVhUV0RiLWZqaHhvYTBaMA?oc=5",
-      "fuente": "FB - Canóvanas",
-      "fecha": "2026-12-17 13:02",
-      "municipios": [
-        "Canóvanas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Canóvanas"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -505,7 +537,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -521,7 +553,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -537,7 +569,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -553,7 +585,7 @@
         "Trujillo Alto"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -569,7 +601,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -585,7 +617,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -601,7 +633,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -617,7 +649,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -633,7 +665,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -649,7 +681,7 @@
         "FB - Río Grande"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -665,7 +697,7 @@
         "FB - Naguabo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -681,7 +713,7 @@
         "FB - Fajardo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     },
     {
@@ -697,7 +729,7 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-18T07:39:38.667393-04:00",
+      "ultima_verificacion": "2026-12-18T07:53:31.149134-04:00",
       "es_nueva": false
     }
   ]
