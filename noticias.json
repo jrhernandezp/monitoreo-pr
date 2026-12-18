@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T16:51:12.260743-04:00",
+  "generated_at": "2026-12-17T20:08:34.707709-04:00",
   "interval_minutes": 5,
   "source_status": {
     "El Nuevo Día": "✅ OK",
     "NotiCel": "✅ OK",
     "Radio Isla": "✅ OK",
-    "Es Noticia": "❌ rate-limited/error: curl error: exit 28",
+    "Es Noticia": "❌ rate-limited/error: curl error: exit 22",
     "Telemundo PR": "✅ OK",
     "Walo Radio": "✅ OK",
-    "El Oriental": "❌ rate-limited/error: timeout/error: <urlopen error timed out>",
+    "El Oriental": "❌ rate-limited/error: XML RSS/Atom malformado",
     "PR es La Isa": "❌ rate-limited/error: XML RSS/Atom malformado",
     "NELPR": "✅ OK",
     "San Juan": "✅ OK",
@@ -39,7 +39,7 @@
     "FB - Naguabo": "✅ OK",
     "FB - Humacao": "✅ OK",
     "FB - Caguas": "✅ OK",
-    "FB - Cataño": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "FB - Cataño": "✅ OK",
     "FB - Vieques": "✅ OK",
     "FB - Culebra": "✅ OK",
     "Gobierno PR": "✅ OK",
@@ -53,11 +53,11 @@
     "El Vocero (GN)": "✅ OK",
     "WAPA TV": "✅ OK",
     "NotiUno": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
-    "WKAQ 580": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "WKAQ 580": "✅ OK",
     "TeleOnce": "✅ OK",
     "Xposed Magazine": "✅ OK",
     "NotiCentro WAPA": "✅ OK",
-    "Telenoticias": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "Telenoticias": "✅ OK",
     "Telemundo FB": "✅ OK",
     "Las Noticias T11": "✅ OK",
     "Moluscotv": "✅ OK",
@@ -67,6 +67,71 @@
     "En Contacto 787": "✅ OK"
   },
   "articles": [
+    {
+      "titular": "Javier Báez juega por una causa: brindar hogares dignos a familias puertorriqueñas",
+      "enlace": "https://www.elnuevodia.com/deportes/beisbol/notas/javier-baez-juega-por-una-causa-brindar-hogares-dignos-a-familias-puertorriquenas/",
+      "fuente": "El Nuevo Día",
+      "fecha": "2026-12-17 17:57",
+      "municipios": [
+        "Río Grande"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Nuevo Día"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Aprueban leve reducción en la factura de energía eléctrica",
+      "enlace": "https://nelpr.com/2026/12/17/aprueban-leve-reduccion-en-la-factura-de-energia-electrica/",
+      "fuente": "NELPR",
+      "fecha": "2026-12-17 17:41",
+      "municipios": [
+        "San Juan"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NELPR"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "¿Descanso o ritmo de juego? El dilema de cara a las semifinales del voleibol superior masculino",
+      "enlace": "https://www.elnuevodia.com/deportes/voleibol/notas/descanso-o-ritmo-de-juego-el-dilema-de-cara-a-las-semifinales-del-voleibol-superior-masculino/",
+      "fuente": "El Nuevo Día",
+      "fecha": "2026-12-17 17:00",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Nuevo Día"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Vandalizan dos salones de una escuela en Carolina",
+      "enlace": "https://www.elnuevodia.com/noticias/seguridad/notas/vandalizan-dos-salones-de-una-escuela-en-carolina/",
+      "fuente": "El Nuevo Día",
+      "fecha": "2026-12-17 16:59",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Nuevo Día",
+        "El Nuevo Día (GN)"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": true
+    },
     {
       "titular": "Alcaldesa de Naguabo reclama acción del DRD ante retrasos en la demolición del parque de pelota",
       "enlace": "https://waloradio.com/2026/12/17/alcaldesa-de-naguabo-reclama-accion-del-drd-ante-retrasos-en-la-demolicion-del-parque-de-p/",
@@ -80,8 +145,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Cataño implementa medidas para reducir el consumo de agua ante descenso de La Plata",
@@ -96,8 +161,8 @@
         "Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Cataño activa plan para reducir el consumo de agua ante descenso del embalse La Plata",
@@ -112,8 +177,8 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": false
     },
     {
       "titular": "“El tiempo le dio la razón”: Jenniffer González reaccionó tras la Opfei no formular cargos contra Ciary Pérez Peña",
@@ -128,8 +193,8 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Cataño implanta plan para la reducción de consumo de agua",
@@ -144,8 +209,8 @@
         "Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Imponen fianza de $50,000 a hombre de 76 años por violación a la Ley 54",
@@ -160,8 +225,8 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": false
     },
     {
       "titular": "🏐 ¡Canóvanas debutó con victoria en Volicom!\n\nNuestras jugadoras del Programa Municipal de Voleibol remontaron tras perder el primer set y cerraron el partido con un 15-5 en el tercero. En el primer reporte de la categoría 13U Femenino (Desarrollo), nuestro equipo aparece como Programa M entre los 10 destacados y lidera la tabla con 2.25 puntos por turno de saque.\n\n¡Felicidades a nuestras jugadoras y a su equipo de entrenadores! Gracias a las familias que las acompañan y las alientan desde las gradas. ¡Canóvanas es más! 💜\n\n#CanóvanasEsMás #VidaSaludable",
@@ -176,24 +241,24 @@
         "FB - Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": false
     },
     {
-      "titular": "Cataño pone en marcha un plan de reducción de agua potable",
-      "enlace": "https://noticel.com/ultima-hora/20261217/catano-pone-en-marcha-un-plan-de-reduccion-de-agua-potable/",
-      "fuente": "NotiCel",
-      "fecha": "2026-12-17 12:17",
+      "titular": "VIDEO: Negocio en Fajardo denuncia que mujer entró a cuarto de seguridad y presuntamente orinó sobre los equipos",
+      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYlA5NWhuQUZBeFQxRmFKYUVCOEJXNEl6cUtlaVl5NmlNMlM0T05BQzk3MWhoMmQ5YmdFc1lqc290aG9lNjFadG9zM2FDV3BPZ3NyT0RkQ0Rrejh4SUxsLVhlSGV4WUFJcWl4ZW9XdkR2RGtBMVJrTzVvRnVJWW94NU5UVzVqbTd3ZUkwSENJN2s4M3k1ZnhjNGVlRDZuVFc3ejJrMC1JTUplU1dsS3JpbHNpTDhGOEdVQ0xEMnRVNjdjVjJEVElPeGs0SlNLZ1pUdWNocTRzcFF4SmYtY3RqU2VSeHl0QmxMTlJxNzFzcWJKbktnWFZ1c05Xd0lPMmdGRTljQkN5TUnSAY4CQVVfeXFMTlMzRlROc2dIbGdqa1Z4MmNGdENMeEx1OEJ1cFlIZVduUzIzT3dzMWhaUDJrb1dyU2NYZ0ItS2R5QTAyRU9KdWwxOHVjQ2ZmMUVBMnNnaG1FLVNHVmJMdmJNb01adEZmUU4ybE9QeE1Da19DWjRjbnFTQWdYY0RheDRubjJuZzFWVXVTWnUyYVRKRzExZFpZaGVLV1ZYemRTZ0NyMS03dWFIcFpzVDl3UEItV0t1NVJva1hlSHRybFByaGNNQnh2cmFPaGtkN3BCaDZ6eDMwVmUwYi1kam9TWWpGQmhZWTNQTEt0MzBqRW1wbTNDek9xelZBSURJX2hfdW1hTm9LdWVjbTk2ODVR?oc=5",
+      "fuente": "El Vocero (GN)",
+      "fecha": "2026-12-17 12:53",
       "municipios": [
-        "Cataño"
+        "Fajardo"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "NotiCel"
+        "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
-      "es_nueva": false
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Encarcelan a hombre por presuntamente agredir a su hermano y a su madre en Fajardo",
@@ -208,7 +273,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -224,7 +289,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -240,7 +305,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -272,7 +337,7 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -288,7 +353,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -304,7 +369,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -336,8 +401,8 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Arrestan a mujer, su hermana y su esposo convicto a nivel federal en San Juan",
@@ -352,8 +417,24 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
+    },
+    {
+      "titular": "AVISO IMPORTANTE|| Naguabo en Ruta\n\nEl Municipio Autónomo de Naguabo informa a la ciudadanía que el servicio de transporte colectivo Naguabo en Ruta estará operando hoy jueves, 17 de diciembre de 2026 en el horario de 7:00 am a 12:00pm\nEl viernes 18 de diciembre el servicio de transporte Naguabo en Ruta no estará operando.\n\nAgradecemos su comprensión y ofrecemos disculpas por los inconvenientes que esta situación pueda ocasionar. \n\nExhortamos a nuestros usuarios a tomar las medidas necesarias y realizar los arreglos correspondientes para sus traslados durante este día.\n\nEn cumplimiento de la Política Pública de nuestra Alcaldesa, Hon. Miraidaliz Rosario Pagán, continuamos trabajando para brindar servicios de calidad a nuestra ciudadanía.\n\nCompromiso que entrega resultados que transforman.\n\n#Naguabo2026Avanza",
+      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRGFqdFNKLUF0bkE4elZjVGEyWjAtZmhBOEc5YXo2UTZhOTdEZjVXTi1TOXdkVHJ5N0dKYlItek9DeXVpSDVYb19NZjBiaXJJZVQtNFUwXzJpWUtlUUEzRnAxX2NHXzZJV2VfYzFJdGxyVUZadTdEMFMzbWU2T1E4dVZaYVVnNXYzYnN6eGJYYWdFSENRQlFyc2hOSmhXMXBnSVVSOWJrSjZxNFNXY3M1M1BrdExYbkRlWjYxT005bGphT05FS2l0RllRemFOb2xWQlh6bTEyOTVBSzlyUkhmS1BZUmZ0SFlIUlBVWlJEaVhISUU?oc=5",
+      "fuente": "FB - Naguabo",
+      "fecha": "2026-12-17 06:00",
+      "municipios": [
+        "Naguabo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Naguabo"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": true
     },
     {
       "titular": "🥦 ¡Llega el Mercado Familiar a Fajardo! 🍌\n\nEl Municipio Autónomo de Fajardo y su alcalde el Hon. José Aníbal “Joey” Meléndez Méndez invitan a toda la ciudadanía a participar del Mercado Familiar, una oportunidad para adquirir productos frescos y de calidad para el hogar.\n\n📅 Jueves, 17 de diciembre de 2026. \n🕖 7:00 a. m. a 1:00 p. m.\n📍 Estacionamiento del Coliseo Tomás Dones, Complejo Deportivo de Fajardo.\n\nLes exhortamos a aprovechar esta oportunidad de adquirir alimentos frescos y apoyar las iniciativas que promueven el bienestar y la economía familiar.\n\n¡Te esperamos!\n\n#municipioautonomodefajardo #MercadoFamiliar",
@@ -368,7 +449,7 @@
         "FB - Fajardo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -384,7 +465,7 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -400,7 +481,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -416,23 +497,7 @@
         "FB - Caguas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "¡El sabor de El Chef Piñeiro viene directo de Cataño a tu cocina! \n\nRecorrimos las instalaciones de AC Culinary Group, donde se elaboran sus productos, para conocer de cerca su operación y abrir un canal de comunicación entre nuestro gobierno municipal y la empresa, con miras a fomentar nuevas oportunidades de colaboración y desarrollo económico en nuestra ciudad.",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQU0U3bXFpZWNJRkpuUGJHZWd3WDRCTFh3YThGYUlOY1BuN2VLdTg5NThuQ1JKSXZ0R1JMczdwcnNPN0ZlSG9Ga204bmVhT1VKQTlRLTVpR1M1alhIREc4QVRwLVpJeDlscFZvODdETEc4T2RBYU9rd3JnWFdUVEE4V29MSWg4Z0FxNDhBcWlfMEFBTzQtWVM0d1A0dEFWSldVdDN2OG5hV1J5M1pqeDFRclhrUl9fTHpjRDYwZ1h1VHNHcXBNRGR1ZjV2cFJFWk03Y0pUdktWNGhteWFXTzFPbTlVZjhwbzlTT3FRQnp4VGE0X3c?oc=5",
-      "fuente": "FB - Cataño",
-      "fecha": "2026-12-16 19:18",
-      "municipios": [
-        "Cataño"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Cataño"
-      ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-17T12:44:48.682523-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -448,7 +513,7 @@
         "William Miranda"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -463,9 +528,25 @@
       "fuentes_origen": [
         "FB - Cataño"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-17T12:44:48.682523-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
+    },
+    {
+      "titular": "Comunidad lamenta muerte de querida pareja de adultos mayores tras incendio en Carolina",
+      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVzYzZWt0U2UyLWJTaTlPSzVMMG1hclhKZ0M5NWN5Q2R6V1dPVW9sVHpSNGV4aUJ1YUxQMk5BNDRBUnlaYUtEODVOTlZiWThpNy04SDhkVDY4eVBlck9zSFJUbE5DRF9GeV9PZkpjb0FtaW1tUmRGUlI4YXh4SFRFR2h3LWE0UjJRd0hsMU9wMXQ0MzBTZ3g3VC1icFM1WVNjb1E3dzZpZFBwOXlic1MzU2VvU1VUWkQxd1hxVnB2YUwwQXZCYXBVUjh4N0xRYWYtR1ZMaXkxZ0taVkc0bjNlNW5sUTdrQk1KbUJDa3hKeURXRkhvaDhPaThRRExZcjQ?oc=5",
+      "fuente": "WAPA TV",
+      "fecha": "2026-12-16 17:06",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "WAPA TV"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Incidente con hombre atrincherado termina en una presunta agresión contra policías en Carolina",
@@ -480,7 +561,7 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -497,7 +578,7 @@
         "FB - Luquillo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -513,7 +594,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -529,7 +610,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -545,7 +626,7 @@
         "Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -561,7 +642,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -577,24 +658,24 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
-      "titular": "Reclasifican como muerte violenta caso inicialmente investigado como agresión grave en Carolina",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUzQ4c0ZQSXZsT05wTTNmWENUeGl3RXBhLURyUjlBMXBhYU9lbHFRMHZmM2JfeUxCTkJJTHBiZVVDNmYzQmZ5ZUNSZS1uYTAzRGN4SXFMSjhvTXoyeE5FVTN4bWViei1ZOUV3SERSNk05dTFQellkSFNkZ0VkT2VadWhISjB4NEswcjhHQUxsaFNaLThtMDBQUTNlNV9WTWhlb1ZXN24wbXhHakFBSzdPeUN1dGxSZG1nazIwd2dXQlJrVnRFa2pwc2o5VEh1SmZIQVdvV2wwQkFQNE4yeXhLbTh3?oc=5",
-      "fuente": "El Nuevo Día (GN)",
+      "titular": "Fallece mujer que fue rescatada por vecinos de su residencia en llamas en Carolina",
+      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbk9VZnRjSXlQWTNybElpRU5iaVVIX3ozREpBX2UxMTlqYVlfSG5vOFBST3FyVTZFbWpjYjJrSG1rX2RjSlNVSG1XdW9mRi02NDNjckhma2pabGlVclVlek5uRjZ4UHNvZ1haRVpWOGdBTk5BSmdqRE9BWXdrMVpoRlR6U0p1bVplSFg2STY0QkpqZkl1YlVOX3pWeG9wX21haV8yNE5NbVNoUWU2WDdkR3JodEF5QnhjSFdLZFVsRjBKX3RBOHRDMXV2U0tWTVhianp3M0o5VjNqWjRyUDVONXZhRWdWRDJRTGJfSmxZM29jeGxLN29QcG1EU2tsUdIBgwJBVV95cUxQYVQ4Q1c0ME1vR3ptVFItTWZ0UWdjMmJCRVE4WkducXBKLWpyczh3WTRtSEdaTEdKUFN2dGRMRFJHVV9FRkRqSEd3MHlfUnF4ZG14U2dOOGZZTWdFeEVRbkU0cGFHaldrRlY2eERVSGczT19aeDUxT2twa2xjbU1tbHJkMVZ6QmJiTUl2d0o1TVNtSm9tR3YydkFXNTRMXzltei0yYjJ6ZmR2dHlZaUxLVkl3WER2ZlVNM3pEX0JadHlDOVFvb2otNzRzbU44VmhqbjM1SGdaaG4wTHVRc3g0Z1l4b210YVowU2V5akgyMVRPSHJrb1diU1Rla3VLRWRBanZV?oc=5",
+      "fuente": "El Vocero (GN)",
       "fecha": "2026-12-16 13:27",
       "municipios": [
         "Carolina"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "El Nuevo Día (GN)"
+        "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
-      "es_nueva": false
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
+      "es_nueva": true
     },
     {
       "titular": "En el break del almuerzo, hice una parada en las Tripletas del Entregao, en el barrio Palmas, ¡donde me acabo de comer una tripleta que estaba de respeto! La tarde va a estar pesadita después de esa ‘jaltera’. 😂\n\n¡No hay competencia! Las mejores tripletas se comen aquí en Cataño.",
@@ -608,8 +689,8 @@
       "fuentes_origen": [
         "FB - Cataño"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-17T12:44:48.682523-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -625,7 +706,7 @@
         "Naguabo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -641,7 +722,7 @@
         "FB - Naguabo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -657,7 +738,7 @@
         "FB - Naguabo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -673,7 +754,7 @@
         "Humacao"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -689,7 +770,7 @@
         "FB - Loíza"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -705,7 +786,7 @@
         "FB - Humacao"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -721,7 +802,7 @@
         "Limarys Román"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -737,7 +818,7 @@
         "Radio Isla"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -753,7 +834,7 @@
         "FB - Ceiba"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     },
     {
@@ -769,7 +850,7 @@
         "Naguabo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-17T16:51:12.263536-04:00",
+      "ultima_verificacion": "2026-12-17T20:08:34.712034-04:00",
       "es_nueva": false
     }
   ]
