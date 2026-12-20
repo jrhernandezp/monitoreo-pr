@@ -1,72 +1,236 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T09:17:11.022370-04:00",
+  "generated_at": "2026-12-20T13:51:14.617002-04:00",
   "interval_minutes": 5,
   "source_status": {
     "El Nuevo Día": "✅ OK",
     "NotiCel": "✅ OK",
     "Radio Isla": "✅ OK",
-    "Es Noticia": "❌ rate-limited/error: curl error: exit 28",
+    "Es Noticia": "❌ rate-limited/error: curl error: exit 22",
     "Telemundo PR": "✅ OK",
     "Walo Radio": "✅ OK",
-    "El Oriental": "❌ rate-limited/error: timeout/error: <urlopen error timed out>",
-    "PR es La Isa": "❌ rate-limited/error: XML RSS/Atom malformado",
+    "El Oriental": "❌ rate-limited/error: XML RSS/Atom malformado",
+    "PR es La Isa": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "NELPR": "✅ OK",
-    "San Juan": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Carolina": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Caguas": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Fajardo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Humacao": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Trujillo Alto": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Canóvanas": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Loíza": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Río Grande": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Luquillo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Ceiba": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Naguabo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Cataño": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Vieques": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Culebra": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - San Juan": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Carolina": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Trujillo Alto": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Canóvanas": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Loíza": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Río Grande": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Luquillo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Fajardo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Ceiba": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
-    "FB - Naguabo": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Humacao": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Caguas": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Cataño": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Vieques": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "FB - Culebra": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Gobierno PR": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Senado PR": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Cámara PR": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Junta Gobierno": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "William Miranda": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Limarys Román": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Primera Hora": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "El Nuevo Día (GN)": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "El Vocero (GN)": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "WAPA TV": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
+    "San Juan": "✅ OK",
+    "Carolina": "✅ OK",
+    "Caguas": "✅ OK",
+    "Fajardo": "✅ OK",
+    "Humacao": "✅ OK",
+    "Trujillo Alto": "✅ OK",
+    "Canóvanas": "✅ OK",
+    "Loíza": "✅ OK",
+    "Río Grande": "✅ OK",
+    "Luquillo": "✅ OK",
+    "Ceiba": "✅ OK",
+    "Naguabo": "✅ OK",
+    "Cataño": "✅ OK",
+    "Vieques": "✅ OK",
+    "Culebra": "✅ OK",
+    "FB - San Juan": "✅ OK",
+    "FB - Carolina": "✅ OK",
+    "FB - Trujillo Alto": "✅ OK",
+    "FB - Canóvanas": "✅ OK",
+    "FB - Loíza": "✅ OK",
+    "FB - Río Grande": "✅ OK",
+    "FB - Luquillo": "✅ OK",
+    "FB - Fajardo": "✅ OK",
+    "FB - Ceiba": "✅ OK",
+    "FB - Naguabo": "✅ OK",
+    "FB - Humacao": "✅ OK",
+    "FB - Caguas": "✅ OK",
+    "FB - Cataño": "✅ OK",
+    "FB - Vieques": "✅ OK",
+    "FB - Culebra": "✅ OK",
+    "Gobierno PR": "✅ OK",
+    "Senado PR": "✅ OK",
+    "Cámara PR": "✅ OK",
+    "Junta Gobierno": "✅ OK",
+    "William Miranda": "✅ OK",
+    "Limarys Román": "✅ OK",
+    "Primera Hora": "✅ OK",
+    "El Nuevo Día (GN)": "✅ OK",
+    "El Vocero (GN)": "✅ OK",
+    "WAPA TV": "✅ OK",
     "NotiUno": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
-    "WKAQ 580": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "TeleOnce": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Xposed Magazine": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "NotiCentro WAPA": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Telenoticias": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Telemundo FB": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Las Noticias T11": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Moluscotv": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
-    "Jay Fonseca": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Última Hora PR": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "Noticias En Línea": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable",
-    "En Contacto 787": "❌ rate-limited/error: timeout/error: HTTP Error 503: Service Unavailable"
+    "WKAQ 580": "✅ OK",
+    "TeleOnce": "✅ OK",
+    "Xposed Magazine": "✅ OK",
+    "NotiCentro WAPA": "✅ OK",
+    "Telenoticias": "✅ OK",
+    "Telemundo FB": "✅ OK",
+    "Las Noticias T11": "✅ OK",
+    "Moluscotv": "✅ OK",
+    "Jay Fonseca": "✅ OK",
+    "Última Hora PR": "✅ OK",
+    "Noticias En Línea": "✅ OK",
+    "En Contacto 787": "✅ OK"
   },
   "articles": [
+    {
+      "titular": "Investigan incendio de embarcación en Vieques con casquillos y vehículo baleado cerca",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb1hhbnNySkwtMVZkREhMd1F6RmVzdTNRYWtGaEltUW1iS2Y0ZDhDYmdwSHdvWTBoRTc4Yzh2Vm56YVJ1MDBaeWNqZzdyV1JNRmxVb2NQbmlHbE8tcEFDVmZDTjJCVGtWWk1NWGRmaEd5SGJrME9HcE02QmVHV0hCTExFWXhmVXoyek04U19RY0tQU29IZ0FRVg?oc=5",
+      "fuente": "Vieques",
+      "fecha": "2026-12-20 13:03",
+      "municipios": [
+        "Vieques"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Vieques"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Investigan incendio de una embarcación en Vieques",
+      "enlace": "https://www.elnuevodia.com/noticias/seguridad/notas/investigan-incendio-de-una-embarcacion-en-vieques/",
+      "fuente": "El Nuevo Día",
+      "fecha": "2026-12-20 12:57",
+      "municipios": [
+        "Vieques"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Nuevo Día",
+        "Vieques",
+        "El Nuevo Día (GN)"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Investigan incendio de embarcación en Vieques",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc3BLcWU4SnZyNWhPbEFXWEhqalpsWmdXemItSExLN01KYkh3cnNhcGJDM3RUWTYyRERYNEtiV1JJXzh1T3lQdm9KWHczYnlSaElKQm1SNnlZQ0xXTHdFS0hvcTlnVjIwYmpUUEgtR3BDQmFiV2lRUS11YXVMWWp1Ry1sZWFKVlBNdFZobDhkbkM?oc=5",
+      "fuente": "Vieques",
+      "fecha": "2026-12-20 12:53",
+      "municipios": [
+        "Vieques"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Vieques"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Investigan embarcación incendiada en Vieques; se encontraron casquillos de bala",
+      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcFhtUkhxbjFNaW5BQmV2UFdUaUpkM1FmWTk5a3lBMDkySUJOVUNHUmczY1RYbWNDbDRiSHlrQVlzbzNaNWt4ak1lc1F4OWlLVHhnbDU3WVhDakdVWnJGdHhMWlBpYlMwclFhejFjSzBvWFU5QUhjUHZWaGZSWFJfSmdGeTVIU09VMWxhZEFkay1aY1RMdWp4UDViTWlUcUdoaGQ4VzYyeTgyUENCRHN2NzNkaE5ZU0RjeXQyQ3dUT0JOQS1LWUFRaWRHSl9JQmM1b0pMNHAya2t3MlQ2OFJSTUk0UmtZN0hrOWFqbXVYYlhJTFk?oc=5",
+      "fuente": "Vieques",
+      "fecha": "2026-12-20 12:41",
+      "municipios": [
+        "Vieques"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Vieques",
+        "WAPA TV"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Investigan incendio de embarcación y hallazgo de casquillos de bala en Vieques",
+      "enlace": "https://waloradio.com/2026/12/20/investigan-incendio-de-embarcacion-y-hallazgo-de-casquillos-de-bala-en-vieques/",
+      "fuente": "Walo Radio",
+      "fecha": "2026-12-20 12:26",
+      "municipios": [
+        "Vieques"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Walo Radio"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Arrestan a joven de 23 años y ocupan dos pistolas en Loíza",
+      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObzNLcmk0c2J0YXhFV1NFc052R1lackVHa2lwQTJZblB5Z0h1MFRpaFF4cmxhOXFtcDlZS25jWTB4YlkwWHpCemg4OFRWbTA4RDlwRU5BMWtOYk9mZlpMenFTMk0zZ1RrNTgtWWlzSHkzRFA2TVBNUV9sZ1NTWEVBeHdxdnhEemlGNFktUkpKNWlhekhSQkEzWmFLU1BfMDhvSnc?oc=5",
+      "fuente": "Loíza",
+      "fecha": "2026-12-20 11:38",
+      "municipios": [
+        "Loíza"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Loíza"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Loíza, Estuario de la Bahía de San Juan y DRNA unen esfuerzos por limpieza en Piñones",
+      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUV6X0V5aXRYMVBsbW5LYWlrOWpCdW0yQ0xERFhDLTVfak03VFdCOVRQM19hcmxjTEl2YVIzZ0VOMkN3QzMycnk2ekotc08teE9meTlNVF9aQU96LUZfRnJPRzlVUmdlQmpYVlh2RWJMc1puOUx1WFp1NG1DdmZHMmhfTE1ILVp2MmJXaC1ncTFJWWNkTFIzQXY3enFhV0V0NXNKR015YXFPLW5QcEhoLUt3ajE5VHNKb3drd3poNWNRcHVt?oc=5",
+      "fuente": "Loíza",
+      "fecha": "2026-12-20 11:08",
+      "municipios": [
+        "San Juan",
+        "Loíza"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Loíza"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Indios, Senadores y Cangrejeros se apuntan victorias en la LBPRC",
+      "enlace": "https://noticel.com/deportes/beisbol/20261220/indios-senadores-y-cangrejeros-se-apuntan-victorias-en-la-lbprc/",
+      "fuente": "NotiCel",
+      "fecha": "2026-12-20 10:52",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "NotiCel"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Arrestan a hombre con dos armas de fuego en Loíza",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb3ctUXlZMTVQeGl5dmNZWmpkQm5JMVI1bDRJTEtYY3JlUE9uVmYyTlczcVN6eC03VndGWjlIVGtSd1BDNFkwR0hRQXN0bVFLam9qbEoyXy0yTkl2cnYtNF91Ry15MWNqSXh6YjlGVU1oSFBjOVVkNkgxOU9CMDRzZ2lZMGtLV2k1YmluSnlnNDkyUXNUdkR2RnpmaXZ4ZE13TmxPZ1dKY2tRNnQ5a2RIdWN3?oc=5",
+      "fuente": "Primera Hora",
+      "fecha": "2026-12-20 10:49",
+      "municipios": [
+        "Loíza"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Primera Hora"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "¿Cómo sigue la niña que resultó gravemente herida en accidente en Humacao?",
+      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOd3hxVGlvcDVyVnlaaXlaVW5nbFQ0R1doa1F3TUc1ZUlnNzVkNHdGekFaRjV4WlFPSmpzZ3lKQU84ZU5rZzhsRGJvcUVaUFE3RHJtUGF5RXVxaG9JOHZYX1Jhank4YXBLOGNkSkROYWNBZ2NfTWpCMi1ua3pZc0t4T3JPd0hicXBLU1A2UXlSbEo4aDR6ZHFxU2QyMW9CSmRiT3ZYakhLbElKVEpERXZmdUdZQTZJTUEyOHNZMWp5Zjg4SlhBcWNjUVNVblpua2w3VzZjUGY1M3k5NF9Ga19jQ08zUkFjODBQOC14YUMtV0duTGpySlRtMUdVTDJwUdIBgwJBVV95cUxOWGVBUTlWR1ViYnlkSnRRZU93LXdMX01QaHRPaURFUE1FTnl4WWFrTml4b0I1QmpXMWIyTGpFTkMycTJkbkRqOWwzU1hETWZFcF9RUEtpcFFXQ3U5V0w5Q1N1cEVwc3dRMU1KaWFOOFUyOFhJaHJBUXNFLXRVYlJFUklweFRRS1VrTXE2RHFFc1paV0NlRE84SWVSaUNvT2hGei1GcGV5LU9aUklyaEkyUVVGNmVNdnBhQXVZUGVrOFZWMS1vWnJqWTZxMG9SUHhFQkpzMmpQbGVmLUJTX3hycGJhbHMtT1U0VnVPdjlmbm52ZVVjU3VCNEkzbHp6N3VkUUow?oc=5",
+      "fuente": "El Vocero (GN)",
+      "fecha": "2026-12-20 09:08",
+      "municipios": [
+        "Humacao"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Vocero (GN)"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": true
+    },
     {
       "titular": "Adaptación climática: transformarán una antigua escuela en Caguas para combatir las islas de calor",
       "enlace": "https://www.elnuevodia.com/ciencia-ambiente/cambio-climatico/notas/adaptacion-climatica-transformaran-una-antigua-escuela-en-caguas-para-combatir-las-islas-de-calor/",
@@ -80,8 +244,8 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-20T09:17:11.022681-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Caguas conmemora el aniversario de la bandera puertorriqueña",
@@ -96,8 +260,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-20T09:17:11.022681-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": false
     },
     {
       "titular": "VIBRANTE PRESENTACIÓN NAVIDEÑA DE LA ORQUESTA DE CONCIERTOS DE CAROLINA\n \nCarolina, sábado, 19 de diciembre de 2026- La Orquesta de Conciertos del Municipio de Carolina ofreció una vibrante presentación en el centro comercial Plaza Carolina, como parte de las amenidades navideñas preparadas para el disfrute de los visitantes. Bajo la dirección del maestro Frankie Suárez, los músicos llenaron el atrio central de armonías festivas que despertaron la emoción y el espíritu de celebración en todos los presentes. El público, compuesto por familias, niños, jóvenes y adultos mayores, respondieron con entusiasmo a cada interpretación.\n \nEl repertorio incluyó piezas emblemáticas del cancionero navideño, así como otros grandes éxitos. Cada tema fue recibido con aplausos y sonrisas, convirtiendo la tarde en un encuentro musical que evocó tradiciones, memorias y el carácter alegre que distingue a la Navidad boricua. Fue una velada que reafirmó el talento local y la calidez que caracteriza a la Tier",
@@ -111,8 +275,8 @@
       "fuentes_origen": [
         "FB - Carolina"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-20T03:03:53.230286-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     },
     {
@@ -127,25 +291,8 @@
       "fuentes_origen": [
         "FB - Luquillo"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-20T03:03:53.230286-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Emiten casi $30,000 en multas a negocios en San Juan por violaciones al Código de Orden Público",
-      "enlace": "https://www.elnuevodia.com/noticias/seguridad/notas/emiten-casi-30000-en-multas-a-negocios-en-san-juan-por-violaciones-al-codigo-de-orden-publico/",
-      "fuente": "El Nuevo Día",
-      "fecha": "2026-12-19 18:03",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "El Nuevo Día",
-        "El Nuevo Día (GN)"
-      ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-20T03:03:53.230286-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     },
     {
@@ -160,8 +307,8 @@
       "fuentes_origen": [
         "FB - Vieques"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-20T03:03:53.230286-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     },
     {
@@ -176,8 +323,8 @@
       "fuentes_origen": [
         "Humacao"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-20T03:03:53.230286-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     },
     {
@@ -193,7 +340,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-20T09:17:11.022681-04:00",
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     },
     {
@@ -209,7 +356,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-20T09:17:11.022681-04:00",
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     },
     {
@@ -225,7 +372,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-20T09:17:11.022681-04:00",
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     },
     {
@@ -241,25 +388,26 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-20T09:17:11.022681-04:00",
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     },
     {
-      "titular": "🏀 ¡Hoy jugamos en casa! Nuestros Indios de Canóvanas reciben a los Cariduros de Fajardo a las 8:00 p. m. en el Coliseo Carlos Miguel Mangual.\n\nVen con tu familia y alienta a los Indios desde las gradas. ¡Nos vemos en el Mangual! 💜💛\n\n#CanóvanasEsMás #VidaSaludable",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOd2czcGZKa24xS3pOVXFudXBOSXAyRUxkUzJpekswSlF0UEhfZmxrN1pJNy1pc1FuUE5lemZHLW03OUQwVWc3MWtkVlFIbzJzU3FLZnZfOWZqYnlzZUFva2FSLUQ0SDlNQnFxX3BsX01zLVF0SlQ5blZUWklLSkZXekVHVmVGblpYWXljclB4SXQ3MEFxZXNoUHFQM29xNFY4TnBSLWRPZXNGUE84dGZlWkdjWHY4eUxlTWdvYlM1UG1lbDAwNVJnLTl6VUd3SjhvUXFiY040QlluZ05FZV8wM0dkbzRPem1Menc?oc=5",
-      "fuente": "FB - Canóvanas",
-      "fecha": "2026-12-19 15:07",
+      "titular": "🏡 THE VILLAGE | CEIBA, PUERTO RICO\n\nPrecio de venta: $469,000\n\nExcelente propiedad en The Village, Ceiba, con espacios cómodos y piscina privada.\n\nCARACTERÍSTICAS:\n\n* 4 habitaciones\n* 2 baños completos y 2 medios baños\n* 469 m² de solar\n* 2,000 p² de construcción\n* Piscina privada\n\n📍 Ubicación privilegiada cerca de Marina Puerto del Rey, Playa Los Machos y la terminal de lanchas hacia Vieques y Culebra.\n\nPara más información o coordinar una visita:\n\nGabriel J. García\nRE/MAX Paradise Island\n787.  710.  3457.\nLic. C-25404",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3hYTE5pSmN2WTh6NVI0blZBZ2NDMkJHZGlJYmhTRllEWWU2dXpQeENBdkpxMkhySTNaRGY2dXFTVm1vOHI0Uy1HdC1Rbm1oSndMd0ZlNXhBNVl4M0ZkRndVZ1pKTEY0WFZjcU5yMXBza3hvbHRsOEMwQUVNYS1JenJoNm5xSUlRcDc0eUw5X2Q?oc=5",
+      "fuente": "FB - Ceiba",
+      "fecha": "2026-12-19 13:42",
       "municipios": [
-        "Canóvanas",
-        "Fajardo"
+        "Ceiba",
+        "Vieques",
+        "Culebra"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "FB - Canóvanas"
+        "FB - Ceiba"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-20T03:03:53.230286-04:00",
-      "es_nueva": false
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Leones de Ponce aseguran un espacio en la postemporada",
@@ -274,7 +422,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-20T09:17:11.022681-04:00",
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     },
     {
@@ -290,23 +438,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-20T09:17:11.022681-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Municipio De Ceiba",
-      "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iT1Y5ZU43aUttbW5EU2EzUk9nTDFvUk9UbkdERlRQNE1lOE0zY1Rfc012emE5cU1BVXdIS2piamYxYVpsYWNvWlg3Wm9xb2wtLTNmT1d6REYxRXFYWGp4Y3g1TmhvVFNOOEtHMU1TS1pSQQ?oc=5",
-      "fuente": "FB - Ceiba",
-      "fecha": "2026-12-19 11:09",
-      "municipios": [
-        "Ceiba"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Ceiba"
-      ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-20T03:03:53.230286-04:00",
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     },
     {
@@ -337,8 +469,8 @@
       "fuentes_origen": [
         "El Nuevo Día (GN)"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-20T03:03:53.230286-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     },
     {
@@ -358,20 +490,20 @@
       "es_nueva": false
     },
     {
-      "titular": "Accidente de tránsito deja un poste y tendido eléctrico sobre la PR-1 en Caguas",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNnNIRGZaeHlLamczbzNYZ3JVaXotMkxRcDk3bzNqdnVwWDhBUVRrWkRoNWhHNDdmYjZETWVXVmRJQlNCeE9zQkJVZGpacEIwTmJ5TE5uaXNFM3ZZQndGMUdJdUx4QkFRcEVZRENIQzZtYXB2bDZFV215MVF1SVpjb05LN1lYUWtwRXdLOHBIS3YzbkRtQVBDdlowaEo2X2VPQlpXc3BBNnZFVWx3RnYyNGd3UWlWR2VXWkJBN3B4ZTNWTl9lRWRGUEtKUWs?oc=5",
-      "fuente": "El Nuevo Día (GN)",
-      "fecha": "2026-12-19 08:56",
+      "titular": "El Christmas Pet Fest ofrece vacunas a bajo costo para mascotas en San Juan",
+      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZnhrVHYxMHhkTHNpNHhUZDFGTWlQX3JPNTh6eG5pU183eVBKY29LR2VyTUx4cWNJTElUeWdMTmpjSl9tMnlYaDEyeGd3UjBqdkNOeDd5NFMzZEp2M3V3Ry1nOFhtek9zVG81Tm5rdm54YkV1aWZqOGUtcHZDRjB2cmNTZUdVT3VzR19SZEdhVmpBcjh1Sm1lN3FuenRvaG9YaDJIU1pfUm5xbFFHZ01TMW1kZVJnQUZMekk4Z1pFSmxzN2l5ZWJSdTVZd2lBOXRWR2JyekFpaVloVHFILXlUeFpqVmd4VUlQak5yblNpYlJReko4V2c?oc=5",
+      "fuente": "WAPA TV",
+      "fecha": "2026-12-19 10:17",
       "municipios": [
-        "Caguas"
+        "San Juan"
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "El Nuevo Día (GN)"
+        "WAPA TV"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-20T03:03:53.230286-04:00",
-      "es_nueva": false
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Poste caído provoca cierre de tramo en la PR-1 hacia la PR-30 en dirección a Caguas",
@@ -385,25 +517,8 @@
       "fuentes_origen": [
         "WAPA TV"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-20T03:03:53.230286-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "🌊⚠️ **DANGEROUS OCEAN CONDITIONS EXPECTED THROUGH SUNDAY ACROSS PUERTO RICO AND THE U.S. VIRGIN ISLANDS!** 🚩\n\nResidents and visitors are being urged to stay away from beaches and coastal waters as a powerful, long-period northeasterly swell continues to create hazardous marine conditions through Sunday, December 20.\n\nAuthorities are warning of dangerous seas, life-threatening rip currents, and high surf capable of sweeping people off beaches and rocks.\n\n**⚠️ AREAS UNDER ALERT:**\n\n🌊 **High Surf Advisory:**\nNorthern Puerto Rico, Culebra, and St. Croix.\n\n🚩 **High Rip Current Risk:**\nWestern, northern, and eastern Puerto Rico, Vieques, Culebra, and all U.S. Virgin Islands.\n\n🚤 **Small Craft Advisory:**\nAtlantic and Caribbean waters, Mona and Anegada Passages, and northwest, northern, and eastern coastal waters, including the U.S. Virgin Islands.\n\n**PLEASE TAKE THESE WARNINGS SERIOUSLY!**\n\nAvoid swimming, surfing, boating, or getting close to breaking waves. Even experienced swimmers can be",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVU1lR1gwMUVaTnpGYVpDQm1tRUZZWFJTT3dDSGc5T0JXR0dHTlZIU3B3UmtNSHd0cTF0T2xqUDF2d0lPS3BEVFlpU3V3WnZWSnNwSTUzM3pIZGRpYU45NWZKWFJtTUU0eTY1RFlYTUNFRzhMVEd4QzNVdW5Ec2dMR1g1LVdFRU5CTVg2UmVJeUJsUFdkbnpKYXJfaWVMVXA5V1ZPVGJzUjhFLTY3dE1hR2hNa2p2MFN6b0dNczZ2SGtNaUJJd3pQaTFfaXhhUWU3TTFjMlBaQzMtcHp6eVE?oc=5",
-      "fuente": "FB - Culebra",
-      "fecha": "2026-12-19 08:22",
-      "municipios": [
-        "Vieques",
-        "Culebra"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "FB - Culebra"
-      ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-20T03:03:53.230286-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     },
     {
@@ -419,8 +534,8 @@
       "fuentes_origen": [
         "FB - Caguas"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-20T03:03:53.230286-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     },
     {
@@ -436,8 +551,8 @@
       "fuentes_origen": [
         "Limarys Román"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-20T03:03:53.230286-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-20T13:51:14.620679-04:00",
       "es_nueva": false
     }
   ]
