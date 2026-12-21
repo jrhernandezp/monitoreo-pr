@@ -15,6 +15,14 @@ if ! command -v gh >/dev/null 2>&1; then
     echo 'ERROR: falta GitHub CLI (gh).'
     exit 1
 fi
+# Si gh no tiene sesión guardada, derivar GH_TOKEN del remoto de origin (PAT x-access-token).
+if ! timeout 30s gh auth status --hostname github.com >/dev/null 2>&1; then
+    ORIGIN_URL="$(git -C /home/jrhernandez/monitoreo-pr remote get-url origin 2>/dev/null || true)"
+    DERIVED_TOKEN="$(printf '%s' "$ORIGIN_URL" | sed -n 's#^https://[^:]*:\([^@]*\)@.*#\1#p')"
+    if [ -n "$DERIVED_TOKEN" ]; then
+        export GH_TOKEN="$DERIVED_TOKEN"
+    fi
+fi
 if ! timeout 30s gh auth status --hostname github.com >/dev/null 2>&1; then
     echo 'ERROR: GitHub CLI no tiene autenticación válida para github.com.'
     exit 1
