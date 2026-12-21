@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T06:53:21.204172-04:00",
+  "generated_at": "2026-12-21T07:08:46.518820-04:00",
   "interval_minutes": 5,
   "source_status": {
     "El Nuevo Día": "✅ OK",
     "NotiCel": "✅ OK",
     "Radio Isla": "✅ OK",
-    "Es Noticia": "❌ rate-limited/error: curl error: exit 22",
+    "Es Noticia": "❌ rate-limited/error: curl error: exit 28",
     "Telemundo PR": "✅ OK",
     "Walo Radio": "✅ OK",
-    "El Oriental": "❌ rate-limited/error: XML RSS/Atom malformado",
-    "PR es La Isa": "❌ rate-limited/error: XML RSS/Atom malformado",
+    "El Oriental": "❌ rate-limited/error: timeout/error: <urlopen error timed out>",
+    "PR es La Isa": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "NELPR": "✅ OK",
     "San Juan": "✅ OK",
     "Carolina": "✅ OK",
@@ -68,6 +68,40 @@
   },
   "articles": [
     {
+      "titular": "Arrestan a mujer que habría herido con arma blanca a otra en Canóvanas",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVUEySmMyQ1p6dmVuaEUwWlVPckFEenUzbldUZFFKd3NEczZ1T2JqSEhCcUFsN0FUX2FIa0dULTVTX1JDMFR6YXR5X0VmY1Y0VVBJeVROeEZWbk11ZzlwWlFYNzZMSjR0UXlaUmJ2N2Q1bnlLT3E2VEFSNkhmMld3TjdkTFMwT1MyOHR3V290ZlFxN3J1Z3pnUEEtZ0o5NE5Wa0VLUDdHRDJPYU1kaGJEOFJBcHcwTXljdGJ4c05pY0g2SGxxMDNB0gHPAUFVX3lxTE1KZ05oSzNKNUhpdDJSN0NZMS1lREc2OGpjV2tYV05qbXBoYkw3OVY1eGNGZ2J3X2k4QmFCTTd4aFlCY3k4UVYxc0xScjhJdkJDS05aWTFqSzl1OEh2cUdTOFdCd28yM29uQVc5M0M2Vjlpd3E1T1UzTzdSUE1TM2RFeDEwa05DelBON1ZOd1JXR2R5SXpGWWtGTlIwU09DVmtvbmU3c0laanMxUXd2MTVaLS1sd3c1emswRjY3NlM5UF91R0s0LTYtV2Z6QWhmdw?oc=5",
+      "fuente": "Canóvanas",
+      "fecha": "2026-12-21 06:56",
+      "municipios": [
+        "Canóvanas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Canóvanas"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
+      "es_nueva": true
+    },
+    {
+      "titular": "Mujer fallece tras ser atropellada por un conductor que fue detenido en Trujillo Alto",
+      "enlace": "https://www.elnuevodia.com/noticias/seguridad/notas/mujer-fallece-tras-ser-atropellada-por-un-conductor-que-fue-detenido-en-trujillo-alto/",
+      "fuente": "El Nuevo Día",
+      "fecha": "2026-12-21 06:54",
+      "municipios": [
+        "Trujillo Alto"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "El Nuevo Día",
+        "Trujillo Alto",
+        "El Nuevo Día (GN)"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
+      "es_nueva": true
+    },
+    {
       "titular": "Muere peatona tras ser impactada por conductor que abandonó la escena en Trujillo Alto",
       "enlace": "https://radioisla.tv/muere-peatona-tras-ser-impactada-por-conductor-que-abandono-la-escena-en-trujillo-alto/",
       "fuente": "Radio Isla",
@@ -80,7 +114,7 @@
         "Radio Isla"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -97,7 +131,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -113,7 +147,7 @@
         "Trujillo Alto"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -127,10 +161,11 @@
       "tipo": "RSS",
       "fuentes_origen": [
         "El Nuevo Día",
+        "Canóvanas",
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -146,7 +181,7 @@
         "FB - Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -163,7 +198,7 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -179,7 +214,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -195,7 +230,7 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -211,7 +246,7 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -227,7 +262,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -243,7 +278,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -259,8 +294,24 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
+    },
+    {
+      "titular": "♻️COMIENZA LA SEMANA RECICLANDO♻️ \n\nEl Programa Municipal de RECICLAJE de Fajardo informa que ofrece servicios como recolección de Plásticos, Aluminios, Papel y Cartón. \n\nAdemás cuenta con contenedores para textiles en áreas estratégicas. \n\nPara más información comuníquese al número de teléfono: \n\n📞(787)863-4343\n\n¿QUE PUEDES RECICLAR?\n\n• PLÁSTICOS*: Galones con cuello sin tapa, agua, leche, jugos, refrescos y detergentes. \n\n• ALUMINIOS*: Latas de soda (refresco) y cervezas, POTES/FERROSO*: comida enlatada, (granos, salsa, atún, etc.) y comida de mascotas (deben estar limpias).\n\n• PAPEL*: periódicos en estibas y papel de oficina. \n\n• CARTÓN*: cajas marrón (corrugado) en estibas. \n\n*Plásticos, aluminios, papel y cartón serán recogidos en ruta correspondiente\n\n• RECICLAJE DE TEXTILES** Recogemos todo material que este roto o manchado. Debe estar seco y en fundas.\n\n(Contamos con 24 contenedores para textiles en áreas estratégicas).\n\n• Aceite (cocina) y Electrónicos (solo laptops y celulare",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY3JkWm50Q2Fha1ZpdEtwODI0bXVxMEJmTEM1cS01UkNyU0ZtYkw3cV93WDRETXJySm5zajEwRldVeEJWaFMyQ2dmTlJSczNOTXRvLUJFU3FiOFM1UG1ENkN2dWlfNTJzWkc2aVdWWkw5bHMxdDdRTmZpVGFoZWhyRUtqNmFQWWlaV2RLODRUVDBZUE5IZUNxOWdFUTRCZmt0WUxEdUtRMzB5T1VYX0xKZk5XQm5jTTB1aWxKZHZ0UVM5Z0E2YkE2Mncxdk1qNU93dnpDUW5Fd0ltSm8?oc=5",
+      "fuente": "FB - Fajardo",
+      "fecha": "2026-12-20 16:40",
+      "municipios": [
+        "Fajardo"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Fajardo"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Arrestan a hombre que robó vehículo con pasajero adentro y provocó persecución en Carolina",
@@ -275,7 +326,7 @@
         "TeleOnce"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -292,7 +343,7 @@
         "NotiUno"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -308,7 +359,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -324,7 +375,7 @@
         "Loíza"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -340,7 +391,7 @@
         "NotiUno"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -356,7 +407,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -372,7 +423,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -388,7 +439,7 @@
         "Loíza"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -404,7 +455,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -420,7 +471,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -436,7 +487,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -454,8 +505,24 @@
         "NotiUno"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
+    },
+    {
+      "titular": "Investigan incendio en una embarcación en Vieques en el lugar se ocuparon 12 casquillos de bala",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZTNCSzJJOGtLNUViM05qZDVBSWwtZmlfUmo4RFpGM1hjTlhHWEc4Q2l5b1JfOXp4YTZJeF9OMWtJMVdHOGNFSFZwc2hvekpvSFlOTFM1b2ZKMDVmWEI2b0ZkQVRJMHlCazZScUFWMXl0RlRDd1htbzNyTzBaQ2QzZk1hby1qZU1USUdLTGgwa3pKdngtRXN4SFZqdEpvNEt1akI5enlDQ1lHNEwzbmQ4MEY4bEhiM25hSUs4M2lzdw?oc=5",
+      "fuente": "Vieques",
+      "fecha": "2026-12-20 13:33",
+      "municipios": [
+        "Vieques"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Vieques"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Investigan embarcación incendiada en Vieques; se encontraron casquillos de bala",
@@ -471,7 +538,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -487,7 +554,7 @@
         "Vieques"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -504,7 +571,7 @@
         "El Nuevo Día (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -520,7 +587,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -536,7 +603,7 @@
         "Loíza"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -552,7 +619,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -568,7 +635,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -584,7 +651,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     },
     {
@@ -600,7 +667,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-21T06:53:21.208129-04:00",
+      "ultima_verificacion": "2026-12-21T07:08:46.522571-04:00",
       "es_nueva": false
     }
   ]
