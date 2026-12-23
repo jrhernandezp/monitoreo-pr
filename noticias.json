@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T15:08:40.006543-04:00",
+  "generated_at": "2026-12-23T15:23:24.146169-04:00",
   "interval_minutes": 5,
   "source_status": {
     "El Nuevo Día": "✅ OK",
     "NotiCel": "✅ OK",
     "Radio Isla": "✅ OK",
-    "Es Noticia": "❌ rate-limited/error: curl error: exit 28",
+    "Es Noticia": "❌ rate-limited/error: curl error: exit 22",
     "Telemundo PR": "✅ OK",
     "Walo Radio": "✅ OK",
-    "El Oriental": "❌ rate-limited/error: timeout/error: <urlopen error timed out>",
+    "El Oriental": "❌ rate-limited/error: XML RSS/Atom malformado",
     "PR es La Isa": "❌ rate-limited/error: XML RSS/Atom malformado",
     "NELPR": "✅ OK",
     "San Juan": "✅ OK",
@@ -52,7 +52,7 @@
     "El Nuevo Día (GN)": "✅ OK",
     "El Vocero (GN)": "✅ OK",
     "WAPA TV": "✅ OK",
-    "NotiUno": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "NotiUno": "✅ OK",
     "WKAQ 580": "✅ OK",
     "TeleOnce": "✅ OK",
     "Xposed Magazine": "✅ OK",
@@ -68,6 +68,24 @@
   },
   "articles": [
     {
+      "titular": "Campaña de la Olla Roja del Ejército de Salvación sostiene servicios a familias durante todo el año",
+      "enlace": "https://waloradio.com/2026/12/23/campana-de-la-olla-roja-del-ejercito-de-salvacion-sostiene-servicios-a-familias-durante-to/",
+      "fuente": "Walo Radio",
+      "fecha": "2026-12-23 15:15",
+      "municipios": [
+        "Caguas",
+        "Fajardo",
+        "Humacao"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Walo Radio"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
+      "es_nueva": true
+    },
+    {
       "titular": "Policía advierte sobre multas y cárcel por pirotecnia ilegal y exhorta a prevenir accidentes durante las festividades",
       "enlace": "https://waloradio.com/2026/12/23/policia-advierte-sobre-multas-y-carcel-por-pirotecnia-ilegal-y-exhorta-a-prevenir-accident/",
       "fuente": "Walo Radio",
@@ -80,8 +98,8 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Naguabeño es seleccionado para programa del MIT aspira a investigar el cáncer",
@@ -96,7 +114,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -112,7 +130,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -128,7 +146,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -144,7 +162,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -160,7 +178,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -176,8 +194,24 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
+    },
+    {
+      "titular": "Los residentes de Caguas Norte participarán en el diseño de un proyecto que busca recuperar los terrenos de la antigua Escuela Luis Cartagena Nieves.",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbF9fU1Rza0VzeXNWZlVBeVhtaW1tSVQ0c094aFRZSG1qVUkxLXNFZHFVRGIyNG9JdXVtTi13NFNtQVltNmI1QzI3elI0UWJtR1AyR1ZEMzdLY2FnX2NWX1FzQlFiVFVSQ3dJYnZUdE1ZX0VUZEtNdFdEOTJKNU11SHF4QUZ0dFNraWRUZm4yclVWdkJySVZZSVNJQ2J5NDZlbFA2T21GOUVobmo1dVRDNzlGaGlYTTlwV3hPbU55R0NhN2ZySzRrMXpwaEx0ZW1ZeF93Y3g4SGh0a0U0YVRDSlNTd01ja3BXNE9hUw?oc=5",
+      "fuente": "FB - Caguas",
+      "fecha": "2026-12-23 12:41",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Caguas"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
+      "es_nueva": true
     },
     {
       "titular": "UMA reclama $345 millones para saldar cuentas vencidas",
@@ -191,8 +225,8 @@
       "fuentes_origen": [
         "NotiUno"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-23T14:53:39.956601-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -208,7 +242,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -224,7 +258,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -240,7 +274,7 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -256,7 +290,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -273,7 +307,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -289,7 +323,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -305,8 +339,8 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Altercado deja un hombre herido y otro arrestado",
@@ -321,7 +355,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -337,7 +371,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -353,7 +387,7 @@
         "Radio Isla"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -368,8 +402,8 @@
       "fuentes_origen": [
         "NotiUno"
       ],
-      "conservada": true,
-      "ultima_verificacion": "2026-12-23T14:53:39.956601-04:00",
+      "conservada": false,
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -385,7 +419,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -401,7 +435,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -417,7 +451,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -433,7 +467,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -449,8 +483,8 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Humacao, Capital del Este",
@@ -465,8 +499,24 @@
         "FB - Humacao"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
+    },
+    {
+      "titular": "¡Demos la bienvenida a los nuevos miembros!\nMary Acevedo,\nHaruna Janneh,\nMagaly Tejena,\nFanny Sabando,\nRoseanne Buckley,\nAngel Villot,\nSara Murphy,\nXin Zeng,\nCarolina Glesnes,\nMary River,\nMouhamad Mili,\nWanda Rodriguez Pacheco,\nLaura Teliz,\nKelly Bingham Reis,\nIris Cruz,\nSai Clemente,\nShirley Santi,\nTere Torres,\nJuan Carlos,\nCecilio Franco,\nIvette Del Llano,\nMaritza Cintron,\nMaría Mena Jiménez,\nCesar V. Soto,\nLlebyrolg Zerep,\nAna Velez Torre,\nClíper RD,\nNelda Concepción León,\nAixa Adan,\nNoemi Ruth,\nSixta Pagan,\nAbigail Castillo,\nRabia Yıldırım,\nAnthony Luiz Nazario,\nPedro J. Guzman Zayas,\nYlebbed Resto,\nElvis H. Vazquez,\nPerry Lee,\nEllie Jackson,\nLisa Wood,\nDigno Estrada,\nCarmen Quiñones,\nEnid Collado Sierra,\nBrunnie Barreto,\nGeorgie Santiago,\nОлейник Арина,\nLuisa Carcamo,\nIvette Cruz,\nEmily Smith,\nSandra Cruz Candelario,\nMarissa O. Cabrera Ramírez,\nCliper RD,\nSonia Cintron,\nDeya Samarh,\nGabriel Agosto,\nGabriella Smith,\nبيع منتجات في دولة الامارات,\nSamantha Nguyen,\nC.n. Aybar,\nJuan Dav",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYzZIeWplX005TEJsUHc5Y2E1eUlUaW5KWTVROUdRZTg5NlUtME9PVllhWWxvNlFSajFPaFR2U0x3SVFCaV96Zl9TbTltcXd0TENQZDhfN2ZZeTBKZGJhR0xReEhObmFySU9sMFpWb1NFZ2ZxdlhnTnlnc0hkVDRTTGtDY3dtanpsR0VHTVp6Zk8?oc=5",
+      "fuente": "Moluscotv",
+      "fecha": "2026-12-23 02:47",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Moluscotv"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Familia asume custodia de menores tras hospitalización de bebé en Caguas",
@@ -481,7 +531,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -497,7 +547,7 @@
         "Luquillo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -513,7 +563,7 @@
         "FB - Ceiba"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -529,8 +579,8 @@
         "TeleOnce"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
-      "es_nueva": true
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
+      "es_nueva": false
     },
     {
       "titular": "Alcalde de San Juan destaca avances y retos en la administración de la capital",
@@ -545,7 +595,7 @@
         "TeleOnce"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -561,7 +611,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -578,7 +628,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -594,7 +644,7 @@
         "Luquillo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -610,7 +660,7 @@
         "FB - Culebra"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -626,7 +676,7 @@
         "Limarys Román"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -639,11 +689,10 @@
       ],
       "tipo": "RSS",
       "fuentes_origen": [
-        "WAPA TV",
-        "WKAQ 580"
+        "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -659,7 +708,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -676,7 +725,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -692,7 +741,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -708,24 +757,8 @@
         "FB - Vieques"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
-    },
-    {
-      "titular": "Danny Rivera regresa al balcón en el Viejo San Juan con “Atardecer Navideño”",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUTlXRWN0dU4tRVpTM2RGS1paQzBhTU5wZzdKUXBYd2lubkE2RjJUell3OXVQLU5ETnpVSW5KNzllMXJoeEtZQ2JuYkVWTjdXODc1SFpHM1RfdVozVTV1ZGVWTmdjQVpSSktndmJjWjZlNEZOWEhSM3dXOGpvSk9Ua3JDX1J4eENydWpNaEI2MjFGUG1qYk5fV1hmU0d5cmlBWDhhSTdQc1dUcjV3cDd0ZEw4QVpUb0lRZWZ0MnR0OGZhekhBaDJHUTNxdw?oc=5",
-      "fuente": "El Nuevo Día (GN)",
-      "fecha": "2026-12-22 14:52",
-      "municipios": [
-        "San Juan"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "El Nuevo Día (GN)"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
-      "es_nueva": true
     },
     {
       "titular": "La programación de actividades se divulga constantemente a través de sanjuan.pr y las redes sociales oficiales del Municipio, San Juan, Ciudad Capital en Facebook y @SJCiudadCapital en Instagram. \n\nDetalles: https://buff.ly/FZoS6lJ",
@@ -740,7 +773,7 @@
         "FB - San Juan"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -756,7 +789,7 @@
         "Caguas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -772,7 +805,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -788,7 +821,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -804,7 +837,7 @@
         "Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -820,40 +853,8 @@
         "Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
-    },
-    {
-      "titular": "Hurtan 400 pies de cable de cobre de la Planta de Luz en Humacao",
-      "enlace": "https://waloradio.com/2026/12/22/hurtan-400-pies-de-cable-de-cobre-de-la-planta-de-luz-en-humacao/",
-      "fuente": "Walo Radio",
-      "fecha": "2026-12-22 12:26",
-      "municipios": [
-        "Humacao"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Walo Radio"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Lares impone su bloqueo y domina el primer juego de las semifinales ante los Nuevos Gigantes de Carolina",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSkkxcmxWZWsxNGRGNGplQ1hGOW14T2k0NkV0cnJpdTNHNVg1ajhNOThORlpweldZUnpZWnR2enBObm1HOGlxVlZNMEN6dUJXcmZvMDVwVTBsYzh1SUhWZVdBd1ZkMlZValFnZ3Q2OUlMbmVick0weERWbE9raEZxcGpLcDhFZ0FURThZaTVXQjk1LTZ2cnR6bnotaVh1NnZBZlBKdGhMTXdMZDRvSXhkZ1dnSy00MmNSZ2h0emVaMUVYWjZ2V3dnNzFCTXVraE9PZHVubDFPUDRlaTd1bk8tV0R2ck8xVmZxQmw2Rg?oc=5",
-      "fuente": "El Nuevo Día (GN)",
-      "fecha": "2026-12-22 12:08",
-      "municipios": [
-        "Carolina"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "El Nuevo Día (GN)"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
-      "es_nueva": true
     },
     {
       "titular": "Tras las rejas hombre que habría agredido sexualmente a una niña de 12 años en Luquillo",
@@ -868,7 +869,7 @@
         "Luquillo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -884,7 +885,7 @@
         "FB - Naguabo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -900,7 +901,7 @@
         "Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -916,7 +917,7 @@
         "Trujillo Alto"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -932,7 +933,7 @@
         "Radio Isla"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -948,7 +949,7 @@
         "TeleOnce"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -964,7 +965,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -980,7 +981,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -996,7 +997,7 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     },
     {
@@ -1012,7 +1013,7 @@
         "FB - Ceiba"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-23T15:08:40.010573-04:00",
+      "ultima_verificacion": "2026-12-23T15:23:24.150139-04:00",
       "es_nueva": false
     }
   ]
