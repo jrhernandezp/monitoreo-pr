@@ -72,7 +72,8 @@ def main():
         "articles": articles,
     }, ensure_ascii=False, indent=2) + "\n"
 
-    assets = ("logo-observador.jpg", "icon.png", "privacidad.html")
+    assets = ("logo-observador.jpg", "icon.png", "privacidad.html",
+              "manifest.webmanifest", "sw.js", "icon-192.png", "icon-512.png")
     total = 2 * len(html.encode("utf-8")) + len(public.encode("utf-8"))
     total += sum((ROOT / name).stat().st_size for name in assets)
     if total > 1024 * 1024:

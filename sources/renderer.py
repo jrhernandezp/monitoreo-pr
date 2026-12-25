@@ -1,4 +1,5 @@
 """HTML renderer — generates the dashboard from collected data using Jinja2 templates."""
+import json
 from datetime import datetime
 from pathlib import Path
 from typing import Dict, List
@@ -130,6 +131,37 @@ def _build_facebook_html(facebook_data: list) -> str:
     return f'<div class="fb-grid">{"".join(cards)}</div>'
 
 
+SITE_URL = "https://jrhernandezp.github.io/monitoreo-pr/"
+SCHEMA_CONTEXT = "https://" + "schema.org"
+
+
+def _script_safe_json(payload) -> str:
+    """JSON seguro para incrustar en <script>: escapa &, < y > como \\uXXXX."""
+    return (json.dumps(payload, ensure_ascii=False)
+            .replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e"))
+
+
+def _build_jsonld(articles_sorted: List[Dict]):
+    """JSON-LD (schema.org) para SEO y descubrimiento de datos."""
+    dataset = _script_safe_json({
+        "@context": SCHEMA_CONTEXT,
+        "@type": "Dataset",
+        "name": "Observador del Noreste",
+        "description": "Monitoreo continuo de noticias de los municipios del noreste de Puerto Rico.",
+        "url": SITE_URL,
+        "inLanguage": "es-PR",
+    })
+    item_list = _script_safe_json({
+        "@context": SCHEMA_CONTEXT,
+        "@type": "ItemList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": index, "url": a["enlace"], "name": a["titular"]}
+            for index, a in enumerate(articles_sorted, 1)
+        ],
+    })
+    return dataset, item_list
+
+
 def generate_html(
     articles: List[Dict],
     source_status: Dict[str, str],
@@ -159,6 +191,9 @@ def generate_html(
         a["time_ago"] = time_ago(a.get("fecha", ""))
         a["browser_date"] = browser_timestamp(a.get("fecha", ""))
     time_groups = _group_by_time(articles_sorted)
+
+    # JSON-LD (schema.org) para SEO y descubrimiento de datos
+    jsonld_dataset, jsonld_items = _build_jsonld(articles_sorted)
 
     # Breaking news (only from last 4 hours)
     breaking = [a for a in articles_sorted if not a.get("conservada") and is_recent_breaking(a, max_age_hours=4)]
@@ -215,6 +250,8 @@ def generate_html(
         sources_total=sources_total,
         collection_timestamp=browser_timestamp(state.get("last_successful_collection", "")),
         retained_total=sum(bool(a.get("conservada")) for a in articles),
+        jsonld_dataset=jsonld_dataset,
+        jsonld_items=jsonld_items,
     )
 
     return html

@@ -16,7 +16,8 @@ class AutomationTests(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
         self.addCleanup(self.tmp.cleanup)
-        for name in ('logo-observador.jpg', 'icon.png', 'privacidad.html'):
+        for name in ('logo-observador.jpg', 'icon.png', 'privacidad.html',
+                     'manifest.webmanifest', 'sw.js', 'icon-192.png', 'icon-512.png'):
             (self.root / name).write_bytes(b'asset')
         (self.root / 'index.html').write_text('anterior', encoding='utf-8')
         self.statefile = self.root / 'data' / 'state.json'
@@ -64,7 +65,8 @@ class AutomationTests(unittest.TestCase):
         self.assertEqual(len(public['articles']), 1)
         self.assertEqual(set(p.name for p in site.iterdir()), {
             'index.html', 'dashboard.html', 'noticias.json', '.nojekyll',
-            'logo-observador.jpg', 'icon.png', 'privacidad.html'})
+            'logo-observador.jpg', 'icon.png', 'privacidad.html',
+            'manifest.webmanifest', 'sw.js', 'icon-192.png', 'icon-512.png'})
         self.assertNotIn('seen', public)
 
     def test_empty_valid_source_does_not_invent_news(self):

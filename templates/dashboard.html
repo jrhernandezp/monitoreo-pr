@@ -8,6 +8,26 @@
 <meta http-equiv="Expires" content="0">
 <title>Observador del Noreste - Noreste PR</title>
 <link rel="icon" type="image/jpeg" href="logo-observador.jpg">
+<meta name="description" content="Monitoreo continuo de noticias de los municipios del noreste de Puerto Rico: Carolina, Loíza, Río Grande, Fajardo y más.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#2563eb">
+<link rel="canonical" href="https://jrhernandezp.github.io/monitoreo-pr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Observador del Noreste">
+<meta property="og:title" content="Observador del Noreste — Monitoreo de noticias PR">
+<meta property="og:description" content="Monitoreo continuo de noticias de los municipios del noreste de Puerto Rico.">
+<meta property="og:url" content="https://jrhernandezp.github.io/monitoreo-pr/">
+<meta property="og:image" content="https://jrhernandezp.github.io/monitoreo-pr/logo-observador.jpg">
+<meta property="og:locale" content="es_PR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Observador del Noreste — Monitoreo de noticias PR">
+<meta name="twitter:description" content="Monitoreo continuo de noticias de los municipios del noreste de Puerto Rico.">
+<meta name="twitter:image" content="https://jrhernandezp.github.io/monitoreo-pr/logo-observador.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="apple-mobile-web-app-title" content="Obs. Noreste">
+<script type="application/ld+json">{{ jsonld_dataset | safe }}</script>
+<script type="application/ld+json">{{ jsonld_items | safe }}</script>
 <style>
 /* ============================================================
    CSS VARIABLES — Light theme (default)
@@ -788,12 +808,77 @@ tr.article-row:hover { background: var(--surface2); }
 .health-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; margin-top: 12px; }
 .health-card { border: 1px solid var(--border); border-radius: 10px; padding: 12px; overflow-wrap: anywhere; }
 .health-card p { margin-top: 5px; color: var(--text-dim); font-size: 13px; }
+
+/* ============================================================
+   ACCESIBILIDAD & PWA
+   ============================================================ */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 8px;
+    z-index: 2000;
+    background: var(--accent);
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.skip-link:focus { left: 8px; }
+
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+.update-toast {
+    position: fixed;
+    bottom: 84px;
+    right: 16px;
+    z-index: 1200;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6px 24px rgba(79,140,255,0.5);
+    animation: toast-in 0.3s ease;
+}
+@keyframes toast-in {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
 </style>
 </head>
 <body>
 
+<a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
 <!-- THEME TOGGLE -->
-<button class="theme-toggle" id="themeToggle" title="Alternar modo oscuro" aria-label="Alternar modo oscuro">🌙</button>
+<button class="theme-toggle" id="themeToggle" title="Alternar modo oscuro" aria-label="Alternar modo oscuro" aria-pressed="false">🌙</button>
+
+<main id="contenido" tabindex="-1">
 
 <!-- HEADER -->
 <div class="header">
@@ -819,7 +904,7 @@ tr.article-row:hover { background: var(--surface2); }
     <p>Una recarga de la página no implica una nueva recolección. Aviso desde los 30 minutos; alerta desde los 45.</p>
     {% if retained_total %}<p>{{ retained_total }} noticias conservadas por fallos de fuentes; mantienen su fecha de publicación y última verificación.</p>{% endif %}
 </div>
-<div class="search-bar">
+<div class="search-bar" role="search">
     <span class="search-icon">🔍</span>
     <input type="text" id="searchInput" aria-label="Buscar noticias" placeholder="Buscar por palabra clave..." oninput="onSearch()">
     <button class="search-clear" id="searchClear" onclick="clearSearch()" title="Limpiar búsqueda" aria-label="Limpiar búsqueda">✕</button>
@@ -840,7 +925,7 @@ tr.article-row:hover { background: var(--surface2); }
     <h2>📍 Municipios del Noreste</h2>
     <div class="muni-chips-scroll" id="muniGrid">
         {% for m in municipios_list %}
-        <button type="button" class="muni-card {{ 'inactive' if m.count == 0 else '' }}" data-municipio="{{ m.name }}">
+        <button type="button" class="muni-card {{ 'inactive' if m.count == 0 else '' }}" data-municipio="{{ m.name }}" aria-pressed="false">
             <span class="muni-name">{{ m.name }}</span>
             <span class="muni-count">{{ m.count }}</span>
         </button>
@@ -854,10 +939,10 @@ tr.article-row:hover { background: var(--surface2); }
 <div class="section">
     <h2>📰 Noticias Recientes</h2>
     <div class="toolbar" id="filterToolbar">
-        <button class="btn active" onclick="filtrarPor('todos')" id="btnTodos">📋 Todos</button>
+        <button class="btn active" onclick="filtrarPor('todos')" id="btnTodos" aria-pressed="true">📋 Todos</button>
         <span id="filtroLabel"></span>
         <span style="flex:1"></span>
-        <span id="resultCount" style="font-size:14px;color:var(--text-dim);font-weight:500"></span>
+        <span id="resultCount" aria-live="polite" style="font-size:14px;color:var(--text-dim);font-weight:500"></span>
     </div>
 
     <div class="no-results" id="noResults">
@@ -867,7 +952,8 @@ tr.article-row:hover { background: var(--surface2); }
 
     <div class="articles-wrapper">
         <table>
-            <thead><tr><th>Municipio</th><th>Titular</th><th>Fuente</th><th>Hace</th></tr></thead>
+            <caption class="visually-hidden">Noticias por municipio, titular, fuente y antigüedad</caption>
+            <thead><tr><th scope="col">Municipio</th><th scope="col">Titular</th><th scope="col">Fuente</th><th scope="col">Hace</th></tr></thead>
             <tbody id="articlesBody">
                 {% for group in time_groups %}
                 <tr class="time-group-header"><td colspan="4">{{ group.label }}</td></tr>
@@ -919,6 +1005,8 @@ tr.article-row:hover { background: var(--surface2); }
     </details>
 </div>
 
+</main>
+
 <div class="footer">
     Observador del Noreste — {{ now }} (hora de Puerto Rico)<br>
     La vista se recarga cada 15 min; la fecha indica la última recolección.
@@ -968,6 +1056,7 @@ tr.article-row:hover { background: var(--surface2); }
         }
         toggle.textContent = isDark ? '☀️' : '🌙';
         toggle.title = isDark ? 'Modo claro' : 'Modo oscuro';
+        toggle.setAttribute('aria-pressed', String(isDark));
     }
 
     // Listen for system preference changes when in auto mode
@@ -1119,13 +1208,17 @@ function filtrarPor(municipio) {
     if (municipio === 'todos') {
         label.textContent = '';
         btnTodos.classList.add('active');
-        cards.forEach(c => c.classList.remove('active'));
+        btnTodos.setAttribute('aria-pressed', 'true');
+        cards.forEach(c => { c.classList.remove('active'); c.setAttribute('aria-pressed', 'false'); });
     } else {
         label.textContent = 'Filtrando: ' + municipio;
         btnTodos.classList.remove('active');
+        btnTodos.setAttribute('aria-pressed', 'false');
         cards.forEach(c => {
             const name = c.querySelector('.muni-name').textContent;
-            c.classList.toggle('active', name === municipio);
+            const isActive = name === municipio;
+            c.classList.toggle('active', isActive);
+            c.setAttribute('aria-pressed', String(isActive));
         });
     }
     onSearch();
@@ -1180,8 +1273,60 @@ function updateFreshness() {
 setInterval(updateFreshness, 60 * 1000);
 updateFreshness();
 
-// Auto-refresh page every 15 minutes
+// Auto-refresh page every 15 minutes (respaldo)
 setTimeout(() => location.reload(), 15 * 60 * 1000);
+
+// ============================================================
+// SMART REFRESH — consulta noticias.json cada 5 min y solo recarga
+// cuando los datos son más nuevos. Si el usuario está interactuando,
+// muestra un toast en vez de recargar la página.
+// ============================================================
+(function() {
+    let userInteracted = false;
+    const markInteraction = () => { userInteracted = true; };
+    ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(evt =>
+        window.addEventListener(evt, markInteraction, { passive: true, capture: true }));
+
+    const notice = document.getElementById('freshnessNotice');
+    const embedded = notice ? (notice.dataset.collectedAt || '') : '';
+
+    function showUpdateToast() {
+        if (document.getElementById('updateToast')) return;
+        const toast = document.createElement('button');
+        toast.type = 'button';
+        toast.id = 'updateToast';
+        toast.className = 'update-toast';
+        toast.textContent = '🔄 Hay noticias nuevas — actualizar';
+        toast.addEventListener('click', () => location.reload());
+        document.body.appendChild(toast);
+        setTimeout(() => { if (toast.parentNode) toast.remove(); }, 60000);
+    }
+
+    async function checkForUpdates() {
+        try {
+            const response = await fetch('noticias.json', { cache: 'no-store' });
+            if (!response.ok) return;
+            const data = await response.json();
+            const fresh = data.generated_at || '';
+            if (!fresh || fresh === embedded) return;
+            if (userInteracted) { showUpdateToast(); return; }
+            location.reload();
+        } catch (error) {
+            // Si la verificación falla, se conserva la vista actual.
+        }
+    }
+
+    setInterval(checkForUpdates, 5 * 60 * 1000);
+})();
+
+// ============================================================
+// PWA — registro del service worker (soporte offline)
+// ============================================================
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js').catch(() => {});
+    });
+}
 // Update time ago every minute
 setInterval(updateTimeAgo, 60 * 1000);
 updateTimeAgo();

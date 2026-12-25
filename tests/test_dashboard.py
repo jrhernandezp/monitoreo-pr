@@ -148,6 +148,30 @@ class RenderingAndStateTests(unittest.TestCase):
         self.assertIn("No se encontraron resultados", html)
         self.assertNotIn("{{", html)
 
+    def test_pwa_seo_tags_and_jsonld_are_rendered(self):
+        from bs4 import BeautifulSoup
+        title = 'Noticia con </script> breakout & "comillas"'
+        html = renderer.generate_html([article(title)], {}, {})
+        self.assertIn('manifest.webmanifest', html)
+        self.assertIn('serviceWorker', html)
+        self.assertIn('rel="canonical"', html)
+        self.assertIn('og:title', html)
+        soup = BeautifulSoup(html, "html.parser")
+        scripts = soup.find_all("script", {"type": "application/ld+json"})
+        self.assertEqual(len(scripts), 2)
+        dataset = json.loads(scripts[0].string)
+        items = json.loads(scripts[1].string)
+        self.assertEqual(dataset["@type"], "Dataset")
+        self.assertEqual(items["@type"], "ItemList")
+        self.assertEqual(items["itemListElement"][0]["name"], title)
+        # El marcado no debe permitir salida prematura del script
+        self.assertNotIn("</script>", scripts[1].string)
+        # Dashboard vacío también renderiza JSON-LD válido
+        empty = renderer.generate_html([], {}, {})
+        empty_soup = BeautifulSoup(empty, "html.parser")
+        empty_scripts = empty_soup.find_all("script", {"type": "application/ld+json"})
+        self.assertEqual(json.loads(empty_scripts[1].string)["itemListElement"], [])
+
     def test_malformed_state_recovers(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "state.json"
