@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T09:23:27.402499-04:00",
+  "generated_at": "2026-12-25T09:38:22.884686-04:00",
   "interval_minutes": 5,
   "source_status": {
     "El Nuevo Día": "✅ OK",
@@ -10,7 +10,7 @@
     "Telemundo PR": "✅ OK",
     "Walo Radio": "✅ OK",
     "El Oriental": "❌ rate-limited/error: XML RSS/Atom malformado",
-    "PR es La Isa": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
+    "PR es La Isa": "❌ rate-limited/error: XML RSS/Atom malformado",
     "NELPR": "✅ OK",
     "San Juan": "✅ OK",
     "Carolina": "✅ OK",
@@ -52,7 +52,7 @@
     "El Nuevo Día (GN)": "✅ OK",
     "El Vocero (GN)": "✅ OK",
     "WAPA TV": "✅ OK",
-    "NotiUno": "✅ OK",
+    "NotiUno": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "WKAQ 580": "✅ OK",
     "TeleOnce": "✅ OK",
     "Xposed Magazine": "✅ OK",
@@ -68,6 +68,22 @@
   },
   "articles": [
     {
+      "titular": "Peatón muere tras ser arrollado en la PR-3 en Carolina",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjNxMUdEeDZ0WUdMRk5XNGRSdDBrcDNJTWJHZk56ZWluWFM1MU8wYjRUbE5pelhhMmNtaFNjMkhmWEtoVnRlVVVFZVk5N3ppYUF1WEREbzRLaGJhWVAybXFoZmh1d0VCaG9OeE91b2REOG5NakVtZ3ZKY0kwMXV4YzZHRmlSd0hvTFRVbXNLQkdMaTlHMkJpZw?oc=5",
+      "fuente": "TeleOnce",
+      "fecha": "2026-12-25 09:30",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "TeleOnce"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
+      "es_nueva": true
+    },
+    {
       "titular": "Peatón fallece tras ser atropellado en Carolina",
       "enlace": "https://www.elnuevodia.com/noticias/seguridad/notas/peaton-fallece-tras-ser-atropellado-en-carolina/",
       "fuente": "El Nuevo Día",
@@ -80,7 +96,7 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -96,7 +112,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -111,7 +127,7 @@
       "fuentes_origen": [
         "NotiUno"
       ],
-      "conservada": false,
+      "conservada": true,
       "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
       "es_nueva": false
     },
@@ -128,24 +144,8 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
-    },
-    {
-      "titular": "Tiempo en Villas de Puerto Rico, Fajardo por horas",
-      "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nRnZkTjdPaENsWGRoZFhUMElNLWQ4eWJvT1MwM2t5SGFYeDZmRUtqMnJqLVpHWk9TUHYwb0VwTFFPZlF1cDBQdHN0ZDJRRE5uVjJXQ0M0T0U5Zm80aUw2aU1WSFVIX3ppdm8yOHBSWjcwTHFo?oc=5",
-      "fuente": "Fajardo",
-      "fecha": "2026-12-25 02:45",
-      "municipios": [
-        "Fajardo"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "Fajardo"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
-      "es_nueva": true
     },
     {
       "titular": "Carolina del Norte perdería $50.8 millones en 2026-27 por la caída de estudiantes internacionales. \n\nLee el análisis 👇\nhttps://enlacelatinonc.org/carolina-del-norte-perderia-50-8-millones-de-dolares-por-la-caida-de-estudiantes-internacionales/",
@@ -160,8 +160,26 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
+    },
+    {
+      "titular": "De San Juan a Vieques en ferry: traslado a Ceiba y boletos",
+      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHNia3JaTnpsamdzb01aZ3V2TjE1RE1HZnYxNlNETlNhcVQwVzBUdTV4dklTdm5iZU9SeGJfSXItcmRJZTJxQnpWdXUzS2ZVSmJKbWU4b0NEbTRzNURqbWV6ZVZjOW5yUjJWbWJGU3lHNC1SWmM0UXhzMGlsNzhtLU54a1JlSmd3bGVQYjZTS1JSNG1j?oc=5",
+      "fuente": "Vieques",
+      "fecha": "2026-12-25 01:06",
+      "municipios": [
+        "San Juan",
+        "Ceiba",
+        "Vieques"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Vieques"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
+      "es_nueva": true
     },
     {
       "titular": "El Grinch creyó que podía con Cataño …😏\n\nPero no contaba con la fuerza de espíritu de su gente.\n\nCon los que le llegan a la parranda sin avisar. \n\nCon los que siempre guardan un pastel de más, por si las moscas.\n\nCon el vecino que ya es familia y janguea en casa.\n \nAquí la Navidad la hace el pueblo, y eso no hay Grinch que la dañe. 💚❤️\n\nSigamos escribiendo nuestra historia, juntos de la mano por un Mejor y Nuevo Cataño. \n\n¡Feliz Nochebuena, y Feliz Navidad a todas las familias catañenses! 🎄",
@@ -176,7 +194,7 @@
         "FB - Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -192,7 +210,7 @@
         "Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -208,7 +226,7 @@
         "FB - Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -224,7 +242,7 @@
         "FB - Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -240,7 +258,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -256,7 +274,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -272,7 +290,7 @@
         "FB - Humacao"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -288,7 +306,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -304,7 +322,7 @@
         "FB - Culebra"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -320,7 +338,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -336,7 +354,7 @@
         "Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -352,7 +370,7 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -368,7 +386,7 @@
         "William Miranda"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -385,7 +403,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -401,7 +419,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -417,7 +435,7 @@
         "William Miranda"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -433,7 +451,7 @@
         "San Juan"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -449,7 +467,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -465,7 +483,7 @@
         "FB - Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -481,7 +499,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -497,7 +515,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -513,7 +531,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -529,7 +547,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -545,7 +563,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -561,7 +579,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -577,7 +595,7 @@
         "Fajardo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -593,7 +611,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -609,7 +627,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     },
     {
@@ -625,7 +643,7 @@
         "Naguabo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T09:23:27.407960-04:00",
+      "ultima_verificacion": "2026-12-25T09:38:22.888459-04:00",
       "es_nueva": false
     }
   ]
