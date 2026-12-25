@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T22:23:40.507972-04:00",
+  "generated_at": "2026-12-24T22:36:01.902773-04:00",
   "interval_minutes": 5,
   "source_status": {
     "El Nuevo Día": "✅ OK",
     "NotiCel": "✅ OK",
     "Radio Isla": "✅ OK",
-    "Es Noticia": "❌ rate-limited/error: curl error: exit 28",
+    "Es Noticia": "❌ rate-limited/error: curl error: exit 22",
     "Telemundo PR": "✅ OK",
     "Walo Radio": "✅ OK",
-    "El Oriental": "❌ rate-limited/error: timeout/error: <urlopen error timed out>",
-    "PR es La Isa": "❌ rate-limited/error: XML RSS/Atom malformado",
+    "El Oriental": "❌ rate-limited/error: XML RSS/Atom malformado",
+    "PR es La Isa": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "NELPR": "✅ OK",
     "San Juan": "✅ OK",
     "Carolina": "✅ OK",
@@ -51,7 +51,7 @@
     "Primera Hora": "✅ OK",
     "El Nuevo Día (GN)": "✅ OK",
     "El Vocero (GN)": "✅ OK",
-    "WAPA TV": "✅ OK",
+    "WAPA TV": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "NotiUno": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "WKAQ 580": "✅ OK",
     "TeleOnce": "✅ OK",
@@ -80,7 +80,7 @@
         "FB - Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -96,7 +96,7 @@
         "FB - Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -111,7 +111,7 @@
       "fuentes_origen": [
         "WAPA TV"
       ],
-      "conservada": false,
+      "conservada": true,
       "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
       "es_nueva": false
     },
@@ -127,7 +127,7 @@
       "fuentes_origen": [
         "WAPA TV"
       ],
-      "conservada": false,
+      "conservada": true,
       "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
       "es_nueva": false
     },
@@ -144,7 +144,7 @@
         "FB - Humacao"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -159,7 +159,7 @@
       "fuentes_origen": [
         "WAPA TV"
       ],
-      "conservada": false,
+      "conservada": true,
       "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
       "es_nueva": false
     },
@@ -176,7 +176,7 @@
         "FB - Culebra"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -192,7 +192,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -208,7 +208,7 @@
         "Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -224,7 +224,7 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -240,7 +240,7 @@
         "WKAQ 580"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -257,7 +257,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -272,9 +272,26 @@
       "fuentes_origen": [
         "WAPA TV"
       ],
-      "conservada": false,
+      "conservada": true,
       "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
       "es_nueva": false
+    },
+    {
+      "titular": "Se quema tienda de ropa de mujeres en Caguas en víspera de Navidad",
+      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYmNCR3BHRExoS3VEOVI5MW9QdVFTdDJxX2V3Z0RVSEdKOE9pQ3ZWVTdYMGQ1dnFCN1NBczVqVC05ZDViYTBCOTNrd3A2RzUtMXN5cW1RUGJmTkdfTG5qcDVGbEZDODN4R3VBNjVUZEduRnVMS09JdEo2andvaUlVMkgyYXJ6bllfRW91eEZnV3hLcFZHekRlNVFQMzI3Q0dCQUR1MDVodk5fbHhRc2N1Z1RkaGhzTURtM0ttR2gxZVQ5Z1h3QVdTczZ0SjNkbmhHRm9xRkVYV1FYeGhTX1ZaY0R5aw?oc=5",
+      "fuente": "WKAQ 580",
+      "fecha": "2026-12-24 10:55",
+      "municipios": [
+        "Caguas"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "WKAQ 580",
+        "WAPA TV"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Municipio de San Juan activa plan especial de seguridad para Nochebuena",
@@ -289,7 +306,7 @@
         "San Juan"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -305,8 +322,25 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
+    },
+    {
+      "titular": "Acusados por asesinato de adolescentes en Loíza se encaminan a acuerdo de culpabilidad",
+      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSnFyeTRuV3F6cDVLWEpQYmg5eFJnblVLMHJMSWdFZGxoWXVzcDdJWHZhdzhjSmRQT2l0OGYwV0Jqbl81Q2hyZjhjVERiQm9mUzhENWlubzFrUU1ISEN6QzBZeHc2WFA5cHlJSkIyY1BhZGk2YUh1cUl4RTNBTWVIbXdEV0JfVjdPekUweHpjNHZsZ0t1Q0dwdTd1VGtEaUZkMHlydjBqZkh0d1p1Y2UxVDBER3BZSHJqR2ljR3VHTndqdGtwQnVWVGhodlZhM0JRa0hIcTJOYnZTWi1STHlCT2IwVVAzWENKV0RaSDBPUXlpVlJha05jclJNVzA2QQ?oc=5",
+      "fuente": "WKAQ 580",
+      "fecha": "2026-12-24 09:43",
+      "municipios": [
+        "Loíza"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "WKAQ 580",
+        "WAPA TV"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
+      "es_nueva": true
     },
     {
       "titular": "¡Fuera del agua! Anticipan olas de hasta 13 pies en costas norte, este y oeste",
@@ -337,7 +371,7 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -353,7 +387,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -369,7 +403,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -385,41 +419,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Se quema tienda de ropa de mujeres en Caguas en víspera de Navidad",
-      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQN0poZ1lFYTBQWV9tYy1jR1RZWkpsbWhrMzN5V0llek1OY0NHa3BNd2wtbEMtUHZuQWJXOXJwMTduOFBKZm9NaFh0NVRheF9jVWVmbF91Q1ZUVWh0Vk5Za3JVNmw5R3o5a1NoTFVldXNDM2lWLUpxUFhCSmlBdVBxVUFseWwyZzRnM2NmZUhuQndwQnpFa19WRldaSlZicGNSeXBzb01qeUZLYllyUnlvUm1NUjVnLUlGVWNZSGxibGtMa1JRcS1XSThNNzI2bTVpcnlORVczY3hDNXBEb2R4RmhWQQ?oc=5",
-      "fuente": "WAPA TV",
-      "fecha": "2026-12-24 06:46",
-      "municipios": [
-        "Caguas"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "WAPA TV",
-        "WKAQ 580"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
-      "es_nueva": false
-    },
-    {
-      "titular": "Acusados por asesinato de adolescentes en Loíza se encaminan a acuerdo de culpabilidad",
-      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOR3lSTW1XV1VqcXdrdHlqRF85X2NpX2ZjZFlZSjJCdlF4OVFCNWRMTWFZRTliOS1OV0hzZVhfQ2hFM2txYjlWaUNjX19SZlJUV1VER1gwS0tPRjltSmZhZnhCQy1FV1NWWDRQM0pjVWVJS01hdTk5Mk52cU5tem9iLVRVa1VrbUlwZVhRWk5GZEZPWWh0WVNQOTFrSGtUNnZRMXRmblloWkdPY1NMcS0yUS1YN05YOWVjYTUzcEM3UHNiYTJDcjBleW1RaUtlWjNtb3M4OENjUml5SVd4ZWJsSG91WERtT2xwZmItM1kyaERRYWZ1eFFhMmd6akc0Zw?oc=5",
-      "fuente": "WAPA TV",
-      "fecha": "2026-12-24 06:41",
-      "municipios": [
-        "Loíza"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "WAPA TV",
-        "WKAQ 580"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -435,7 +435,7 @@
         "Fajardo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -451,7 +451,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -467,7 +467,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -483,7 +483,7 @@
         "Naguabo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -499,24 +499,8 @@
         "FB - Caguas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
-    },
-    {
-      "titular": "Cataño adopta medidas para reducir el consumo de agua ante bajo nivel de La Plata",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcTR3Q1RNZG0wb09iWHcyYVV5U2x4OS1DZ2FsWWpPMWVIMDRobUNWZlRhZ1N3cHZDQm9ncF9HVGNmemJMSmNldTNRV09IY2RPV2U5S05ITHdYTUh2dDFHYmhSQ0Jpd25qTzhuNFVDanAxaDZZeEhoV1d0NGpQUmt5ZGV2bUI0aGxIWUg0aTFhUmVsN3B6MVZ5d3VxN3ZEYTNFeFNDSFQ5aEJzMTdXWDBJUGNpYkJkdGoyVkRLTg?oc=5",
-      "fuente": "TeleOnce",
-      "fecha": "2026-12-23 17:18",
-      "municipios": [
-        "Cataño"
-      ],
-      "tipo": "RSS",
-      "fuentes_origen": [
-        "TeleOnce"
-      ],
-      "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
-      "es_nueva": true
     },
     {
       "titular": "En Loíza están pasando la época navideña sin agua",
@@ -531,7 +515,7 @@
         "Loíza"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -547,7 +531,7 @@
         "TeleOnce"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -563,7 +547,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -579,7 +563,7 @@
         "FB - Humacao"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -595,7 +579,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -613,7 +597,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -629,7 +613,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -645,8 +629,24 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
+    },
+    {
+      "titular": "¡El Museo del Niño de Carolina celebra sus 15 años!\n \nDel 25 al 30 de diciembre, desde las 4:00 de la tarde, en los jardines del museo y como parte de las actividades del Parque Gigante de la Fantasía.\n \nLa gran fiesta de aniversario comienza con el espectáculo musical “Navidad por el Mundo”, a cargo de la Orquesta de Conciertos de Carolina que interpretará las canciones emblemáticas de las películas infantiles más reconocidas, junto a los personajes representativos de Toy Factory.  \n \nTambién, la obra de teatro El Nacimiento Viviente, con destacados artistas puertorriqueños como Herbert Cruz, Linnette Torres, Jonathan Cardenales, Wanda Saiz, Cristina Sesto, Rafael José, Elieced Ramos, Cristina Soler, Jorge Luis Ramos y Rubén Rosario, entre otros.\n\nAdemás, la presentación de Remi y sus amigos, personajes infantiles, payasos, machinas, artesanos, emprendedores y participantes del Mercado Guayabas con productos locales.\n\nEspectáculos de Joseph Fonseca, Willito Otero y Jorge Yadiel en Tri",
+      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSkVIT0JZdllYcUZod2VrZVNPMEM4NldDcW5kRlRDU0l6S3ZEeVB1Qmg2UEFsdjVvMFhIblZyY3pmaWR1ODkweHpSYXAxd2Z4QzdEQWplSkNTWmJnbzlZLXd3RDFadjJGLUxMTDNyYUljNzRHMXY1T3YtZ2dPMWZNbFVwc3VOWGFQYlBiVkVpczhVNVRxX3RocXRkR0JDMEt4VGRMVGo1Vlp2OXRKNjBPVGJvRDlEajRJT25jMW5nRjJZZEkzNUs5NWh0MnU5S1hjM2xwVzFxTFFIWXhieXYwal9ya3I3VTFUeXc?oc=5",
+      "fuente": "FB - Carolina",
+      "fecha": "2026-12-23 14:41",
+      "municipios": [
+        "Carolina"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Carolina"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Residentes de Loíza pasarán las festividades con baja presión de agua",
@@ -661,7 +661,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -677,7 +677,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -693,7 +693,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -709,7 +709,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -726,7 +726,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -742,7 +742,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -758,7 +758,7 @@
         "FB - Loíza"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -774,7 +774,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -790,7 +790,7 @@
         "William Miranda"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -805,7 +805,7 @@
       "fuentes_origen": [
         "WAPA TV"
       ],
-      "conservada": false,
+      "conservada": true,
       "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
       "es_nueva": false
     },
@@ -822,7 +822,7 @@
         "Radio Isla"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -838,7 +838,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     },
     {
@@ -854,7 +854,7 @@
         "Walo Radio"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-24T22:23:40.511497-04:00",
+      "ultima_verificacion": "2026-12-24T22:36:01.906705-04:00",
       "es_nueva": false
     }
   ]
