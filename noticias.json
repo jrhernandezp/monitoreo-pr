@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T19:53:34.998736-04:00",
+  "generated_at": "2026-12-25T20:08:24.960638-04:00",
   "interval_minutes": 5,
   "source_status": {
     "El Nuevo Día": "✅ OK",
     "NotiCel": "✅ OK",
     "Radio Isla": "✅ OK",
-    "Es Noticia": "❌ rate-limited/error: curl error: exit 28",
+    "Es Noticia": "❌ rate-limited/error: curl error: exit 22",
     "Telemundo PR": "✅ OK",
     "Walo Radio": "✅ OK",
-    "El Oriental": "❌ rate-limited/error: timeout/error: <urlopen error timed out>",
+    "El Oriental": "❌ rate-limited/error: XML RSS/Atom malformado",
     "PR es La Isa": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "NELPR": "✅ OK",
     "San Juan": "✅ OK",
@@ -52,7 +52,7 @@
     "El Nuevo Día (GN)": "✅ OK",
     "El Vocero (GN)": "✅ OK",
     "WAPA TV": "✅ OK",
-    "NotiUno": "✅ OK",
+    "NotiUno": "❌ rate-limited/error: timeout/error: HTTP Error 429: Too Many Requests",
     "WKAQ 580": "✅ OK",
     "TeleOnce": "✅ OK",
     "Xposed Magazine": "✅ OK",
@@ -68,6 +68,22 @@
   },
   "articles": [
     {
+      "titular": "Loíza invita a la caravana ‘No más tiros al aire’ este próximo lunes.",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaUhKRGFxNWZsU1pXbFBDQXpOVEhUVlFlWVhudlE5cTVrQkZNV1BGMUtUSWtWSzEzLWdwVWlKS0Q5Zkw5OUt0S3RQSzd4TXU2Mmxlb1FjUTRZcTBuaGh2c2RGT0NoMVMyV1dVUENfaXZ5MnhVcG9tY2Q4UlNNcF9sSDhGLWkwYkcyR2xXaXFsc3JlaW9XN21uNQ?oc=5",
+      "fuente": "Loíza",
+      "fecha": "2026-12-25 20:00",
+      "municipios": [
+        "Loíza"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "Loíza"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
+      "es_nueva": true
+    },
+    {
       "titular": "Rescatan a cuatro turistas arrastrados por corrientes marinas en playa de Fajardo",
       "enlace": "https://www.elnuevodia.com/noticias/seguridad/notas/rescatan-a-cuatro-turistas-arrastrados-por-corrientes-marinas-en-playa-de-fajardo/",
       "fuente": "El Nuevo Día",
@@ -81,8 +97,24 @@
         "Fajardo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
+    },
+    {
+      "titular": "🎄 La Legislatura Municipal de Humacao desea que esta Navidad esté llena de amor, unión familiar y esperanza. ¡Feliz Navidad a todo nuestro pueblo!",
+      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeUZxSzNPSjAzRHI2YVh2R2l2LW83RGhMdWRoc3Zkd1YyOTRXUUNPVGdOaVZTNjJaX2tBZG1lZm5OUmttMk9iemZrdEkwSUJ5bFNIeU91QjVYbUgwS2hqSWNTbHpFOG9zTkMxdUs4U0RZSlN5N0o0WWVxX284UjJrLUxiNThhaDNDM0hMbHJ6ZFNhMzFjclVibk5OVnlSWHgzYW1IajRNa2dia2lkV1NOSlU1VTlDTlQxNld0VXUtbFlIZ2Y1MkNXdmNpcHdCQ0UtanBuSkpFeEFRcXVVX2NibHJpOVBIVUJWeWZ3Vnpka1QzTmFkODZLTG5mRlRUZw?oc=5",
+      "fuente": "FB - Humacao",
+      "fecha": "2026-12-25 17:28",
+      "municipios": [
+        "Humacao"
+      ],
+      "tipo": "RSS",
+      "fuentes_origen": [
+        "FB - Humacao"
+      ],
+      "conservada": false,
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
+      "es_nueva": true
     },
     {
       "titular": "Buscan a cuatro personas arrastradas por corrientes marinas en playa de Fajardo",
@@ -98,7 +130,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -114,7 +146,7 @@
         "Fajardo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -131,7 +163,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -149,7 +181,7 @@
         "FB - Ceiba"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -166,7 +198,7 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -182,7 +214,7 @@
         "Limarys Román"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -198,7 +230,7 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -214,7 +246,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -230,7 +262,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -246,7 +278,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -262,7 +294,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -278,7 +310,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -295,7 +327,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -311,7 +343,7 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -327,7 +359,7 @@
         "NELPR"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -344,7 +376,7 @@
         "NotiUno"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -360,7 +392,7 @@
         "El Nuevo Día"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -376,7 +408,7 @@
         "FB - Río Grande"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -392,7 +424,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -408,7 +440,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -423,7 +455,7 @@
       "fuentes_origen": [
         "NotiUno"
       ],
-      "conservada": false,
+      "conservada": true,
       "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
       "es_nueva": false
     },
@@ -440,7 +472,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -456,7 +488,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -472,7 +504,7 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -490,7 +522,7 @@
         "Vieques"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -506,7 +538,7 @@
         "FB - Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -522,7 +554,7 @@
         "Canóvanas"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -538,7 +570,7 @@
         "FB - Humacao"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -554,7 +586,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -570,7 +602,7 @@
         "Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -586,7 +618,7 @@
         "En Contacto 787"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -602,7 +634,7 @@
         "William Miranda"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -618,7 +650,7 @@
         "Trujillo Alto"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -634,7 +666,7 @@
         "William Miranda"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -650,7 +682,7 @@
         "San Juan"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -666,7 +698,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -682,7 +714,7 @@
         "FB - Cataño"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -698,7 +730,7 @@
         "El Vocero (GN)"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -714,7 +746,7 @@
         "William Miranda"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -730,7 +762,7 @@
         "Primera Hora"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -746,7 +778,7 @@
         "FB - Humacao"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -762,7 +794,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -778,7 +810,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -794,7 +826,7 @@
         "WAPA TV"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -810,7 +842,7 @@
         "Fajardo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -826,7 +858,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -842,7 +874,7 @@
         "NotiCel"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     },
     {
@@ -858,7 +890,7 @@
         "Naguabo"
       ],
       "conservada": false,
-      "ultima_verificacion": "2026-12-25T19:53:35.002134-04:00",
+      "ultima_verificacion": "2026-12-25T20:08:24.964419-04:00",
       "es_nueva": false
     }
   ]
